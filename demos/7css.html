@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>7css</title>
+<link rel="stylesheet" href="../vendor/7css/gui/zj-build.css">
+<style>
+    /* 只做版面，不碰字体/颜色/圆角 —— 那都是被比较对象自己的事 */
+    html, body { margin: 0; }
+    .zj-wrap { max-width: 780px; margin: 0 auto; padding: 24px 26px 40px; }
+    .zj-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 14px 0; }
+    .zj-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .zj-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .zj-label { margin: 10px 0 4px; }
+    .zj-table { width: 100%; }
+    .zj-cell { border: 1px dotted rgba(128,128,128,.45); border-radius: 10px;
+               padding: 16px; display: flex; flex-direction: column; gap: 10px;
+               align-items: center; justify-content: center; min-height: 96px; }
+    .zj-cell-name { font: 11px/1.3 ui-monospace, monospace; opacity: .55;
+                    word-break: break-all; text-align: center; }
+    .zj-tag { font: 11px/1 ui-monospace, monospace; opacity: .5; }
+</style>
+</head>
+<body>
+<main class="zj-wrap">
+<div class="window" style="max-width:none">
+  <div class="title-bar">
+    <div class="title-bar-text">Nordic Notes</div>
+    <div class="title-bar-controls"><button aria-label="Minimize"></button><button aria-label="Maximize"></button><button aria-label="Close"></button></div>
+  </div>
+  <div class="window-body">
+    <p class="zj-tag">同一份内容 · 只换样式库</p>
+    <p>这是一段正文，用来比较行高、字距、段间距。</p>
+    <div class="field-row-stacked" style="width:100%">
+      <label for="zj-text">文本</label><input id="zj-text" type="text" placeholder="输入点什么">
+    </div>
+    <div class="field-row-stacked" style="width:100%">
+      <label for="zj-sel">下拉</label><select id="zj-sel"><option>选项一</option><option>选项二</option></select>
+    </div>
+    <div class="field-row"><input id="zj-cb" type="checkbox" checked><label for="zj-cb">记住我</label></div>
+    <div class="field-row" style="justify-content:flex-end;gap:6px">
+      <button>主要按钮</button><button>次要按钮</button><button disabled>禁用</button>
+    </div>
+    <fieldset><legend>卡片标题</legend><p>卡片正文，一句话就够。</p></fieldset>
+    <table>
+      <thead><tr><th>名称</th><th>数量</th><th>状态</th></tr></thead>
+      <tbody><tr><td>松木</td><td>12</td><td>在库</td></tr><tr><td>白蜡</td><td>3</td><td>缺货</td></tr></tbody>
+    </table>
+  </div>
+  <div class="status-bar"><p class="status-bar-field">就绪</p><p class="status-bar-field">12 项</p></div>
+</div>
+
+</main>
+
+</body>
+</html>

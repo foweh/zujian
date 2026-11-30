@@ -1,0 +1,36 @@
+---
+title: Skip Links
+description: Skip link navigation components for keyboard navigation and screen reader support.
+category: application
+slug: skip-links
+wrapper: h-[300px]
+terms:
+  - navigation
+components:
+  - {
+      title: 'Basic skip link',
+      description: 'Single skip link that appears on focus and jumps to the main content',
+      dark: true,
+    }
+  - {
+      title: 'Multiple skip links in a centered panel',
+      description: 'Skip link panel that appears on focus, with links to navigation, content and footer',
+      dark: true,
+    }
+  - {
+      title: 'Multiple skip links in a full-width bar',
+      description: 'Skip links in a full-width bar that appears on focus, with links to navigation, content and footer',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

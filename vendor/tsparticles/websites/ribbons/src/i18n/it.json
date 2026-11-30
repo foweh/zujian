@@ -1,0 +1,147 @@
+{
+  "languageName": "Italiano",
+  "title": "tsParticles Ribbons | Animazioni JavaScript di nastri per il tuo sito",
+  "description": "Crea animazioni di nastri leggere e personalizzabili per qualsiasi sito. Supporta React, Vue, Angular e Svelte. Gratuito e open source.",
+  "ogTitle": "tsParticles Ribbons | Animazioni JavaScript di nastri per il tuo sito",
+  "ogDescription": "Crea animazioni di nastri leggere e personalizzabili per qualsiasi sito. Supporta React, Vue, Angular e Svelte. Gratuito e open source.",
+  "twitterTitle": "tsParticles Ribbons | Animazioni JavaScript di nastri per il tuo sito",
+  "twitterDescription": "Crea animazioni di nastri leggere e personalizzabili per qualsiasi sito. Supporta React, Vue, Angular e Svelte. Gratuito e open source.",
+  "header": {
+    "about": "Informazioni",
+    "blog": "Blog",
+    "cookie": "Cookie",
+    "privacy": "Privacy",
+    "switchTheme": "Cambia tema",
+    "visitGitHub": "Visita GitHub",
+    "viewSource": "Visualizza il codice su GitHub",
+    "joinDiscord": "Unisciti a Discord",
+    "joinDiscordAria": "Unisciti al Discord di tsParticles",
+    "visitReddit": "Visita Reddit",
+    "visitRedditAria": "Visita tsParticles su Reddit",
+    "visitWebsite": "Visita il sito di tsParticles",
+    "visitWebsiteAria": "Visita il sito di tsParticles",
+    "visitConfetti": "Visita il sito Confetti di tsParticles",
+    "visitConfettiAria": "Visita il sito Confetti di tsParticles",
+    "language": "Lingua"
+  },
+  "intro": {
+    "lead": "Crea animazioni fluide di nastri per il tuo sito con poche righe di JavaScript. tsParticles Ribbons aggiunge effetti dinamici e leggeri che valorizzano le pagine senza rallentarle.",
+    "sub": "Che si tratti di una festa, di uno sfondo interattivo o di un’animazione discreta, i nastri offrono una soluzione elegante che funziona ovunque: niente plugin o Flash, solo Canvas HTML5."
+  },
+  "features": {
+    "title": "Perché scegliere tsParticles Ribbons?",
+    "lightweight": {
+      "title": "Leggero e veloce",
+      "text": "L’intero bundle Ribbons pesa pochi kilobyte compresso. Le animazioni Canvas accelerate via hardware girano a 60 fps, anche sui dispositivi mobili."
+    },
+    "zeroDependencies": {
+      "title": "Nessuna dipendenza",
+      "text": "Usalo con un semplice tag script o installalo da npm. Non servono jQuery, React o strumenti di build, ma si integra con i principali framework."
+    },
+    "customizable": {
+      "title": "Completamente personalizzabile",
+      "text": "Controlla colori, fisica, posizione e tempi. Crea effetti di sfondo discreti o spettacolari raffiche celebrative con poche opzioni."
+    },
+    "crossBrowser": {
+      "title": "Compatibile con i browser",
+      "text": "Funziona nei browser moderni, inclusi Chrome, Firefox, Safari ed Edge. Nei browser meno recenti usa un fallback che mantiene il sito operativo."
+    },
+    "frameworkSupport": {
+      "title": "Supporto ai framework",
+      "text": "Sono disponibili pacchetti ufficiali per React, Vue.js, Angular e Svelte. I componenti gestiscono automaticamente il ciclo di vita del canvas."
+    },
+    "openSource": {
+      "title": "Open source",
+      "text": "Con licenza MIT e supportato dalla community tsParticles. Il codice sorgente è disponibile su GitHub con documentazione ed esempi."
+    }
+  },
+  "usecases": {
+    "title": "Perfetto per",
+    "launches": "Lanci di prodotto e annunci: festeggia le novità con raffiche di nastri che attirano l’attenzione.",
+    "holidays": "Feste e stagioni: aggiungi animazioni a tema per festività, saldi e occasioni speciali.",
+    "backgrounds": "Sfondi interattivi: crea effetti ambientali coinvolgenti che reagiscono alle interazioni senza distrarre.",
+    "gamification": "Gamification e premi: attiva i nastri quando gli utenti completano azioni, ottengono risultati o raggiungono traguardi.",
+    "portfolio": "Portfolio e siti creativi: aggiungi un dettaglio visivo che distingue il tuo portfolio.",
+    "ecommerce": "E-commerce e conversioni: metti in risalto offerte, sconti e acquisti completati con effetti festosi."
+  },
+  "quickstart": {
+    "title": "Avvio rapido",
+    "intro": "Aggiungi nastri a qualsiasi sito in meno di un minuto. Includi lo script e chiama una funzione:",
+    "outroHtml": "Fatto! I nastri cadranno da punti casuali nella parte superiore della pagina. Vuoi personalizzarli? Guarda gli esempi interattivi o leggi la <a href=\"/blog/customization-guide.html\">guida alla personalizzazione</a>."
+  },
+  "share": {
+    "shareThisPage": "Condividi questa pagina",
+    "share": "Condividi",
+    "facebook": "Facebook",
+    "x": "X",
+    "linkedin": "LinkedIn",
+    "reddit": "Reddit",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "copyLink": "Copia link"
+  },
+  "run": "Esegui",
+  "copied": "Copiato",
+  "footer": {
+    "about": "Informazioni",
+    "blog": "Blog",
+    "cookiePolicy": "Informativa sui cookie",
+    "privacyPolicy": "Informativa sulla privacy",
+    "with": "con",
+    "by": "da",
+    "cookiePreferences": "Preferenze cookie"
+  },
+  "cookie": {
+    "title": "Impostazioni privacy",
+    "text": "Scegli come questo sito può usare le tecnologie di analisi e pubblicità. Se disattivi i cookie analitici, continuerà la misurazione anonima senza cookie.",
+    "cookiePolicy": "informativa sui cookie",
+    "analytics": "Cookie analitici",
+    "adsense": "Google AdSense",
+    "rejectAll": "Rifiuta tutto",
+    "saveChoices": "Salva le scelte",
+    "acceptAll": "Accetta tutto"
+  },
+  "modes": {
+    "basic": {
+      "name": "Nastri base",
+      "description": [
+        "Modalità predefinita: i nastri cadono dalla parte superiore della pagina con colori e fisica standard."
+      ]
+    },
+    "colors": {
+      "name": "Colori personalizzati",
+      "description": [
+        "Personalizza i colori per abbinarli al tuo marchio o tema. Usa colori esadecimali, RGB o con nome.",
+        "🔥 Transizione cromatica dall’oceano alla fiamma! 🔥"
+      ]
+    },
+    "multiple": {
+      "name": "Raffiche multiple",
+      "description": ["Genera più raffiche a intervalli diversi per un effetto a cascata."]
+    },
+    "continuous": {
+      "name": "Caduta continua",
+      "description": ["Genera nastri in modo continuo per 8 secondi da posizioni casuali."]
+    },
+    "fixedPosition": {
+      "name": "Posizione fissa",
+      "description": [
+        "Una raffica da un punto fisso (x: 50, y: 0), utile per attivarla da un pulsante o elemento specifico."
+      ]
+    },
+    "customCanvas": {
+      "name": "Canvas personalizzato",
+      "description": [
+        "Limita la visualizzazione dei nastri a una sezione specifica fornendo un tuo elemento canvas."
+      ]
+    },
+    "ribbonsConfetti": {
+      "name": "Coriandoli e nastri",
+      "description": [
+        "Unisci coriandoli e nastri per raddoppiare la festa: i coriandoli scendono dall’alto mentre i nastri attraversano lo schermo. Perfetto per lanci, traguardi e auguri.",
+        "Raddoppia la festa!"
+      ]
+    }
+  }
+}

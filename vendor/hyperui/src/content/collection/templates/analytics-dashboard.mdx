@@ -1,0 +1,61 @@
+---
+title: Analytics Dashboard
+description: An application dashboard template built with Tailwind CSS, combining a sidebar, topbar, stat cards, revenue and order charts, and a data table into a single page. Accessible, responsive and dark mode ready.
+category: templates
+slug: analytics-dashboard
+featured: true
+wrapper: h-[800px]
+terms:
+  - dashboard
+  - full page
+  - application
+  - admin
+  - chart
+components:
+  - {
+      title: 'Overview',
+      description: 'Dashboard overview with a sidebar, key stats, a revenue trend chart, orders by status and recent orders',
+      plugins: ['chart.js'],
+      dark: true,
+    }
+  - {
+      title: 'Customers',
+      description: 'Customers page with new customer stats, customers by plan and a table of all customers',
+      plugins: ['chart.js'],
+      dark: true,
+    }
+  - {
+      title: 'Orders',
+      description: 'Orders page with a chart of orders against the monthly target and a table of all orders',
+      plugins: ['chart.js'],
+      dark: true,
+    }
+  - {
+      title: 'Billing',
+      description: 'Billing page with the current plan, payment method and invoice history',
+      dark: true,
+    }
+  - {
+      title: 'Settings',
+      description: 'Settings page with profile and regional forms and a delete team section',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+import TemplateInterest from '../../../components/TemplateInterest.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>
+
+<TemplateInterest
+  slug={frontmatter.slug}
+  title="A full app version"
+  description="A fuller version is in the works: sign in, onboarding, reports, team members and notifications. Want it?"
+/>

@@ -1,0 +1,195 @@
+import parseValueGroup from '../parser/parse-value-group.js';
+import parseGrid from '../parser/parse-grid.js';
+import generateShape, { shapeWarnings } from '../generator/shapes.js';
+
+import { getPreset } from './preset-size.js';
+
+import { addAlias } from '../lib/fn.js';
+import { isEmpty } from '../lib/type.js';
+import { memo } from '../lib/cache.js';
+
+function resolvePlace(value) {
+    let x, y, rest = [], safe = false;
+    for (let token of parseValueGroup(value)) {
+        if (isEmpty(token)) continue;
+        switch (token) {
+            case 'safe':   safe = true; break;
+            case 'unsafe': safe = false; break;
+            case 'left':   x = '0%';   break;
+            case 'right':  x = '100%'; break;
+            case 'top':    y = '0%';   break;
+            case 'bottom': y = '100%'; break;
+            case 'center': rest.push('50%'); break;
+            default:       rest.push(Number(token) === 0 ? '0%' : token);
+        }
+    }
+    return [x ?? rest.shift() ?? '50%', y ?? rest.shift() ?? '50%', safe];
+}
+
+const SPACE = { symbol: ' ' };
+
+const borderStyles = /^(solid|dotted|dashed|double|groove|ridge|inset|outset)$/;
+const lengthValue = /^([.\d]|calc\(|var\()/;
+const ruleWidths = /^(thin|medium|thick)$/;
+const ruleWidthPx = { thin: '1px', medium: '3px', thick: '5px' };
+
+function completeRule(values) {
+    let i = values.findIndex(v => Number(v));
+    if (i >= 0) values[i] += 'px';
+    if (!values.some(v => borderStyles.test(v))) values.push('solid');
+    return values;
+}
+
+function formatBorder(value) {
+    let values = parseValueGroup(value, SPACE).slice();
+    let [head] = values;
+    if (values.length === 1 && !/^\.?\d/.test(head) && !ruleWidths.test(head)) {
+        values.push('1px');
+    }
+    return completeRule(values).join(' ');
+}
+
+function formatGap(value) {
+    let values = parseValueGroup(value, SPACE).slice();
+    let gap = [];
+    while (gap.length < 2 && values.length && lengthValue.test(values[0])) {
+        let head = values.shift();
+        gap.push(/^[.\d]+$/.test(head) ? head + 'px' : head);
+    }
+    let rowRule = '', columnRule = '';
+    if (values.length) {
+        completeRule(values);
+        let width = values.find(v => lengthValue.test(v) || ruleWidths.test(v));
+        if (width === undefined) {
+            let [row = '1px', column = row] = gap.map(v => /%/.test(v) ? '1px' : v);
+            rowRule = values.concat(row).join(' ');
+            columnRule = values.concat(column).join(' ');
+            width = row;
+        } else {
+            rowRule = columnRule = values.join(' ');
+        }
+        if (!gap.length) {
+            gap.push(ruleWidthPx[width] || width);
+        }
+    }
+    return { gap: gap.join(' '), rowRule, columnRule };
+}
+
+const Property = Object.create(null);
+
+Property.size = (value, { isSpecialSelector, place, grid }) => {
+    let [w, h = w, ratio] = parseValueGroup(value);
+    if (isEmpty(w)) return '';
+    let preset = getPreset(w, h);
+    if (preset) {
+        [w, ratio] = preset;
+        h = 'auto';
+    }
+    let styles = `width:${w};height:${h};`;
+    if (w === 'auto' || h === 'auto') {
+        if (ratio) {
+            if (/^\(.+\)$/.test(ratio)) ratio = ratio.slice(1, -1);
+            else if (!/^calc/.test(ratio)) ratio = `calc(${ratio})`;
+        } else if (isSpecialSelector) {
+            ratio = grid.ratio;
+        }
+        if (ratio) styles += `aspect-ratio: ${ratio};`;
+    }
+    if (place && !isSpecialSelector) {
+        styles += `--_cell-width:${w};--_cell-height:${h};`;
+    }
+    return styles;
+};
+
+export const placeShared = 'width:var(--_cell-width, 25%);height:var(--_cell-height, 25%);';
+
+Property.place = (value, { extra, count }) => {
+    let points = parseValueGroup(value, { noSpace: true });
+    if (points.length > 1) value = points[count - 1];
+    if (isEmpty(value)) return 'display:none;';
+    let [left, top, safe] = resolvePlace(value);
+    return `position:absolute;left:${left};right:calc(100% - ${left});top:${top};bottom:calc(100% - ${top});`
+        + `place-self:${safe ? 'center' : 'unsafe center'};grid-area:unset;`
+        + (extra ? `rotate:${extra}deg;` : '');
+};
+
+Property.grid = (value, options) => {
+    let result = {
+        clip: true,
+        p3d: false,
+    };
+    let temp = parseValueGroup(value, SPACE).map(item => {
+        if (/^row$/i.test(item)) result.flex = 'row';
+        else if (/^col$/i.test(item)) result.flex = 'column';
+        else if (/^border(:|$)/i.test(item)) result.border = '1px solid ' + (item.split(':')[1] || '');
+        else if (/^no-*clip$/i.test(item)) result.clip = false;
+        else if (/^p3d$/i.test(item)) result.p3d = true;
+        else {
+            result.grid ??= parseGrid(item, options.maxGrid);
+            return item;
+        }
+        return '§';
+    });
+
+    let groups = parseValueGroup(temp.join(' '), {
+        symbol: ['/ 2', '+', '^', '*', '~', '∆', '_', 'ß', '|', '§'],
+        noSpace: true,
+        verbose: true
+    });
+    for (let { group, value } of groups) {
+        switch (group) {
+            case '+': result.scale = value; break;
+            case '~': result.translate = value; break;
+            case '_': {
+                let { gap, rowRule, columnRule } = formatGap(value);
+                if (gap) result.gap = gap;
+                if (rowRule) {
+                    result.rowRule = rowRule;
+                    result.columnRule = columnRule;
+                }
+                break;
+            }
+            case '|': result.backdropFilter = value; break;
+            case '^': result.enlarge = parseValueGroup(value, SPACE); break;
+            case '∆': result.persp = parseValueGroup(value, SPACE); break;
+            case '*': {
+                let [head, ...rest] = parseValueGroup(value, SPACE);
+                if (head === 'h') result.hueRotate = rest.join(' ');
+                else result.rotate = value;
+                break;
+            }
+            case '/':
+                if (result.size === undefined) {
+                    result.size = Property.size(value, options);
+                    let [w, h = w] = parseValueGroup(value).map(v => /^([\d.]+)([a-z]+)$/i.exec(v));
+                    if (w && h && w[2] === h[2]) result.aspect = w[1] / h[1];
+                }
+                else result.fill = value;
+                break;
+            case 'ß': result.border = formatBorder(value); break;
+        }
+    }
+    return result;
+};
+
+Property.gap = formatGap;
+
+Property.seed = Property.content = value => value;
+
+const shapeRule = memo(value => {
+    if (value.trim() == 'circle') return 'clip-path:ellipse(50% 50%);';
+    let { clip, preset } = generateShape(value);
+    return preset ? `clip-path:${clip};` : '';
+});
+
+Property.shape = (value, { rules }) => {
+    if (value.trim() == 'none') return '';
+    shapeWarnings(value).forEach(m => rules.warn(m));
+    return shapeRule(value);
+};
+
+export const alias = {
+    'place-cell': 'place',
+};
+
+export default addAlias(Property, alias);

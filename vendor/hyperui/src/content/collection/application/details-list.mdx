@@ -1,0 +1,55 @@
+---
+title: Details Lists
+description: Description list components for structured data. Includes order summaries, striped profiles, bordered cards with actions, row level actions and compact two column lists.
+category: application
+slug: details-list
+terms:
+  - data
+components:
+  - {
+      title: 'Base',
+      description: 'Description list of label and value pairs with dividers, shown as an order summary with a status badge',
+      dark: true,
+    }
+  - {
+      title: 'Striped',
+      description: 'Description list with alternating striped rows for a person profile',
+      dark: true,
+    }
+  - {
+      title: 'Bordered with action',
+      description: 'Bordered card with a header, an edit link that names what it edits and dividers between rows',
+      dark: true,
+    }
+  - {
+      title: 'Striped and bordered',
+      description: 'Striped rows inside a bordered container, with monospace values for technical details',
+      dark: true,
+    }
+  - {
+      title: 'With row actions',
+      description: 'Description list where each row has its own change or manage link',
+      dark: true,
+    }
+  - {
+      title: 'Two columns',
+      description: 'Compact two column list of property facts, with the label and value on one line',
+      dark: true,
+    }
+  - {
+      title: 'Compact key and value pairs',
+      description: 'Narrow list with a label on the left and its value on the right, for side panels',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

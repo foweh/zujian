@@ -1,0 +1,145 @@
+{
+  "languageName": "日本語",
+  "title": "tsParticles Ribbons | Web サイト向け JavaScript リボンアニメーション",
+  "description": "軽量でカスタマイズ可能なリボンアニメーションを作成できます。React、Vue、Angular、Svelte に対応。無料のオープンソースです。",
+  "ogTitle": "tsParticles Ribbons | Web サイト向け JavaScript リボンアニメーション",
+  "ogDescription": "軽量でカスタマイズ可能なリボンアニメーションを作成できます。React、Vue、Angular、Svelte に対応。無料のオープンソースです。",
+  "twitterTitle": "tsParticles Ribbons | Web サイト向け JavaScript リボンアニメーション",
+  "twitterDescription": "軽量でカスタマイズ可能なリボンアニメーションを作成できます。React、Vue、Angular、Svelte に対応。無料のオープンソースです。",
+  "header": {
+    "about": "概要",
+    "blog": "ブログ",
+    "cookie": "Cookie",
+    "privacy": "プライバシー",
+    "switchTheme": "テーマを切り替える",
+    "visitGitHub": "GitHub を開く",
+    "viewSource": "GitHub でソースを表示",
+    "joinDiscord": "Discord に参加",
+    "joinDiscordAria": "tsParticles Discord に参加",
+    "visitReddit": "Reddit を開く",
+    "visitRedditAria": "Reddit で tsParticles を見る",
+    "visitWebsite": "tsParticles サイトを開く",
+    "visitWebsiteAria": "tsParticles サイトを開く",
+    "visitConfetti": "tsParticles Confetti サイトを開く",
+    "visitConfettiAria": "tsParticles Confetti サイトを開く",
+    "language": "言語"
+  },
+  "intro": {
+    "lead": "数行の JavaScript で、Web サイトに流れるリボンアニメーションを追加できます。tsParticles Ribbons は軽快なエフェクトでサイトを彩り、速度を損ないません。",
+    "sub": "お祝い、インタラクティブな背景、控えめな演出など、リボンはどこでも使える上品な方法です。プラグインや Flash は不要で、HTML5 Canvas のみを使用します。"
+  },
+  "features": {
+    "title": "tsParticles Ribbons を選ぶ理由",
+    "lightweight": {
+      "title": "軽量で高速",
+      "text": "圧縮後の Ribbons bundle はわずか数キロバイトです。ハードウェアアクセラレーション対応の Canvas 描画で、モバイルでも 60 fps を実現します。"
+    },
+    "zeroDependencies": {
+      "title": "依存関係なし",
+      "text": "script タグで読み込むか npm でインストールできます。jQuery、React、ビルドツールは不要ですが、主要なフレームワークとも連携できます。"
+    },
+    "customizable": {
+      "title": "自由にカスタマイズ",
+      "text": "色、物理挙動、位置、タイミングを調整できます。少ない設定で控えめな背景から華やかな演出まで作成できます。"
+    },
+    "crossBrowser": {
+      "title": "クロスブラウザー対応",
+      "text": "Chrome、Firefox、Safari、Edge などの最新ブラウザーで動作します。古いブラウザーにもフォールバックがあり、サイトの機能を保てます。"
+    },
+    "frameworkSupport": {
+      "title": "フレームワーク対応",
+      "text": "React、Vue.js、Angular、Svelte の公式パッケージを提供します。専用コンポーネントが canvas のライフサイクルを管理します。"
+    },
+    "openSource": {
+      "title": "オープンソース",
+      "text": "MIT ライセンスで、tsParticles コミュニティが支援しています。GitHub でソース、ドキュメント、例を確認できます。"
+    }
+  },
+  "usecases": {
+    "title": "こんな用途に",
+    "launches": "製品公開やお知らせ：目を引くリボンで新しいリリースをお祝いできます。",
+    "holidays": "祝日や季節の演出：祝日、セール、特別な機会に合わせたアニメーションを追加できます。",
+    "backgrounds": "インタラクティブな背景：コンテンツの邪魔をせず、操作に反応する雰囲気のある演出を作れます。",
+    "gamification": "ゲーミフィケーションと報酬：操作の完了、実績の獲得、目標達成時にリボンを表示できます。",
+    "portfolio": "ポートフォリオやクリエイティブサイト：作品を際立たせる独自の視覚要素を追加できます。",
+    "ecommerce": "EC とコンバージョン：特別オファー、割引、購入完了を華やかなエフェクトで演出できます。"
+  },
+  "quickstart": {
+    "title": "クイックスタート",
+    "intro": "1 分以内に Web サイトへリボンを追加できます。スクリプトを読み込み、関数を 1 つ呼び出します。",
+    "outroHtml": "完了です！ページ上部のランダムな位置からリボンが落ちます。カスタマイズするには、下の例または<a href=\"/blog/customization-guide.html\">カスタマイズガイド</a>をご覧ください。"
+  },
+  "share": {
+    "shareThisPage": "このページを共有",
+    "share": "共有",
+    "facebook": "Facebook",
+    "x": "X",
+    "linkedin": "LinkedIn",
+    "reddit": "Reddit",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "copyLink": "リンクをコピー"
+  },
+  "run": "実行",
+  "copied": "コピーしました",
+  "footer": {
+    "about": "概要",
+    "blog": "ブログ",
+    "cookiePolicy": "Cookie ポリシー",
+    "privacyPolicy": "プライバシーポリシー",
+    "with": "提供",
+    "by": "作成",
+    "cookiePreferences": "Cookie の設定"
+  },
+  "cookie": {
+    "title": "プライバシー設定",
+    "text": "このサイトでの分析および広告技術の使用方法を選択してください。分析 Cookie を無効にしても、Cookie を使用しない匿名測定は有効です。",
+    "cookiePolicy": "Cookie ポリシー",
+    "analytics": "分析 Cookie",
+    "adsense": "Google AdSense",
+    "rejectAll": "すべて拒否",
+    "saveChoices": "選択を保存",
+    "acceptAll": "すべて許可"
+  },
+  "modes": {
+    "basic": {
+      "name": "基本のリボン",
+      "description": [
+        "デフォルトモードでは、標準の色と物理挙動でページ上部のランダムな位置からリボンが落ちます。"
+      ]
+    },
+    "colors": {
+      "name": "カスタムカラー",
+      "description": [
+        "ブランドやテーマに合わせて色を変更できます。HEX、RGB、色名を指定できます。",
+        "🔥 海から炎へ移り変わるカラー！🔥"
+      ]
+    },
+    "multiple": {
+      "name": "複数のバースト",
+      "description": ["タイミングをずらして複数のバーストを発生させ、重なり合う演出を作れます。"]
+    },
+    "continuous": {
+      "name": "連続落下",
+      "description": ["ランダムな位置から 8 秒間リボンを連続して発生させます。"]
+    },
+    "fixedPosition": {
+      "name": "固定位置",
+      "description": [
+        "固定点 (x: 50, y: 0) から一度に発生します。ボタンや特定の要素からの起動に便利です。"
+      ]
+    },
+    "customCanvas": {
+      "name": "カスタム Canvas",
+      "description": ["独自の canvas 要素を指定して、リボンをページ内の特定の領域に限定できます。"]
+    },
+    "ribbonsConfetti": {
+      "name": "紙吹雪とリボン",
+      "description": [
+        "紙吹雪とリボンを組み合わせてお祝いを盛り上げます。紙吹雪が上から舞い、リボンが画面を流れます。製品公開、節目、季節の挨拶に最適です。",
+        "お祝いを2倍に！"
+      ]
+    }
+  }
+}

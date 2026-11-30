@@ -1,0 +1,38 @@
+---
+title: Tables
+description: Responsive table components for displaying data in dashboards, admin panels, and web applications with bordered, striped, and sticky header options.
+category: application
+slug: tables
+wrapper: h-[400px]
+terms:
+  - data
+components:
+  - {
+      title: 'Base',
+      description: 'Simple table with a header row and no extra styling',
+      dark: true,
+    }
+  - { title: 'Bordered', description: 'Table with a border and dividers between rows', dark: true }
+  - { title: 'Striped', description: 'Table with alternating striped rows', dark: true }
+  - {
+      title: 'Sticky headings',
+      description: 'Scrollable table whose header row stays fixed while the rows scroll',
+      dark: true,
+    }
+  - {
+      title: 'Sticky first column',
+      description: 'Wide table that keeps the first column in place while scrolling sideways',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

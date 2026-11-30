@@ -1,0 +1,53 @@
+---
+title: Announcements
+description: Discover announcement components built with Tailwind CSS. These responsive, accessible banners and notification bars are perfect for marketing websites, SaaS products, and eCommerce stores. Easily highlight updates, promotions, or important messages with customizable UI elements optimized for SEO and user engagement.
+category: marketing
+slug: announcements
+wrapper: h-[200px]
+terms:
+  - banner
+  - feedback
+  - notification
+components:
+  - {
+      title: 'Base',
+      description: 'Full width promotional bar with a message and a link that says where it goes',
+      dark: true,
+    }
+  - {
+      title: 'With dismiss',
+      description: 'Announcement bar with a link and a dismiss button that removes it',
+      dark: true,
+    }
+  - {
+      title: 'Fixed bottom',
+      description: 'Notice fixed to the bottom of the screen with a link and a Got it button',
+      dark: true,
+    }
+  - {
+      title: 'Floating card',
+      description: 'Floating card in the corner with a title, a short message, a link and a dismiss button',
+      dark: true,
+    }
+  - {
+      title: 'Sale countdown',
+      description: 'High contrast sale bar with the end date and a call to action button',
+      dark: true,
+    }
+  - {
+      title: 'Pill',
+      description: 'Small pill announcement with a New label, linking to the release',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

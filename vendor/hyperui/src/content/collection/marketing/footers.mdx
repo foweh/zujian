@@ -1,0 +1,53 @@
+---
+title: Footers
+description: Explore our collection of responsive footer components, designed with Tailwind CSS. These customizable website footers enhance user navigation, SEO, and brand presence while maintaining accessibility and performance standards.
+category: marketing
+slug: footers
+featured: true
+terms:
+  - layout
+  - navigation
+components:
+  - {
+      title: 'Large with newsletter',
+      description: 'Large footer with a labelled newsletter form, three link columns, legal links and social links',
+      dark: true,
+      plugins: ['@tailwindcss/forms'],
+    }
+  - {
+      title: 'Centered',
+      description: 'Centered footer with the logo, a line of links, social links and the copyright',
+      dark: true,
+    }
+  - {
+      title: 'Row',
+      description: 'Footer with the logo, links and social links in a row, and legal links below',
+      dark: true,
+    }
+  - {
+      title: 'With call to action',
+      description: 'Footer with a call to action band above the link columns',
+      dark: true,
+    }
+  - {
+      title: 'Company info',
+      description: 'Footer with the address, opening hours and contact details beside link columns',
+      dark: true,
+    }
+  - {
+      title: 'Slim with back to top',
+      description: 'Slim footer with the copyright, legal links and a back to top link',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

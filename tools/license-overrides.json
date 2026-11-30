@@ -1,0 +1,51 @@
+{
+  "_note": "机器识别不出来、或识别出来会误导人的许可，人工核对后写在这里。tools/fetch.py --relint 会应用它。",
+  "typed-js": {
+    "spdx": "GPL-3.0",
+    "class": "copyleft",
+    "source": "LICENSE.txt",
+    "note": "2026 年的新版改成了 GPL-3.0（老版本是 MIT），仓库里另有 LIMITED/UNLIMITED_COMMERCIAL_LICENSE.md 可买。拿来用之前看清楚版本。"
+  },
+  "hover-css": {
+    "spdx": "custom-noncommercial",
+    "class": "unknown",
+    "source": "人工核对 license.txt",
+    "note": "个人/开源项目免费，商用需购买授权（dual license）。不是 MIT，拿进商业项目前必须买。"
+  },
+  "loadingio": {
+    "spdx": "CC0-1.0",
+    "class": "permissive",
+    "source": "package.json",
+    "note": "package.json 写 CC0-1.0；仓库根目录没有 LICENSE 文件。"
+  },
+  "scrollreveal": {
+    "spdx": "GPL-3.0",
+    "class": "copyleft",
+    "source": "package.json",
+    "note": "package.json 写 GPL-3.0（README 另提商业授权），闭源商用别直接拷。"
+  },
+  "trianglify": {
+    "spdx": "GPL-3.0",
+    "class": "copyleft",
+    "source": "LICENSE",
+    "note": "GPL-3.0，传染性。做背景图生成自己实现更省事。"
+  },
+  "introjs": {
+    "spdx": "AGPL-3.0",
+    "class": "copyleft",
+    "source": "LICENSE",
+    "note": "AGPL-3.0：连服务端使用都要求开源，慎用。"
+  },
+  "tailwind-landing": {
+    "spdx": "custom",
+    "class": "unknown",
+    "source": "人工核对",
+    "note": "Cruip 模板许可：个人/商用项目免费，但不能把这个模板本身再分发出去卖。"
+  },
+  "daisyui": {
+    "spdx": "MIT",
+    "class": "permissive",
+    "source": "GitHub 仓库元数据（仓库内无 LICENSE 文件，packages/ 里也没有）",
+    "note": "npm 包与官方文档都写 MIT，仓库里缺 LICENSE 文件，属仓库疏漏。"
+  }
+}

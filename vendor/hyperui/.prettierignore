@@ -1,0 +1,25 @@
+# build output
+dist/
+
+# generated types
+.astro/
+*.d.ts
+
+# dependencies
+node_modules/
+pnpm-lock.yaml
+
+# vs code
+.vscode/
+
+# css
+public/*.css
+
+# wrangler config
+wrangler.jsonc
+
+# agents
+.agents/
+
+# wrangler local state
+.wrangler/

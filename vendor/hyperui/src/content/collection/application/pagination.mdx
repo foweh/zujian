@@ -1,0 +1,40 @@
+---
+title: Pagination
+description: Responsive pagination components for page navigation in web applications, dashboards, and data tables with numbered links and previous/next buttons.
+category: application
+slug: pagination
+wrapper: h-[200px]
+terms:
+  - filter
+  - navigation
+  - page
+  - pagination
+components:
+  - {
+      title: 'Navigation',
+      description: 'Pagination with previous and next arrows and numbered page links',
+      dark: true,
+    }
+  - {
+      title: 'Input',
+      description: 'Pagination with a number input for jumping to a page, between previous and next',
+      dark: true,
+      plugins: ['@tailwindcss/forms'],
+    }
+  - {
+      title: 'X/Y',
+      description: 'Minimal pagination showing the current page as "2/12" between previous and next',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

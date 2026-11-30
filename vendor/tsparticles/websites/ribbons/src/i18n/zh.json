@@ -1,0 +1,141 @@
+{
+  "languageName": "简体中文",
+  "title": "tsParticles Ribbons | 网站 JavaScript 飘带动画",
+  "description": "为网站创建轻量、可自定义的飘带动画。支持 React、Vue、Angular 和 Svelte。免费开源。",
+  "ogTitle": "tsParticles Ribbons | 网站 JavaScript 飘带动画",
+  "ogDescription": "为网站创建轻量、可自定义的飘带动画。支持 React、Vue、Angular 和 Svelte。免费开源。",
+  "twitterTitle": "tsParticles Ribbons | 网站 JavaScript 飘带动画",
+  "twitterDescription": "为网站创建轻量、可自定义的飘带动画。支持 React、Vue、Angular 和 Svelte。免费开源。",
+  "header": {
+    "about": "关于",
+    "blog": "博客",
+    "cookie": "Cookie",
+    "privacy": "隐私",
+    "switchTheme": "切换主题",
+    "visitGitHub": "访问 GitHub",
+    "viewSource": "在 GitHub 查看源码",
+    "joinDiscord": "加入 Discord",
+    "joinDiscordAria": "加入 tsParticles Discord",
+    "visitReddit": "访问 Reddit",
+    "visitRedditAria": "在 Reddit 访问 tsParticles",
+    "visitWebsite": "访问 tsParticles 网站",
+    "visitWebsiteAria": "访问 tsParticles 网站",
+    "visitConfetti": "访问 tsParticles Confetti 网站",
+    "visitConfettiAria": "访问 tsParticles Confetti 网站",
+    "language": "语言"
+  },
+  "intro": {
+    "lead": "只需几行 JavaScript，即可为网站创建流畅的飘带动画。tsParticles Ribbons 提供轻量、动感的效果，让页面更出彩且不会拖慢速度。",
+    "sub": "无论是庆祝活动、交互式背景还是细腻的氛围动画，飘带都是优雅且通用的方案：无需插件或 Flash，只使用 HTML5 Canvas。"
+  },
+  "features": {
+    "title": "为什么选择 tsParticles Ribbons？",
+    "lightweight": {
+      "title": "轻量快速",
+      "text": "压缩后的 Ribbons bundle 只有几 KB。硬件加速的 Canvas 动画可达 60 fps，在移动设备上也很流畅。"
+    },
+    "zeroDependencies": {
+      "title": "零依赖",
+      "text": "使用简单的 script 标签或通过 npm 安装。无需 jQuery、React 或构建工具，同时也能轻松集成主流框架。"
+    },
+    "customizable": {
+      "title": "完全可定制",
+      "text": "控制颜色、物理效果、位置和时长。用少量选项创建细腻背景或醒目的庆祝动画。"
+    },
+    "crossBrowser": {
+      "title": "跨浏览器兼容",
+      "text": "支持 Chrome、Firefox、Safari、Edge 等现代浏览器，并为旧浏览器提供备用方案，确保网站可用。"
+    },
+    "frameworkSupport": {
+      "title": "支持框架",
+      "text": "提供 React、Vue.js、Angular 和 Svelte 官方包。专用组件会自动管理 canvas 生命周期。"
+    },
+    "openSource": {
+      "title": "开源",
+      "text": "采用 MIT 许可并由 tsParticles 社区支持。GitHub 提供完整源码、文档和示例。"
+    }
+  },
+  "usecases": {
+    "title": "适用于",
+    "launches": "产品发布与公告：用醒目的飘带效果庆祝新版本并吸引注意。",
+    "holidays": "节日与季节主题：为节日、促销和特别活动添加应景动画。",
+    "backgrounds": "交互式背景：创建可响应用户交互、又不干扰内容的氛围效果。",
+    "gamification": "游戏化与奖励：在用户完成操作、获得成就或达成目标时触发飘带。",
+    "portfolio": "作品集与创意网站：添加独特视觉元素，让作品集脱颖而出。",
+    "ecommerce": "电商与转化：用庆祝效果突出特别优惠、折扣揭晓和成功购买。"
+  },
+  "quickstart": {
+    "title": "快速开始",
+    "intro": "不到一分钟即可为网站添加飘带。引入脚本并调用一个函数：",
+    "outroHtml": "完成！飘带会从页面顶部的随机位置落下。可查看下方交互示例，或阅读<a href=\"/blog/customization-guide.html\">自定义指南</a>进行调整。"
+  },
+  "share": {
+    "shareThisPage": "分享此页面",
+    "share": "分享",
+    "facebook": "Facebook",
+    "x": "X",
+    "linkedin": "LinkedIn",
+    "reddit": "Reddit",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "copyLink": "复制链接"
+  },
+  "run": "运行",
+  "copied": "已复制",
+  "footer": {
+    "about": "关于",
+    "blog": "博客",
+    "cookiePolicy": "Cookie 政策",
+    "privacyPolicy": "隐私政策",
+    "with": "由",
+    "by": "来自",
+    "cookiePreferences": "Cookie 偏好设置"
+  },
+  "cookie": {
+    "title": "隐私设置",
+    "text": "选择此网站如何使用分析和广告技术。停用分析 Cookie 后，匿名无 Cookie 测量仍会启用。",
+    "cookiePolicy": "Cookie 政策",
+    "analytics": "分析 Cookie",
+    "adsense": "Google AdSense",
+    "rejectAll": "全部拒绝",
+    "saveChoices": "保存选择",
+    "acceptAll": "全部接受"
+  },
+  "modes": {
+    "basic": {
+      "name": "基础飘带",
+      "description": ["默认模式：飘带从页面顶部随机位置落下，使用默认颜色和物理效果。"]
+    },
+    "colors": {
+      "name": "自定义颜色",
+      "description": [
+        "自定义飘带颜色以匹配品牌或主题。支持 HEX、RGB 和颜色名称。",
+        "🔥 从海洋到火焰的颜色渐变！🔥"
+      ]
+    },
+    "multiple": {
+      "name": "多次喷发",
+      "description": ["以错开的时间触发多次飘带喷发，形成层叠效果。"]
+    },
+    "continuous": {
+      "name": "持续飘落",
+      "description": ["从随机位置持续生成飘带 8 秒。"]
+    },
+    "fixedPosition": {
+      "name": "固定位置",
+      "description": ["从固定位置 (x: 50, y: 0) 喷发，适合由按钮或指定元素触发。"]
+    },
+    "customCanvas": {
+      "name": "自定义画布",
+      "description": ["提供自己的 canvas 元素，将飘带限制在页面的特定区域。"]
+    },
+    "ribbonsConfetti": {
+      "name": "彩纸与飘带",
+      "description": [
+        "将彩纸和飘带结合，带来双倍庆祝效果：彩纸从上方落下，飘带在屏幕中飞舞，适合产品发布、里程碑和节日问候。",
+        "双倍庆祝！"
+      ]
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "embla-carousel-playground-vanilla",
+  "private": true,
+  "version": "9.0.0-rc04",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "echo \"Info: no tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "embla-carousel": "9.0.0-rc04"
+  },
+  "devDependencies": {
+    "typescript": "~5.6.2",
+    "vite": "6.4.2"
+  }
+}

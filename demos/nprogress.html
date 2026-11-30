@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>nprogress</title>
+<link rel="stylesheet" href="../../vendor/nprogress/nprogress.css">
+<style>
+  html,body{margin:0;height:100%;font:14px/1.6 -apple-system,"PingFang SC",sans-serif;background:#f6f8fa;color:#24292f}
+  .wrap{max-width:720px;margin:0 auto;padding:26px}
+  h3{margin:0 0 6px;font-size:15px}
+  p{margin:0 0 16px;color:#57606a}
+  button{font:600 14px/1 inherit;padding:10px 16px;border-radius:8px;border:1px solid #d0d7de;
+         background:#fff;cursor:pointer;margin-right:8px}
+  button:active{transform:scale(.98)}
+  .hint{font-size:12px;color:#8b949e;margin-top:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h3>nprogress · 顶部细进度条</h3>
+  <p>点一下看它跑：上升 → 卡在 80% 左右 → 结束时瞬间拉满，然后淡出。</p>
+  <button id="run">跑一次</button>
+  <button id="finish">直接完成</button>
+  <div class="hint">真实用法只有三行：<code>NProgress.start()</code> / <code>NProgress.inc()</code> / <code>NProgress.done()</code></div>
+</div>
+<script src="../../vendor/nprogress/nprogress.js"></script>
+<script>
+  NProgress.configure({ showSpinner: true, trickleSpeed: 120 });
+  document.getElementById('run').onclick = function () {
+    NProgress.start();
+    setTimeout(function () { NProgress.set(0.4); }, 700);
+    setTimeout(function () { NProgress.set(0.8); }, 1500);
+    setTimeout(function () { NProgress.done(); }, 2600);
+  };
+  document.getElementById('finish').onclick = function () {
+    NProgress.start(); setTimeout(function () { NProgress.done(); }, 600);
+  };
+  setTimeout(function () { document.getElementById('run').click(); }, 900);
+</script>
+</body>
+</html>

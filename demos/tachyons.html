@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>tachyons</title>
+<link rel="stylesheet" href="../vendor/tachyons/css/tachyons.css">
+<style>
+    /* 只做版面，不碰字体/颜色/圆角 —— 那都是被比较对象自己的事 */
+    html, body { margin: 0; }
+    .zj-wrap { max-width: 780px; margin: 0 auto; padding: 24px 26px 40px; }
+    .zj-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 14px 0; }
+    .zj-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .zj-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .zj-label { margin: 10px 0 4px; }
+    .zj-table { width: 100%; }
+    .zj-cell { border: 1px dotted rgba(128,128,128,.45); border-radius: 10px;
+               padding: 16px; display: flex; flex-direction: column; gap: 10px;
+               align-items: center; justify-content: center; min-height: 96px; }
+    .zj-cell-name { font: 11px/1.3 ui-monospace, monospace; opacity: .55;
+                    word-break: break-all; text-align: center; }
+    .zj-tag { font: 11px/1 ui-monospace, monospace; opacity: .5; }
+</style>
+</head>
+<body>
+<main class="zj-wrap">
+<h1 class="f2 fw6 dark-gray">Nordic Notes</h1>
+<p class="zj-tag">同一份内容 · 只换样式库</p>
+<p class="lh-copy measure dark-gray">这是一段正文，用来比较行高、字距、段间距。链接在这里：<a class="link blue underline" href="#">一个链接</a>。</p>
+
+<div class="cf">
+  <div class="fl w-50 pr2"><div class="ba b--black-10 pa3 br2"><h3 class="f5 mt0">卡片标题</h3><p class="lh-copy mv0">卡片正文，一句话就够。</p></div></div>
+  <div class="fl w-50 pl2"><div class="ba b--black-10 pa3 br2"><h3 class="f5 mt0">卡片标题</h3><p class="lh-copy mv0">卡片正文，一句话就够。</p></div></div>
+</div>
+
+<h2 class="f4 mt4">表单</h2>
+<label class="db f6 gray mb1" for="zj-text">文本</label>
+<input class="input-reset ba b--black-20 pa2 mb3 w-100 br2" id="zj-text" type="text" placeholder="输入点什么">
+<label class="db f6 gray mb1" for="zj-sel">下拉</label>
+<select class="ba b--black-20 pa2 mb3 w-100 br2" id="zj-sel"><option>选项一</option><option>选项二</option></select>
+<label class="f6"><input class="mr2" type="checkbox" checked> 记住我</label>
+
+<div class="mt3">
+  <button class="f6 link dim br2 ph3 pv2 mb2 dib white bg-dark-blue bn">主要按钮</button>
+  <button class="f6 link dim br2 ph3 pv2 mb2 dib dark-blue bg-white ba b--black-20">次要按钮</button>
+  <button class="f6 br2 ph3 pv2 mb2 dib gray bg-near-white bn" disabled>禁用</button>
+</div>
+
+<table class="f6 w-100 mt3" cellspacing="0">
+  <thead><tr class="bb b--black-20 tl"><th class="pv2">名称</th><th class="pv2">数量</th><th class="pv2">状态</th></tr></thead>
+  <tbody><tr class="bb b--black-10"><td class="pv2">松木</td><td class="pv2">12</td><td class="pv2">在库</td></tr>
+  <tr class="bb b--black-10"><td class="pv2">白蜡</td><td class="pv2">3</td><td class="pv2">缺货</td></tr></tbody>
+</table>
+
+</main>
+
+</body>
+</html>

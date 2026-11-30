@@ -1,0 +1,149 @@
+{
+  "languageName": "Español",
+  "title": "tsParticles Ribbons | Animaciones JavaScript de cintas para tu web",
+  "description": "Crea animaciones de cintas ligeras y personalizables para cualquier web. Compatible con React, Vue, Angular y Svelte. Gratis y de código abierto.",
+  "ogTitle": "tsParticles Ribbons | Animaciones JavaScript de cintas para tu web",
+  "ogDescription": "Crea animaciones de cintas ligeras y personalizables para cualquier web. Compatible con React, Vue, Angular y Svelte. Gratis y de código abierto.",
+  "twitterTitle": "tsParticles Ribbons | Animaciones JavaScript de cintas para tu web",
+  "twitterDescription": "Crea animaciones de cintas ligeras y personalizables para cualquier web. Compatible con React, Vue, Angular y Svelte. Gratis y de código abierto.",
+  "header": {
+    "about": "Acerca de",
+    "blog": "Blog",
+    "cookie": "Cookies",
+    "privacy": "Privacidad",
+    "switchTheme": "Cambiar tema",
+    "visitGitHub": "Visitar GitHub",
+    "viewSource": "Ver el código en GitHub",
+    "joinDiscord": "Unirse a Discord",
+    "joinDiscordAria": "Unirse al Discord de tsParticles",
+    "visitReddit": "Visitar Reddit",
+    "visitRedditAria": "Visitar tsParticles en Reddit",
+    "visitWebsite": "Visitar el sitio de tsParticles",
+    "visitWebsiteAria": "Visitar el sitio de tsParticles",
+    "visitConfetti": "Visitar el sitio Confetti de tsParticles",
+    "visitConfettiAria": "Visitar el sitio Confetti de tsParticles",
+    "language": "Idioma"
+  },
+  "intro": {
+    "lead": "Crea animaciones fluidas de cintas para tu web con unas pocas líneas de JavaScript. tsParticles Ribbons añade efectos dinámicos y ligeros que realzan el sitio sin ralentizarlo.",
+    "sub": "Para una celebración, un fondo interactivo o una animación sutil, las cintas son una solución elegante que funciona en todas partes: sin plugins ni Flash, solo Canvas HTML5."
+  },
+  "features": {
+    "title": "¿Por qué elegir tsParticles Ribbons?",
+    "lightweight": {
+      "title": "Ligero y rápido",
+      "text": "El bundle de Ribbons comprimido ocupa solo unos pocos kilobytes. Las animaciones Canvas aceleradas por hardware funcionan a 60 fps, incluso en móviles."
+    },
+    "zeroDependencies": {
+      "title": "Sin dependencias",
+      "text": "Úsalo con una etiqueta script o instálalo con npm. No necesitas jQuery, React ni herramientas de compilación, aunque se integra con los principales frameworks."
+    },
+    "customizable": {
+      "title": "Totalmente personalizable",
+      "text": "Controla colores, física, posición y tiempos. Crea efectos de fondo sutiles o celebraciones espectaculares con pocas opciones."
+    },
+    "crossBrowser": {
+      "title": "Compatible con navegadores",
+      "text": "Funciona en navegadores modernos como Chrome, Firefox, Safari y Edge. Incluye una alternativa para que los navegadores antiguos sigan funcionando."
+    },
+    "frameworkSupport": {
+      "title": "Compatible con frameworks",
+      "text": "Hay paquetes oficiales para React, Vue.js, Angular y Svelte. Los componentes gestionan automáticamente el ciclo de vida del canvas."
+    },
+    "openSource": {
+      "title": "Código abierto",
+      "text": "Con licencia MIT y el apoyo de la comunidad tsParticles. El código está en GitHub junto con documentación y ejemplos."
+    }
+  },
+  "usecases": {
+    "title": "Ideal para",
+    "launches": "Lanzamientos y anuncios: celebra novedades con ráfagas de cintas que llaman la atención.",
+    "holidays": "Fiestas y temporadas: añade animaciones festivas para celebraciones, rebajas y ocasiones especiales.",
+    "backgrounds": "Fondos interactivos: crea efectos ambientales que responden a la interacción sin distraer del contenido.",
+    "gamification": "Gamificación y recompensas: activa las cintas cuando los usuarios completan acciones o alcanzan objetivos.",
+    "portfolio": "Portfolios y sitios creativos: añade un detalle visual que hace destacar tu portfolio.",
+    "ecommerce": "Comercio electrónico y conversiones: destaca ofertas, descuentos y compras completadas con efectos festivos."
+  },
+  "quickstart": {
+    "title": "Inicio rápido",
+    "intro": "Añade cintas a cualquier web en menos de un minuto. Incluye el script y llama a una función:",
+    "outroHtml": "¡Listo! Las cintas caerán desde posiciones aleatorias en la parte superior. Para personalizarlas, consulta los ejemplos interactivos o la <a href=\"/blog/customization-guide.html\">guía de personalización</a>."
+  },
+  "share": {
+    "shareThisPage": "Compartir esta página",
+    "share": "Compartir",
+    "facebook": "Facebook",
+    "x": "X",
+    "linkedin": "LinkedIn",
+    "reddit": "Reddit",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "copyLink": "Copiar enlace"
+  },
+  "run": "Ejecutar",
+  "copied": "Copiado",
+  "footer": {
+    "about": "Acerca de",
+    "blog": "Blog",
+    "cookiePolicy": "Política de cookies",
+    "privacyPolicy": "Política de privacidad",
+    "with": "con",
+    "by": "por",
+    "cookiePreferences": "Preferencias de cookies"
+  },
+  "cookie": {
+    "title": "Configuración de privacidad",
+    "text": "Elige cómo puede usar este sitio las tecnologías de análisis y publicidad. Si desactivas las cookies de análisis, se mantiene la medición anónima sin cookies.",
+    "cookiePolicy": "política de cookies",
+    "analytics": "Cookies de análisis",
+    "adsense": "Google AdSense",
+    "rejectAll": "Rechazar todo",
+    "saveChoices": "Guardar opciones",
+    "acceptAll": "Aceptar todo"
+  },
+  "modes": {
+    "basic": {
+      "name": "Cintas básicas",
+      "description": [
+        "Modo predeterminado: las cintas caen desde la parte superior con los colores y la física estándar."
+      ]
+    },
+    "colors": {
+      "name": "Colores personalizados",
+      "description": [
+        "Personaliza los colores para que coincidan con tu marca o tema. Usa colores hexadecimales, RGB o con nombre.",
+        "🔥 ¡Transición de color del océano a la llama! 🔥"
+      ]
+    },
+    "multiple": {
+      "name": "Ráfagas múltiples",
+      "description": [
+        "Genera varias ráfagas con tiempos escalonados para crear un efecto en cascada."
+      ]
+    },
+    "continuous": {
+      "name": "Caída continua",
+      "description": ["Genera cintas sin parar durante 8 segundos desde posiciones aleatorias."]
+    },
+    "fixedPosition": {
+      "name": "Posición fija",
+      "description": [
+        "Una ráfaga desde un punto fijo (x: 50, y: 0), útil para activarla desde un botón o elemento concreto."
+      ]
+    },
+    "customCanvas": {
+      "name": "Canvas personalizado",
+      "description": [
+        "Limita las cintas a una sección concreta proporcionando tu propio elemento canvas."
+      ]
+    },
+    "ribbonsConfetti": {
+      "name": "Confeti y cintas",
+      "description": [
+        "Combina confeti y cintas para celebrar por partida doble: el confeti cae desde arriba y las cintas cruzan la pantalla. Ideal para lanzamientos, hitos y felicitaciones.",
+        "¡El doble de celebración!"
+      ]
+    }
+  }
+}

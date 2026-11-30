@@ -1,0 +1,35 @@
+abbr {
+  cursor: help;
+}
+
+button,
+summary,
+[type="button"],
+[type="reset"],
+[type="submit"],
+[type="color"],
+[type="file"],
+[type="range"],
+label > [type="checkbox"]:enabled,
+label > [type="radio"]:enabled {
+  cursor: pointer;
+}
+
+[readonly] {
+  cursor: default;
+}
+
+:disabled,
+[aria-disabled="true"],
+[type="checkbox"][id]:disabled + [for],
+[type="radio"][id]:disabled + [for] {
+  cursor: not-allowed;
+}
+
+[draggable="true"] {
+  cursor: grab;
+}
+
+[draggable="true"]:active {
+  cursor: grabbing;
+}

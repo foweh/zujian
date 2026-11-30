@@ -1,0 +1,106 @@
+# zujian · 前端组件素材库（自选）
+
+从 GitHub 抓下来的一批**能直接拿来用**的前端东西：CSS 基架、按钮/hover、加载动画、文字特效、
+滚动入场、SVG 手绘、背景粒子/WebGL、弹窗提示引导、轮播、表单增强、整页模板。
+
+用法分两半：
+
+1. **看**——本机开一个投票台，`iframe` 里跑的是真代码，不是截图。`←` 不喜欢，`→` 喜欢，
+   `Backspace` 撤销，`空格` 跳过。随时关掉，下次打开从没投的那一个继续。
+2. **拿**——投票结果统计出来，`净好感` 高的那几类，直接去 `vendor/<id>/` 拷源码走。
+
+## 进度（2026-11-30）
+
+| 轮次 | 内容 | 状态 |
+| --- | --- | --- |
+| 1 | CSS 框架 / 拟物皮肤 / 按钮特效 / 加载动画，35 个库 | **可以投了**（demo 全过渲染检查） |
+| u1 | uiverse 社区组件抽样 108 个，11 类 | **可以投了** |
+| 2 | 文字特效 / 滚动入场 / SVG 手绘（17 个 JS 库） | 源码已抓，demo 待写 |
+| 3 | 背景粒子 / WebGL / 弹窗提示 / 轮播 / 表单增强（23 个） | 源码已抓，demo 待写 |
+| 4 | 整页模板与 Tailwind 组件集（5 个） | 源码已抓，demo 待写 |
+
+第 2~4 轮都是要 JS 初始化的库，每个得单独写一小段初始化代码 —— 不能套统一样板，
+硬套出来的 demo 是假的（点了不动 / 报错），那种数据比不投还糟。
+
+## 为什么是 iframe 而不是截图
+
+截图会骗人（尺寸、缩放、上下文都不对），而且你明确说过别把图传 GitHub。
+`iframe` 里跑的就是仓库里那份文件，你投的喜欢和将来拷走的代码是同一个东西。
+
+## 跑起来
+
+```bash
+python3 dev/vote_server.py                 # 默认 http://127.0.0.1:8789
+```
+
+三个入口，按想投的东西选：
+
+| 投什么 | 地址 |
+| --- | --- |
+| 第 1 轮：CSS 框架 / 拟物皮肤 / 按钮特效 / 加载动画（35 个库） | `http://127.0.0.1:8789/preview/vote.html?round=1` |
+| uiverse 社区组件（108 个，11 类） | `http://127.0.0.1:8789/preview/vote.html?round=u1` |
+| 只投 uiverse 的按钮这一类（控制变量：一次只比同类） | `...?round=u1&cat=Buttons` |
+
+按键：`←` 不喜欢 · `→` 喜欢 · `Backspace` 撤销 · `空格` 跳过 · `p` 暂停。
+
+投票日志追加写 `out/votes-r<轮次>.jsonl`，每投一次立即 fsync —— 断电也不丢。
+关了浏览器、关了机、隔天回来，打开同一个地址就从**没投过的第一个**接着来。
+`out/` 里的日志是**真凭据**，进 git，别删。
+
+## 统计
+
+```bash
+python3 tools/analyze-votes.py --round 1        # → docs/统计-r1.md + out/stats-r1.json
+python3 tools/analyze-votes.py --round u1
+```
+
+## 自检（改完 demo 一定要跑）
+
+```bash
+python3 tools/check-demos.py --round 1 --deep   # 每个页面引用的资源是不是都取得到
+node    tools/verify-render.js --round 1        # 真 Chrome 渲染：报错 / 空白 / 样式没生效
+node    tools/smoke.js --round 1                # 投票台本身能不能用
+```
+
+`verify-render.js` 的"样式没生效"是拿**同样 markup 但不加载库 css** 的页面当对照组比的：
+指纹一样就说明库的样式根本没起作用 —— 这种 demo 在投票台上看起来像"这个库很丑"，
+其实是我把路径写错了。不能让它污染投票数据。
+
+## 目录
+
+| 路径 | 是什么 |
+| --- | --- |
+| `catalog.json` | 源清单：81 个仓库，id / 类别 / 许可 / 预览方式 |
+| `tools/verify-catalog.py` | 校验每个仓库真的存在（走 git 协议，不吃 GitHub API 限额） |
+| `tools/fetch.py` | 浅克隆 + 镜像兜底 + 剪裁（去 .git / node_modules / 大图 / 视频 / 大字体）+ 许可识别；`--relint` 只重跑许可识别 |
+| `tools/gen-demos.py` | 生成统一样板 demo（控制变量的核心：同一份 markup，只换库） |
+| `tools/gen-uiverse.py` | 从 3802 个社区组件里等距抽样，生成一轮清单 |
+| `tools/analyze-votes.py` | 统计净好感 / 分类均值 / 许可分布 |
+| `tools/check-demos.py` | 静态检查：页面引用的资源是否都 200 |
+| `tools/verify-render.js` | 真 Chrome 渲染检查：报错 / 空白 / 样式没生效 / 裂图 |
+| `tools/smoke.js` | 投票台冒烟测试（只读，不会污染真日志） |
+| `dev/vote_server.py` | 投票日志服务，只用标准库 |
+| `preview/vote.html` | 投票台 |
+| `vendor/<id>/` | 剪裁后的源码，**唯一可直接再分发的东西** |
+| `demos/<id>.html` | 生成出来的统一样板 |
+| `out/votes-r*.jsonl` | 投票日志 |
+| `docs/统计-r*.md` | 给人看的结论 |
+
+## 许可
+
+抓取时读每个仓库的 `LICENSE` 自动归类：
+
+- `permissive`（MIT / Apache-2.0 / ISC / BSD / CC0 / Unlicense）→ 可商用，推荐拿走
+- `copyleft`（GPL / AGPL）→ **能用但有传染性**，投票台会打角标
+- `unknown` → 没找到许可文件，自己判断
+
+权威表在 `vendor/manifest.json`，`catalog.json` 里的 `license_hint` 只是抓取前的猜测。
+
+## 控制变量
+
+照 `~/Projects/reasonix-playbook/experience/EXP-0010-设计筛选要隔离变量.md`：
+一批里同时改两个维度，投出来的结论必然错。所以：
+
+- 同一轮只比一个类别（例如第 1 轮全是"纯 CSS 基架"）
+- 每个库用完全相同的样板 markup（按钮 / 输入 / 卡片 / 徽章 / 表格 / tab），同画布同背景
+- 特效类共用同一触发方式（进入后 1.5 秒自动演示一次）

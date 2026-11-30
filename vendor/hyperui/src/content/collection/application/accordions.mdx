@@ -1,0 +1,40 @@
+---
+title: Accordions
+description: Responsive accordion and collapsible content components. Perfect for FAQs, feature lists, and information hierarchies in dashboards and web applications.
+category: application
+slug: accordions
+featured: true
+terms:
+  - collapse
+  - expand
+components:
+  - title: Base
+    description: Bordered accordion built on the native details element, with a visible keyboard focus state
+    dark: true
+  - title: With category icons
+    description: Accordion items with a leading icon for each section
+    dark: true
+  - title: With dividers
+    description: List style accordion that uses dividers instead of borders
+    dark: true
+  - title: Nested
+    description: Two level accordion with parent items that contain child items
+    dark: true
+  - title: Compact
+    description: Condensed accordion with smaller text and padding for settings panels
+    dark: true
+  - title: Single open
+    description: Accordion that opens one item at a time using the details name attribute
+    dark: true
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

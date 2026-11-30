@@ -1,0 +1,135 @@
+{
+  "languageName": "日本語",
+  "title": "tsParticles Confetti | Web サイト向け紙吹雪・パーティクル・花火アニメーション",
+  "description": "カスタマイズ可能な紙吹雪、パーティクル、花火のアニメーションを Web サイトの背景に使用できます。React、Vue、Angular、Svelte、jQuery、Preact、Inferno 用コンポーネントを提供します。",
+  "ogTitle": "tsParticles Confetti | Web サイト向け紙吹雪・パーティクル・花火アニメーション",
+  "ogDescription": "tsParticles で紙吹雪、パーティクル、花火のエフェクトを作成できます。コードエディター付き Playground。React、Vue、Angular、Svelte に対応。",
+  "twitterTitle": "tsParticles Confetti | Web サイト向け紙吹雪・パーティクル・花火アニメーション",
+  "twitterDescription": "tsParticles で紙吹雪、パーティクル、花火のエフェクトを作成できます。コードエディター付き Playground。",
+  "header": {
+    "switchTheme": "テーマを切り替える",
+    "visitGitHub": "GitHub を開く",
+    "viewSource": "GitHub でソースを表示",
+    "joinDiscord": "Discord に参加",
+    "joinDiscordAria": "tsParticles Discord に参加",
+    "visitReddit": "Reddit を開く",
+    "visitRedditAria": "Reddit で tsParticles を見る",
+    "visitWebsite": "tsParticles サイトを開く",
+    "visitWebsiteAria": "tsParticles サイトを開く",
+    "visitRibbons": "tsParticles Ribbons サイトを開く",
+    "visitRibbonsAria": "tsParticles Ribbons サイトを開く",
+    "language": "言語"
+  },
+  "share": {
+    "shareThisPage": "このページを共有",
+    "share": "共有",
+    "facebook": "Facebook",
+    "x": "X",
+    "linkedin": "LinkedIn",
+    "reddit": "Reddit",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "copyLink": "リンクをコピー"
+  },
+  "usage": {
+    "title": "使い方",
+    "description": "素の HTML/JS を使う場合は、ページにスクリプトを読み込みます。"
+  },
+  "run": "実行",
+  "copied": "コピーしました",
+  "footer": {
+    "with": "提供",
+    "by": "作成",
+    "cookiePreferences": "Cookie の設定"
+  },
+  "cookie": {
+    "title": "プライバシー設定",
+    "text": "このサイトでの分析および広告技術の使用方法を選択してください。分析 Cookie を無効にしても、Cookie を使用しない匿名測定は有効です。",
+    "cookiePolicy": "Cookie ポリシー",
+    "analytics": "分析 Cookie",
+    "adsense": "Google AdSense",
+    "rejectAll": "すべて拒否",
+    "saveChoices": "選択を保存",
+    "acceptAll": "すべて許可"
+  },
+  "modes": {
+    "cannon": {
+      "name": "ベーシックキャノン",
+      "description": ["デフォルトのモードです。定番の紙吹雪をシンプルに楽しめます。"]
+    },
+    "random": {
+      "name": "ランダムな方向",
+      "description": [
+        "ランダムな量の紙吹雪をランダムな方向へ発射します。何度か押してみてください。"
+      ]
+    },
+    "realistic": {
+      "name": "リアルな見た目",
+      "description": [
+        "粒子が多いと均一な円すい形は不自然です。複数のエフェクトで自然に見せましょう。"
+      ]
+    },
+    "hearts": {
+      "name": "バレンタイン",
+      "description": [
+        "ハート形の紙吹雪でバレンタインを演出できます。",
+        "❤️ ハッピーバレンタイン！❤️"
+      ]
+    },
+    "stars": {
+      "name": "星",
+      "description": [
+        "形や大きさ、設定を変え、時間をずらして呼び出すと華やかになります。",
+        "✨ 星のきらめきでお祝いしましょう！✨"
+      ]
+    },
+    "emoji": {
+      "name": "絵文字とユニコーン",
+      "description": [
+        "虹色のエフェクトにユニコーンの絵文字を加えます。🦄",
+        "🦄 ユニコーンは虹が大好き！🦄"
+      ]
+    },
+    "images": {
+      "name": "画像",
+      "description": [
+        "お気に入りの画像を紙吹雪の形として使えます。適切なサイズか確認してください。",
+        "🍎🥑🍌🍉🍍🍓 このフルーツ、とてもかわいいですね？🍒🍑🍈🍇🍊🍋"
+      ]
+    },
+    "fireworks": {
+      "name": "花火",
+      "description": ["ページの左右から紙吹雪を飛ばし、中央の内容を読みやすく保ちます。"]
+    },
+    "snow": {
+      "name": "雪",
+      "description": ["ページ全体に粒子をゆっくり降らせ、冬の雰囲気を演出できます。"]
+    },
+    "continuous": {
+      "name": "スクールプライド",
+      "description": [
+        "ページの両側にキャノンを置いて、自分の色を見せましょう。",
+        "🌰 がんばれ Buckeyes！🌰"
+      ]
+    },
+    "customShapes": {
+      "name": "カスタムシェイプ",
+      "description": [
+        "任意の SVG パスでイベントに合う形を作れます。自由にデザインしましょう！",
+        "🎃🎄💜"
+      ]
+    },
+    "custom": {
+      "name": "カスタム Canvas",
+      "description": ["独自の canvas 要素で紙吹雪の表示範囲を限定できます。"]
+    },
+    "confettiRibbons": {
+      "name": "紙吹雪とリボン",
+      "description": [
+        "紙吹雪とリボンを組み合わせ、公開や節目、季節の挨拶を華やかに演出します。",
+        "お祝いを2倍に！"
+      ]
+    }
+  }
+}

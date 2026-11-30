@@ -1,0 +1,57 @@
+---
+title: Cards
+description: Explore a variety of card components designed with Tailwind CSS. These responsive, SEO-friendly cards are ideal for showcasing properties, people, events, podcasts and forum posts on modern marketing websites and applications. Fully customizable for any project.
+category: marketing
+slug: cards
+featured: true
+terms:
+  - profile
+  - post
+components:
+  - {
+      title: 'Property',
+      description: 'Property card with an image, the price, the address and bedrooms, bathrooms and floor area as a description list',
+      dark: true,
+    }
+  - {
+      title: 'Profile',
+      description: 'Profile card with an avatar, a name, a role, labelled social links and two project links',
+      dark: true,
+    }
+  - {
+      title: 'Destination',
+      description: 'Image card with the text always visible over a gradient, so keyboard and touch users see it too',
+      dark: true,
+    }
+  - {
+      title: 'Podcast',
+      description: 'Podcast episode card with a cover, the episode number, a title, a description and the length',
+      dark: true,
+    }
+  - {
+      title: 'Forum post',
+      description: 'Forum post card with a title, an excerpt, the reply count, a solved status and the author',
+      dark: true,
+    }
+  - {
+      title: 'Event',
+      description: 'Event card with a date block, a title, the time and the venue',
+      dark: true,
+    }
+  - {
+      title: 'Project with image beside text',
+      description: 'Project card with an image beside a meta line, a linked title, a summary and a call to action, as a row that stacks on mobile',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

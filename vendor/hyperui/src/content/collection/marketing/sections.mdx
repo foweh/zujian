@@ -1,0 +1,50 @@
+---
+title: Sections
+description: Section components created with Tailwind CSS. These responsive, SEO-optimized layouts are perfect for building content blocks, feature sections, and landing page segments for marketing websites and web applications.
+category: marketing
+slug: sections
+terms:
+  - content
+components:
+  - {
+      title: 'Content with image, 1/2 grid',
+      description: 'Content section with text and an image in two equal columns',
+      dark: true,
+    }
+  - {
+      title: 'Content with image, 2/3 grid',
+      description: 'Content section with a narrower text column and a wider image',
+      dark: true,
+    }
+  - {
+      title: 'Content with image, 3/2 grid',
+      description: 'Content section with a wider text column and a narrower image',
+      dark: true,
+    }
+  - {
+      title: 'Content with image, vertical split',
+      description: 'Content section split vertically, with the image alongside full-height content',
+      dark: true,
+    }
+  - {
+      title: 'Full-bleed image hero',
+      description: 'Page hero with a heading, supporting text and a button beside an image that fills its half of the section',
+      dark: true,
+    }
+  - {
+      title: 'Hero with install command and code sample',
+      description: 'Developer product hero with a heading, two buttons and a copyable install command beside a code sample with language tabs',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

@@ -1,0 +1,49 @@
+// SPDX-FileCopyrightText: Copyright (c) 2015-2026 Yegor Bugayenko
+// SPDX-License-Identifier: MIT
+
+@use 'defs' as *;
+@use 'functions' as *;
+
+pre,
+code,
+kbd,
+samp,
+var,
+output {
+  font-family: $monospace;
+  font-size: .8 * $em;
+}
+
+pre {
+  border-left: .1 * $em solid safe-adjust-lightness($green, 25);
+  line-height: 1.4 * $em;
+  overflow: auto;
+  padding-left: $em;
+
+  code {
+    background: none;
+    border: 0;
+    line-height: 1.65 * $em;
+    padding: 0;
+  }
+}
+
+code,
+kbd {
+  background: safe-adjust-lightness($green, 60);
+  border-radius: .2 * $em;
+  color: $green;
+  display: inline-block;
+  line-height: $em;
+  padding: (.2 * $em) (.35 * $em) (.15 * $em);
+}
+
+kbd {
+  background: $green;
+  color: $white;
+}
+
+mark {
+  background: $yellow;
+  padding: 0 (.2 * $em);
+}

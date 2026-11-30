@@ -1,0 +1,21 @@
+{
+  "name": "{{packageName}}",
+  "private": true,
+  "version": "{{version}}",
+  "type": "module",
+  "scripts": {
+    "dev": "stencil build --dev --watch",
+    "build": "stencil build",
+    "preview": "stencil build --dev --watch"
+  },
+  "dependencies": {
+    "@tsparticles/stencil": "^4.4.0",
+    "@tsparticles/engine": "^4.4.0",
+    "@tsparticles/slim": "^4.4.0",
+    "@tsparticles/configs": "^4.4.0",
+    "@stencil/core": "^4.20.0"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.0"
+  }
+}

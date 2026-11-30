@@ -1,0 +1,40 @@
+---
+title: Product Collections
+description: Product collection components built with Tailwind CSS. These responsive, customizable layouts are ideal for displaying product groups, categories, and featured items in eCommerce and marketing websites. Optimized for SEO and user experience.
+category: marketing
+slug: product-collections
+terms:
+  - ecommerce
+components:
+  - {
+      title: 'Base',
+      description: 'Product collection grid with a heading, intro text and product cards',
+      dark: true,
+    }
+  - {
+      title: 'Base with centered title',
+      description: 'Product collection grid with a centered heading and product cards',
+      dark: true,
+    }
+  - {
+      title: 'Filtering (Dropdown)',
+      description: 'Product collection with availability and price filters in dropdowns above the grid',
+      dark: true,
+    }
+  - {
+      title: 'Filtering (Side)',
+      description: 'Product collection with a filter and sort sidebar beside the grid',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

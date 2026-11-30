@@ -1,0 +1,62 @@
+---
+title: Product Cards
+description: Product card components built with Tailwind CSS. These responsive, SEO-friendly cards are perfect for showcasing products in eCommerce stores, landing pages, and marketing sites. Easily customizable for any brand or catalog.
+category: marketing
+slug: product-cards
+featured: true
+terms:
+  - card
+  - ecommerce
+components:
+  - {
+      title: 'Basic',
+      description: 'Product card with an image, a name and a price, with the whole card linking to the product',
+      dark: true,
+    }
+  - {
+      title: 'Rating',
+      description: 'Product card with an image, a name, a star rating that screen readers hear as text, the review count and the price',
+      dark: true,
+    }
+  - {
+      title: 'Colors',
+      description: 'Product card with an image, a name, the price and the number of colors it comes in',
+      dark: true,
+    }
+  - {
+      title: 'Sale price',
+      description: 'Product card with a sale badge, the new price, the old price struck through and labels for screen readers',
+      dark: true,
+    }
+  - {
+      title: 'Wishlist and add to bag',
+      description: 'Product card with a tag, a wishlist toggle and an add to bag button, both working without leaving the card link',
+      dark: true,
+    }
+  - {
+      title: 'Horizontal with stock',
+      description: 'Horizontal product card with a short description, a low stock warning and the price',
+      dark: true,
+    }
+  - {
+      title: 'Sold out with notify',
+      description: 'Sold out product card with a muted image and an email field to be told when it is back',
+      dark: true,
+    }
+  - {
+      title: 'Flat with badge and details',
+      description: 'Borderless product card with a badge over the image, a linked name, a short details line and a price',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

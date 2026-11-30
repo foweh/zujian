@@ -1,0 +1,31 @@
+// SPDX-FileCopyrightText: Copyright (c) 2015-2026 Yegor Bugayenko
+// SPDX-License-Identifier: MIT
+
+// sizes
+$em: calc(18 / 16) * 1rem;
+
+// fonts
+$sans-serif: system-ui, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+$monospace: Menlo, Monaco, Consolas, 'Courier New', monospace;
+
+// colors
+$black: #000;
+$white: #fff;
+$gray: #595959;
+$blue: #275a90;
+$red: #db423c;
+$green: #2a6f3b;
+$yellow: #ffc;
+
+// responsive
+$mobile-width: 767px;
+$tablet-width: 1024px;
+
+%sans-serif {
+  font-family: $sans-serif;
+  font-size: $em;
+  font-stretch: normal;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.65 * $em;
+}

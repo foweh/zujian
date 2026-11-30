@@ -1,0 +1,490 @@
+:root {
+  color-scheme: light dark;
+
+  /* Sizes */
+  --border-radius: 0.25rem;
+  --border-width: 1px;
+
+  /* Public light mode colors */
+  --light-border-color: #dbdbdb;
+  --light-border-hover-color: #b5b5b5;
+  --light-focus-color: #767676;
+  --light-background-color: #fff;
+  --light-highlighted-background-color: #f5f5f5;
+  --light-text-color: #363636;
+  --light-danger-color: #f14668;
+  --light-danger-text-color: #fff;
+  --light-danger-hover-color: #f03a5f;
+  --light-success-color: #48c774;
+  --light-success-text-color: #fff;
+  --light-success-hover-color: #3ec46d;
+  --light-danger-text-background-color: #fde0e6;
+  --light-success-text-background-color: #effaf3;
+  --light-code-text-color: #f14668;
+  --light-code-background-color: #f5f5f5;
+  --light-link-color: #3273dc;
+  --light-link-visited-color: #b86bff;
+  --light-link-hover-color: #363636;
+  --light-link-active-color: #363636;
+
+  /* Public dark mode colors */
+  --dark-border-color: #5f6267;
+  --dark-border-hover-color: #bcbebd;
+  --dark-focus-color: #bcbebd;
+  --dark-background-color: #202124;
+  --dark-highlighted-background-color: #292b2e;
+  --dark-text-color: #fff;
+  --dark-danger-color: #770018;
+  --dark-danger-text-color: #fff;
+  --dark-danger-hover-color: #6b0015;
+  --dark-success-color: #006624;
+  --dark-success-text-color: #fff;
+  --dark-success-hover-color: #006122;
+  --dark-danger-text-background-color: #770018;
+  --dark-success-text-background-color: #006624;
+  --dark-code-text-color: #f1a0b0;
+  --dark-code-background-color: #292b2e;
+  --dark-link-color: #90b3ed;
+  --dark-link-visited-color: #cb93ff;
+  --dark-link-hover-color: #fff;
+  --dark-link-active-color: #fff;
+
+  /* Internal color variables */
+  --border-color: var(--light-border-color);
+  --border-hover-color: var(--light-border-hover-color);
+  --focus-color: var(--light-focus-color);
+  --background-color: var(--light-background-color);
+  --highlighted-background-color: var(--light-highlighted-background-color);
+  --text-color: var(--light-text-color);
+  --danger-color: var(--light-danger-color);
+  --danger-text-color: var(--light-danger-text-color);
+  --danger-hover-color: var(--light-danger-hover-color);
+  --success-color: var(--light-success-color);
+  --success-text-color: var(--light-success-text-color);
+  --success-hover-color: var(--light-success-hover-color);
+  --danger-text-background-color: var(--light-danger-text-background-color);
+  --success-text-background-color: var(--light-success-text-background-color);
+  --code-text-color: var(--light-code-text-color);
+  --code-background-color: var(--light-code-background-color);
+  --link-color: var(--light-link-color);
+  --link-visited-color: var(--light-link-visited-color);
+  --link-hover-color: var(--light-link-hover-color);
+  --link-active-color: var(--light-link-active-color);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --border-color: var(--dark-border-color);
+    --border-hover-color: var(--dark-border-hover-color);
+    --focus-color: var(--dark-focus-color);
+    --background-color: var(--dark-background-color);
+    --highlighted-background-color: var(--dark-highlighted-background-color);
+    --text-color: var(--dark-text-color);
+    --danger-color: var(--dark-danger-color);
+    --danger-text-color: var(--dark-danger-text-color);
+    --danger-hover-color: var(--dark-danger-hover-color);
+    --success-color: var(--dark-success-color);
+    --success-text-color: var(--dark-success-text-color);
+    --success-hover-color: var(--dark-success-hover-color);
+    --danger-text-background-color: var(--dark-danger-text-background-color);
+    --success-text-background-color: var(--dark-success-text-background-color);
+    --code-text-color: var(--dark-code-text-color);
+    --code-background-color: var(--dark-code-background-color);
+    --link-color: var(--dark-link-color);
+    --link-visited-color: var(--dark-link-visited-color);
+    --link-hover-color: var(--dark-link-hover-color);
+    --link-active-color: var(--dark-link-active-color);
+  }
+}
+
+.holiday-css-light {
+  color-scheme: light;
+
+  /* Same colors as for `:root` */
+  --border-color: var(--light-border-color);
+  --border-hover-color: var(--light-border-hover-color);
+  --focus-color: var(--light-focus-color);
+  --background-color: var(--light-background-color);
+  --highlighted-background-color: var(--light-highlighted-background-color);
+  --text-color: var(--light-text-color);
+  --danger-color: var(--light-danger-color);
+  --danger-text-color: var(--light-danger-text-color);
+  --danger-hover-color: var(--light-danger-hover-color);
+  --success-color: var(--light-success-color);
+  --success-text-color: var(--light-success-text-color);
+  --success-hover-color: var(--light-success-hover-color);
+  --danger-text-background-color: var(--light-danger-text-background-color);
+  --success-text-background-color: var(--light-success-text-background-color);
+  --code-text-color: var(--light-code-text-color);
+  --code-background-color: var(--light-code-background-color);
+  --link-color: var(--light-link-color);
+  --link-visited-color: var(--light-link-visited-color);
+  --link-hover-color: var(--light-link-hover-color);
+  --link-active-color: var(--light-link-active-color);
+}
+
+.holiday-css-dark {
+  color-scheme: dark;
+
+  /* Same colors as for `@media (prefers-color-scheme: dark)` */
+  --border-color: var(--dark-border-color);
+  --border-hover-color: var(--dark-border-hover-color);
+  --focus-color: var(--dark-focus-color);
+  --background-color: var(--dark-background-color);
+  --highlighted-background-color: var(--dark-highlighted-background-color);
+  --text-color: var(--dark-text-color);
+  --danger-color: var(--dark-danger-color);
+  --danger-text-color: var(--dark-danger-text-color);
+  --danger-hover-color: var(--dark-danger-hover-color);
+  --success-color: var(--dark-success-color);
+  --success-text-color: var(--dark-success-text-color);
+  --success-hover-color: var(--dark-success-hover-color);
+  --danger-text-background-color: var(--dark-danger-text-background-color);
+  --success-text-background-color: var(--dark-success-text-background-color);
+  --code-text-color: var(--dark-code-text-color);
+  --code-background-color: var(--dark-code-background-color);
+  --link-color: var(--dark-link-color);
+  --link-visited-color: var(--dark-link-visited-color);
+  --link-hover-color: var(--dark-link-hover-color);
+  --link-active-color: var(--dark-link-active-color);
+}
+
+input {
+  border-radius: var(--border-radius);
+}
+
+body {
+  color: var(--text-color);
+  background-color: var(--background-color);
+}
+
+pre {
+  background-color: var(--code-background-color);
+
+  /* stylelint-disable-next-line declaration-no-important -- Prism Dracula theme hack */
+  border-radius: 0 !important;
+}
+
+code {
+  color: var(--code-text-color);
+  background-color: var(--code-background-color);
+}
+
+pre code {
+  background-color: inherit;
+}
+
+kbd {
+  background-color: var(--highlighted-background-color);
+  border: var(--border-width) solid var(--border-hover-color);
+  border-radius: var(--border-radius);
+  box-shadow: inset 0 0 0 0.2rem var(--background-color);
+}
+
+kbd kbd {
+  border: unset;
+  border-radius: 0;
+  box-shadow:
+    inset 0 -0.2rem 0 0 var(--background-color),
+    inset 0 0.2rem 0 0 var(--background-color);
+}
+
+mark code,
+mark kbd {
+  color: inherit;
+  background-color: inherit;
+}
+
+a,
+a code {
+  color: var(--link-color);
+  text-decoration: none;
+}
+
+a:visited,
+a:visited code {
+  color: var(--link-visited-color);
+}
+
+@media (hover: hover) {
+  a:hover,
+  a:hover code {
+    color: var(--link-hover-color);
+  }
+}
+
+/* stylelint-disable-next-line selector-no-qualifying-type -- `aria-current` can
+be used with any element, so limit the scope to `a` only */
+a[aria-current="page"],
+/* stylelint-disable-next-line selector-no-qualifying-type -- `aria-current` can
+be used with any element, so limit the scope to `a` only */
+a[aria-current="page"] code {
+  color: var(--link-hover-color);
+}
+
+a:active,
+a:active code {
+  color: var(--link-active-color);
+}
+
+button,
+dialog,
+textarea,
+select {
+  color: var(--text-color);
+  background-color: var(--background-color);
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+}
+
+fieldset,
+details {
+  border: var(--border-width) solid var(--border-color);
+  border-radius: var(--border-radius);
+}
+
+summary {
+  margin: calc(-0.5rem - var(--border-width));
+  border: var(--border-width) solid transparent;
+  border-radius: var(--border-radius);
+}
+
+/* stylelint-disable-next-line selector-no-qualifying-type -- limit scope to
+`input` only */
+input:not([type]),
+[type="date"],
+[type="datetime-local"],
+[type="email"],
+[type="hidden"],
+[type="month"],
+[type="number"],
+[type="password"],
+[type="search"],
+[type="tel"],
+[type="text"],
+[type="time"],
+[type="url"],
+[type="week"],
+[type="button"],
+[type="color"] {
+  color: var(--text-color);
+  background-color: var(--background-color);
+  border: var(--border-width) solid var(--border-color);
+}
+
+[type="reset"] {
+  color: var(--danger-text-color);
+  background-color: var(--danger-color);
+  border: var(--border-width) solid transparent;
+}
+
+[type="submit"],
+/* stylelint-disable-next-line selector-no-qualifying-type -- limit scope to
+`button` only */
+button:not([type]) {
+  color: var(--success-text-color);
+  background-color: var(--success-color);
+  border: var(--border-width) solid transparent;
+}
+
+/* stylelint-disable-next-line selector-no-qualifying-type -- limit scope to
+`input` only */
+input:not([type]):disabled,
+[type="date"]:disabled,
+[type="datetime-local"]:disabled,
+[type="email"]:disabled,
+[type="hidden"]:disabled,
+[type="month"]:disabled,
+[type="number"]:disabled,
+[type="password"]:disabled,
+[type="search"]:disabled,
+[type="tel"]:disabled,
+[type="text"]:disabled,
+[type="time"]:disabled,
+[type="url"]:disabled,
+[type="week"]:disabled,
+textarea:disabled,
+select:disabled,
+thead > tr:nth-child(even),
+tbody > tr:nth-child(even),
+tfoot > tr:nth-child(even) {
+  background-color: var(--highlighted-background-color);
+}
+
+select:enabled,
+[type="date"]:enabled,
+[type="datetime-local"]:enabled,
+[type="time"]:enabled,
+[type="month"]:enabled,
+[type="week"]:enabled {
+  background-color: var(--background-color);
+}
+
+button:focus-visible,
+[type="button"]:focus-visible,
+[type="color"]:focus-visible,
+[type="reset"]:focus-visible,
+[type="submit"]:focus-visible,
+/* stylelint-disable-next-line selector-no-qualifying-type -- limit scope to
+`button` only */
+button:not([type]):focus-visible,
+/* stylelint-disable-next-line selector-no-qualifying-type -- limit scope to
+`input` only */
+input:not([type]):focus-visible,
+[type="date"]:focus-visible,
+[type="datetime-local"]:focus-visible,
+[type="email"]:focus-visible,
+[type="hidden"]:focus-visible,
+[type="image"]:focus-visible,
+[type="month"]:focus-visible,
+[type="number"]:focus-visible,
+[type="password"]:focus-visible,
+[type="search"]:focus-visible,
+[type="tel"]:focus-visible,
+[type="text"]:focus-visible,
+[type="time"]:focus-visible,
+[type="url"]:focus-visible,
+[type="week"]:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+  outline: 0.13rem solid var(--focus-color);
+  border-color: transparent;
+}
+
+@media (hover: hover) {
+  [type="image"]:enabled:hover {
+    filter: brightness(95%);
+  }
+}
+
+@media (hover: hover) {
+  button:enabled:hover,
+  [type="button"]:enabled:hover,
+  [type="color"]:enabled:hover,
+  /* stylelint-disable-next-line selector-no-qualifying-type -- limit scope to
+  `input` only */
+  input:not([type]):enabled:hover,
+  [type="date"]:enabled:hover,
+  [type="datetime-local"]:enabled:hover,
+  [type="email"]:enabled:hover,
+  [type="hidden"]:enabled:hover,
+  [type="month"]:enabled:hover,
+  [type="number"]:enabled:hover,
+  [type="password"]:enabled:hover,
+  [type="range"]:enabled:hover,
+  [type="search"]:enabled:hover,
+  [type="tel"]:enabled:hover,
+  [type="text"]:enabled:hover,
+  [type="time"]:enabled:hover,
+  [type="url"]:enabled:hover,
+  [type="week"]:enabled:hover,
+  textarea:enabled:hover,
+  select:enabled:hover,
+  summary:hover {
+    border-color: var(--border-hover-color);
+  }
+}
+
+@media (hover: hover) {
+  [type="reset"]:enabled:hover {
+    background-color: var(--danger-hover-color);
+    border-color: transparent;
+  }
+}
+
+@media (hover: hover) {
+  [type="submit"]:enabled:hover,
+  /* stylelint-disable-next-line selector-no-qualifying-type -- limit scope to
+  `button` only */
+  button:not([type]):enabled:hover {
+    background-color: var(--success-hover-color);
+    border-color: transparent;
+  }
+}
+
+table {
+  border-collapse: collapse;
+}
+
+caption {
+  font-weight: 700;
+}
+
+thead {
+  border-block-end: calc(var(--border-width) * 2) solid var(--border-color);
+}
+
+tfoot {
+  border-block-start: calc(var(--border-width) * 2) solid var(--border-color);
+}
+
+thead > tr:not(:first-child),
+tbody > tr:not(:first-child),
+tfoot > tr:not(:first-child) {
+  border-block-start: var(--border-width) solid var(--border-color);
+}
+
+[open] summary {
+  margin-block-end: 0.5rem;
+}
+
+del {
+  background-color: var(--danger-text-background-color);
+}
+
+ins {
+  text-decoration: none;
+  background-color: var(--success-text-background-color);
+}
+
+blockquote {
+  background-color: var(--highlighted-background-color);
+  border-inline-start: 0.5rem solid var(--border-color);
+}
+
+body > footer {
+  padding-block-start: 1rem;
+  border-block-start: var(--border-width) solid var(--border-color);
+}
+
+hr {
+  border-color: var(--border-color);
+  border-style: solid;
+  border-width: var(--border-width) 0 0;
+}
+
+:disabled,
+[aria-disabled="true"],
+[type="checkbox"][id]:disabled + [for],
+[type="radio"][id]:disabled + [for] {
+  opacity: 50%;
+}
+
+:invalid:not(form) {
+  border-color: var(--danger-color);
+  border-style: solid;
+  border-width: var(--border-width);
+}
+
+:disabled :disabled,
+[aria-disabled="true"] [aria-disabled="true"] {
+  opacity: unset;
+}
+
+/* Firefox hack */
+:invalid:not([type="checkbox"], :focus) {
+  box-shadow: none;
+}
+
+:invalid:not([type="checkbox"]):focus-visible {
+  outline: none;
+  border-color: var(--danger-hover-color);
+  box-shadow: 0 0 0.2rem 0.05rem var(--danger-hover-color);
+}
+
+@media (hover: hover) {
+  :invalid:not(form):enabled:hover {
+    border-color: var(--danger-hover-color);
+  }
+}

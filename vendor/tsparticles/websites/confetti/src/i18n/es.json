@@ -1,0 +1,137 @@
+{
+  "languageName": "Español",
+  "title": "tsParticles Confetti | Animaciones de confeti, partículas y fuegos artificiales para tu web",
+  "description": "Crea animaciones personalizables de confeti, partículas y fuegos artificiales para tu web. Componentes para React, Vue, Angular, Svelte, jQuery, Preact e Inferno.",
+  "ogTitle": "tsParticles Confetti | Animaciones de confeti, partículas y fuegos artificiales para tu web",
+  "ogDescription": "Crea efectos de confeti, partículas y fuegos artificiales con tsParticles. Playground interactivo con editor de código. Compatible con React, Vue, Angular y Svelte.",
+  "twitterTitle": "tsParticles Confetti | Animaciones de confeti, partículas y fuegos artificiales para tu web",
+  "twitterDescription": "Crea efectos de confeti, partículas y fuegos artificiales con tsParticles. Playground interactivo con editor de código.",
+  "header": {
+    "switchTheme": "Cambiar tema",
+    "visitGitHub": "Visitar GitHub",
+    "viewSource": "Ver el código en GitHub",
+    "joinDiscord": "Unirse a Discord",
+    "joinDiscordAria": "Unirse al Discord de tsParticles",
+    "visitReddit": "Visitar Reddit",
+    "visitRedditAria": "Visitar tsParticles en Reddit",
+    "visitWebsite": "Visitar el sitio de tsParticles",
+    "visitWebsiteAria": "Visitar el sitio de tsParticles",
+    "visitRibbons": "Visitar el sitio Ribbons de tsParticles",
+    "visitRibbonsAria": "Visitar el sitio Ribbons de tsParticles",
+    "language": "Idioma"
+  },
+  "share": {
+    "shareThisPage": "Compartir esta página",
+    "share": "Compartir",
+    "facebook": "Facebook",
+    "x": "X",
+    "linkedin": "LinkedIn",
+    "reddit": "Reddit",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "copyLink": "Copiar enlace"
+  },
+  "usage": {
+    "title": "Uso",
+    "description": "Incluye el script en la página si usas HTML/JS sin framework:"
+  },
+  "run": "Ejecutar",
+  "copied": "Copiado",
+  "footer": {
+    "with": "con",
+    "by": "por",
+    "cookiePreferences": "Preferencias de cookies"
+  },
+  "cookie": {
+    "title": "Configuración de privacidad",
+    "text": "Elige cómo puede usar este sitio las tecnologías de análisis y publicidad. Si desactivas las cookies de análisis, se mantiene la medición anónima sin cookies.",
+    "cookiePolicy": "política de cookies",
+    "analytics": "Cookies de análisis",
+    "adsense": "Google AdSense",
+    "rejectAll": "Rechazar todo",
+    "saveChoices": "Guardar opciones",
+    "acceptAll": "Aceptar todo"
+  },
+  "modes": {
+    "cannon": {
+      "name": "Cañón básico",
+      "description": ["Modo predeterminado: una ráfaga sencilla de confeti, siempre divertida."]
+    },
+    "random": {
+      "name": "Dirección aleatoria",
+      "description": [
+        "Dispara cantidades aleatorias de confeti en direcciones aleatorias. Pulsa varias veces."
+      ]
+    },
+    "realistic": {
+      "name": "Aspecto realista",
+      "description": [
+        "Con muchas partículas, el cono uniforme parece artificial. Combina efectos para un aspecto más natural."
+      ]
+    },
+    "hearts": {
+      "name": "San Valentín",
+      "description": [
+        "Crea un bonito efecto con confeti en forma de corazón.",
+        "❤️ ¡Feliz San Valentín! ❤️"
+      ]
+    },
+    "stars": {
+      "name": "Estrellas",
+      "description": [
+        "Combina formas, tamaños y ajustes distintos. Escalona los lanzamientos para dar más emoción.",
+        "✨ ¡Celebra con una lluvia de estrellas! ✨"
+      ]
+    },
+    "emoji": {
+      "name": "Emojis y unicornios",
+      "description": [
+        "Añade emojis de unicornios a un efecto arcoíris. 🦄",
+        "🦄 ¡A los unicornios les encantan los arcoíris! 🦄"
+      ]
+    },
+    "images": {
+      "name": "Imágenes",
+      "description": [
+        "Usa tus imágenes favoritas como formas de confeti y comprueba que tengan el tamaño adecuado.",
+        "🍎🥑🍌🍉🍍🍓 ¿No son adorables estas frutas? 🍒🍑🍈🍇🍊🍋"
+      ]
+    },
+    "fireworks": {
+      "name": "Fuegos artificiales",
+      "description": ["Lanza confeti desde los laterales y deja libre el contenido central."]
+    },
+    "snow": {
+      "name": "Nieve",
+      "description": [
+        "Crea un ambiente invernal con partículas que caen suavemente por toda la página."
+      ]
+    },
+    "continuous": {
+      "name": "Orgullo escolar",
+      "description": [
+        "Muestra tus colores con dos cañones a los lados de la página.",
+        "🌰 ¡Vamos, Buckeyes! 🌰"
+      ]
+    },
+    "customShapes": {
+      "name": "Formas personalizadas",
+      "description": [
+        "Celebra con formas temáticas usando cualquier trazado SVG. ¡Deja volar la imaginación!",
+        "🎃🎄💜"
+      ]
+    },
+    "custom": {
+      "name": "Canvas personalizado",
+      "description": ["Proporciona tu elemento canvas para limitar la zona del confeti."]
+    },
+    "confettiRibbons": {
+      "name": "Confeti y cintas",
+      "description": [
+        "Combina confeti y cintas para celebrar por partida doble, ideal para lanzamientos, hitos y felicitaciones.",
+        "¡El doble de celebración!"
+      ]
+    }
+  }
+}

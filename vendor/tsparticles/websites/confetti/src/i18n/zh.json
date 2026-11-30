@@ -1,0 +1,116 @@
+{
+  "languageName": "简体中文",
+  "title": "tsParticles Confetti | 网站彩纸、粒子和烟花动画",
+  "description": "创建可自定义的彩纸、粒子和烟花动画，用作网站动态背景。提供适用于 React、Vue、Angular、Svelte、jQuery、Preact 和 Inferno 的组件。",
+  "ogTitle": "tsParticles Confetti | 网站彩纸、粒子和烟花动画",
+  "ogDescription": "使用 tsParticles 创建彩纸、粒子和烟花效果。交互式 Playground 内置代码编辑器，支持 React、Vue、Angular 和 Svelte。",
+  "twitterTitle": "tsParticles Confetti | 网站彩纸、粒子和烟花动画",
+  "twitterDescription": "使用 tsParticles 创建彩纸、粒子和烟花效果。交互式 Playground 内置代码编辑器。",
+  "header": {
+    "switchTheme": "切换主题",
+    "visitGitHub": "访问 GitHub",
+    "viewSource": "在 GitHub 查看源码",
+    "joinDiscord": "加入 Discord",
+    "joinDiscordAria": "加入 tsParticles Discord",
+    "visitReddit": "访问 Reddit",
+    "visitRedditAria": "在 Reddit 访问 tsParticles",
+    "visitWebsite": "访问 tsParticles 网站",
+    "visitWebsiteAria": "访问 tsParticles 网站",
+    "visitRibbons": "访问 tsParticles Ribbons 网站",
+    "visitRibbonsAria": "访问 tsParticles Ribbons 网站",
+    "language": "语言"
+  },
+  "share": {
+    "shareThisPage": "分享此页面",
+    "share": "分享",
+    "facebook": "Facebook",
+    "x": "X",
+    "linkedin": "LinkedIn",
+    "reddit": "Reddit",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "copyLink": "复制链接"
+  },
+  "usage": {
+    "title": "用法",
+    "description": "如果使用原生 HTML/JS，请先引入脚本："
+  },
+  "run": "运行",
+  "copied": "已复制",
+  "footer": {
+    "with": "由",
+    "by": "来自",
+    "cookiePreferences": "Cookie 偏好设置"
+  },
+  "cookie": {
+    "title": "隐私设置",
+    "text": "选择此网站如何使用分析和广告技术。停用分析 Cookie 后，匿名无 Cookie 测量仍会启用。",
+    "cookiePolicy": "Cookie 政策",
+    "analytics": "分析 Cookie",
+    "adsense": "Google AdSense",
+    "rejectAll": "全部拒绝",
+    "saveChoices": "保存选择",
+    "acceptAll": "全部接受"
+  },
+  "modes": {
+    "cannon": {
+      "name": "基础礼花炮",
+      "description": ["默认模式：普通的彩纸喷发，简单但依然有趣。"]
+    },
+    "random": {
+      "name": "随机方向",
+      "description": ["向随机方向发射随机数量的彩纸，可以多次点击。"]
+    },
+    "realistic": {
+      "name": "逼真效果",
+      "description": ["粒子很多时，均匀的圆锥形会显得不自然。组合几种效果，让彩纸更真实。"]
+    },
+    "hearts": {
+      "name": "情人节",
+      "description": ["使用心形彩纸制作情人节效果。", "❤️ 情人节快乐！❤️"]
+    },
+    "stars": {
+      "name": "星星",
+      "description": ["组合不同形状、大小和设置，并错开时间来增强效果。", "✨ 用星星雨来庆祝！✨"]
+    },
+    "emoji": {
+      "name": "表情和独角兽",
+      "description": ["在彩虹效果中加入独角兽表情。🦄", "🦄 独角兽喜欢彩虹！🦄"]
+    },
+    "images": {
+      "name": "图片",
+      "description": [
+        "使用喜爱的图片制作效果，并确认尺寸适合作为彩纸形状。",
+        "🍎🥑🍌🍉🍍🍓 这些水果是不是很可爱？🍒🍑🍈🍇🍊🍋"
+      ]
+    },
+    "fireworks": {
+      "name": "烟花",
+      "description": ["从页面两侧发射彩纸，不遮挡中央内容。"]
+    },
+    "snow": {
+      "name": "雪花",
+      "description": ["让粒子缓缓飘过整个页面，营造冬日氛围。"]
+    },
+    "continuous": {
+      "name": "校园荣誉",
+      "description": ["在页面两侧各放一个礼花炮，展示你的颜色。", "🌰 Buckeyes 加油！🌰"]
+    },
+    "customShapes": {
+      "name": "自定义形状",
+      "description": ["用任意 SVG 路径创建节日主题形状，尽情发挥创意！", "🎃🎄💜"]
+    },
+    "custom": {
+      "name": "自定义画布",
+      "description": ["指定自己的 canvas 元素，限定彩纸显示范围。"]
+    },
+    "confettiRibbons": {
+      "name": "彩纸与飘带",
+      "description": [
+        "结合彩纸和飘带，带来双倍庆祝效果，适合发布、里程碑和节日问候。",
+        "双倍庆祝！"
+      ]
+    }
+  }
+}

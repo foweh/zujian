@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>hover-css</title>
+<link rel="stylesheet" href="../vendor/hover-css/css/hover-min.css">
+<style>
+    /* 只做版面，不碰字体/颜色/圆角 —— 那都是被比较对象自己的事 */
+    html, body { margin: 0; }
+    .zj-wrap { max-width: 780px; margin: 0 auto; padding: 24px 26px 40px; }
+    .zj-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 14px 0; }
+    .zj-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .zj-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .zj-label { margin: 10px 0 4px; }
+    .zj-table { width: 100%; }
+    .zj-cell { border: 1px dotted rgba(128,128,128,.45); border-radius: 10px;
+               padding: 16px; display: flex; flex-direction: column; gap: 10px;
+               align-items: center; justify-content: center; min-height: 96px; }
+    .zj-cell-name { font: 11px/1.3 ui-monospace, monospace; opacity: .55;
+                    word-break: break-all; text-align: center; }
+    .zj-tag { font: 11px/1 ui-monospace, monospace; opacity: .5; }
+</style>
+</head>
+<body>
+<main class="zj-wrap">
+<h3 class="zj-tag">hover-css · 16 个效果</h3>
+<div class="zj-grid3"><div class="zj-cell"><a class="hvr-grow">悬停我</a><span class="zj-cell-name">.hvr-grow</span></div><div class="zj-cell"><a class="hvr-pop">悬停我</a><span class="zj-cell-name">.hvr-pop</span></div><div class="zj-cell"><a class="hvr-bob">悬停我</a><span class="zj-cell-name">.hvr-bob</span></div><div class="zj-cell"><a class="hvr-wobble-to-bottom-right">悬停我</a><span class="zj-cell-name">.hvr-wobble-to-bottom-right</span></div><div class="zj-cell"><a class="hvr-forward">悬停我</a><span class="zj-cell-name">.hvr-forward</span></div><div class="zj-cell"><a class="hvr-sweep-to-top">悬停我</a><span class="zj-cell-name">.hvr-sweep-to-top</span></div><div class="zj-cell"><a class="hvr-rectangle-in">悬停我</a><span class="zj-cell-name">.hvr-rectangle-in</span></div><div class="zj-cell"><a class="hvr-hollow">悬停我</a><span class="zj-cell-name">.hvr-hollow</span></div><div class="zj-cell"><a class="hvr-underline-from-left">悬停我</a><span class="zj-cell-name">.hvr-underline-from-left</span></div><div class="zj-cell"><a class="hvr-underline-reveal">悬停我</a><span class="zj-cell-name">.hvr-underline-reveal</span></div><div class="zj-cell"><a class="hvr-float-shadow">悬停我</a><span class="zj-cell-name">.hvr-float-shadow</span></div><div class="zj-cell"><a class="hvr-bubble-float-right">悬停我</a><span class="zj-cell-name">.hvr-bubble-float-right</span></div><div class="zj-cell"><a class="hvr-icon-up">悬停我</a><span class="zj-cell-name">.hvr-icon-up</span></div><div class="zj-cell"><a class="hvr-icon-shrink">悬停我</a><span class="zj-cell-name">.hvr-icon-shrink</span></div><div class="zj-cell"><a class="hvr-icon-rotate">悬停我</a><span class="zj-cell-name">.hvr-icon-rotate</span></div><div class="zj-cell"><a class="hvr-icon-wobble-vertical">悬停我</a><span class="zj-cell-name">.hvr-icon-wobble-vertical</span></div></div>
+</main>
+
+</body>
+</html>

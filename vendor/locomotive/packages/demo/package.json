@@ -1,0 +1,43 @@
+{
+    "private": true,
+    "name": "@locomotivemtl/astro-boilerplate",
+    "title": "Locomotive Boilerplate",
+    "type": "module",
+    "version": "0.1.0",
+    "engines": {
+        "node": "24.x",
+        "npm": ">=8.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/locomotivemtl/astro-boilerplate.git"
+    },
+    "author": {
+        "name": "Locomotive",
+        "email": "info@locomotive.ca",
+        "homepage": "https://locomotive.ca"
+    },
+    "scripts": {
+        "dev": "astro dev --host",
+        "start": "astro dev --host",
+        "build": "astro check && astro build",
+        "preview": "astro preview",
+        "astro": "astro",
+        "format": "prettier --write \"src/**/*.{astro,js,ts,css}\""
+    },
+    "dependencies": {
+        "@tailwindcss/vite": "^4.3.5",
+        "astro": "^7.4.12",
+        "locomotive-scroll": "*",
+        "nanostores": "^0.10.3",
+        "swup": "^4.7.0",
+        "tailwindcss": "^4.3.5",
+        "ts-debounce": "^4.0.0"
+    },
+    "devDependencies": {
+        "@astrojs/check": "^0.9.12",
+        "prettier": "^3.3.1",
+        "prettier-plugin-astro": "^0.14.0",
+        "prettier-plugin-tailwindcss": "^0.8.1"
+    }
+}

@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>组件筛选 · 喜欢 / 不喜欢</title>
+<style>
+  :root {
+    --bg:#0d1117; --panel:#161b22; --line:#21262d; --text:#e6edf3; --dim:#8b949e;
+    --yes:#1f6feb; --no:#30363d; --warn:#d29922; --ok:#2ea043;
+  }
+  * { box-sizing:border-box; }
+  html, body { height:100%; }
+  body { margin:0; background:var(--bg); color:var(--text);
+    font:14px/1.55 -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    display:flex; flex-direction:column; }
+
+  header { padding:10px 16px 0; }
+  .bar { height:4px; background:var(--line); border-radius:2px; overflow:hidden; }
+  .bar > i { display:block; height:100%; width:0; background:var(--yes); transition:width .18s; }
+  .meta { display:flex; justify-content:space-between; align-items:center; gap:12px;
+          font-size:12px; color:var(--dim); margin-top:6px; }
+  .meta b { color:var(--text); font-weight:600; }
+
+  main { flex:1; min-height:0; padding:8px 16px; display:flex; flex-direction:column; gap:8px; }
+  .stage { flex:1; min-height:0; background:#fff; border-radius:10px; overflow:hidden;
+           box-shadow:0 8px 28px rgba(0,0,0,.45); }
+  iframe { width:100%; height:100%; border:0; display:block; background:#fff; }
+
+  .cap { display:flex; align-items:center; gap:10px; font-size:12px; color:var(--dim); padding:0 2px; }
+  .cap code { color:var(--text); background:var(--panel); padding:2px 8px; border-radius:6px;
+              font-size:12px; }
+  .badge { font-size:11px; padding:2px 8px; border-radius:999px; border:1px solid var(--line);
+           color:var(--dim); white-space:nowrap; }
+  .badge.permissive { color:#3fb950; border-color:#1f4424; }
+  .badge.copyleft { color:var(--warn); border-color:#4d3a11; }
+  .cap .note { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+
+  footer { display:flex; gap:12px; padding:0 16px 6px; }
+  button.vote { flex:1; height:58px; border-radius:14px; border:1px solid var(--line);
+    background:var(--no); color:var(--text); font:600 16px/1 inherit; font-family:inherit;
+    cursor:pointer; transition:transform .06s, background .12s; }
+  button.vote:active { transform:scale(.98); }
+  #yes { background:var(--yes); border-color:var(--yes); color:#fff; }
+  .hint { text-align:center; font-size:12px; color:#484f58; padding-bottom:10px; }
+  .hint kbd { background:var(--panel); border:1px solid var(--line); border-radius:4px;
+    padding:1px 6px; font-family:inherit; color:var(--dim); }
+
+  #overlay { position:fixed; inset:0; background:rgba(6,9,13,.94); display:none;
+    align-items:center; justify-content:center; flex-direction:column; gap:14px; z-index:9;
+    text-align:center; padding:32px; }
+  #overlay.on { display:flex; }
+  #overlay h2 { margin:0; font-size:22px; }
+  #overlay p { margin:0; color:var(--dim); font-size:13px; }
+  #overlay .keys { color:#6e7681; font-size:12px; margin-top:8px; }
+  .warn { color:var(--warn); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar"><i id="fill"></i></div>
+  <div class="meta">
+    <span><b id="counter">0 / 0</b> 已投 · <span id="left"></span></span>
+    <span id="stage">—</span>
+  </div>
+</header>
+
+<main>
+  <div class="stage"><iframe id="frame" title="组件预览"></iframe></div>
+  <div class="cap">
+    <code id="code">—</code>
+    <span class="badge" id="lic">—</span>
+    <span class="note" id="note"></span>
+  </div>
+</main>
+
+<footer>
+  <button class="vote" id="no">← 不喜欢</button>
+  <button class="vote" id="yes">喜欢 →</button>
+</footer>
+<div class="hint">
+  <kbd>←</kbd> 不喜欢 · <kbd>→</kbd> 喜欢 · <kbd>Backspace</kbd> 撤销 · <kbd>空格</kbd> 跳过 ·
+  <kbd>p</kbd> 暂停 <span id="warn" class="warn"></span>
+</div>
+
+<div id="overlay">
+  <h2 id="ovTitle">暂停</h2>
+  <div id="ovBody"></div>
+  <p class="keys">按任意键继续（记录已经落到磁盘上，直接关掉也不丢）</p>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var qs = new URLSearchParams(location.search);
+  var ROUND = qs.get('round') || '1';
+  var CAT = qs.get('cat') || '';
+  var MANIFEST = qs.get('manifest') || ('/demos/manifest-r' + ROUND + '.json');
+  var API_VOTES = '/api/votes?round=' + encodeURIComponent(ROUND);
+  var API_VOTE = '/api/vote';
+  var LS_KEY = 'zj-votes-r' + ROUND + (CAT ? '-' + CAT : '');
+
+  var state = { list: [], votes: {}, order: [], idx: 0, offline: false, shownAt: Date.now() };
+
+  var el = {};
+  ['frame','code','lic','note','counter','left','stage','fill','warn','overlay','ovTitle','ovBody']
+    .forEach(function (k) { el[k] = document.getElementById(k); });
+
+  function lsRead() {
+    try { return JSON.parse(localStorage.getItem(LS_KEY) || '{}'); } catch (e) { return {}; }
+  }
+  function lsWrite(v) {
+    try { localStorage.setItem(LS_KEY, JSON.stringify(v)); } catch (e) {}
+  }
+
+  function postVote(rec) {
+    if (state.offline) return;
+    fetch(API_VOTE, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(Object.assign({ round: ROUND }, rec))
+    }).catch(function () { state.offline = true; el.warn.textContent = ' ⚠ 日志服务断了，只记在浏览器里'; });
+  }
+
+  function voted() { return Object.keys(state.votes).length; }
+
+  function nextPending(from) {
+    for (var i = from; i < state.list.length; i++) if (!state.votes[state.list[i].id]) return i;
+    for (var j = 0; j < from; j++) if (!state.votes[state.list[j].id]) return j;
+    return -1;
+  }
+
+  function render() {
+    var total = state.list.length, done = voted();
+    el.counter.textContent = done + ' / ' + total;
+    el.left.textContent = '剩 ' + (total - done) + ' 个';
+    el.fill.style.width = (total ? done / total * 100 : 0) + '%';
+
+    if (state.idx < 0) return showDone();
+
+    var it = state.list[state.idx];
+    el.frame.src = it.url || ('/demos/' + encodeURIComponent(it.file));
+    el.frame.dataset.center = it.preview === 'fragment' ? '1' : '';
+    el.code.textContent = it.id;
+    el.lic.textContent = it.license;
+    el.lic.className = 'badge ' + (it.licenseClass || 'unknown');
+    el.note.textContent = it.note + ' · ' + it.categoryName;
+    el.stage.textContent = it.categoryName + ' · 第 ' + (state.idx + 1) + ' 个';
+    state.shownAt = Date.now();
+  }
+
+  // uiverse 的组件是裸 fragment（没有 html/body 包装），直接塞进 iframe 会贴在左上角。
+  // 同源，注入一条居中样式就行 —— 不改仓库里的原文件。
+  el.frame.addEventListener('load', function () {
+    if (el.frame.dataset.center !== '1') return;
+    try {
+      var d = el.frame.contentDocument;
+      if (!d) return;
+      var s = d.createElement('style');
+      s.textContent = 'html,body{height:100%;margin:0}' +
+        'body{display:flex;align-items:center;justify-content:center}';
+      (d.head || d.documentElement).appendChild(s);
+    } catch (e) { /* 跨域就放弃，不影响投票 */ }
+  });
+
+  function advance() {
+    var n = nextPending(state.idx + 1);
+    state.idx = n;
+    render();
+  }
+
+  function cast(vote) {
+    if (state.idx < 0) return;
+    var it = state.list[state.idx];
+    state.votes[it.id] = vote;
+    state.order.push(it.id);
+    lsWrite({ votes: state.votes, order: state.order });
+    postVote({ id: it.id, vote: vote, index: state.idx, ms: Date.now() - state.shownAt });
+    advance();
+  }
+
+  function undo() {
+    var last = state.order.pop();
+    if (!last) return;
+    delete state.votes[last];
+    var at = -1;
+    for (var i = 0; i < state.list.length; i++) if (state.list[i].id === last) { at = i; break; }
+    state.idx = at >= 0 ? at : 0;
+    lsWrite({ votes: state.votes, order: state.order });
+    postVote({ id: last, vote: 'undo', index: state.idx });
+    render();
+  }
+
+  function showDone() {
+    var by = { like: [], dislike: [], skip: [] };
+    state.list.forEach(function (it) {
+      var v = state.votes[it.id];
+      if (v && by[v]) by[v].push(it);
+    });
+    el.ovTitle.textContent = '这一轮投完了';
+    el.ovBody.innerHTML = '<p>喜欢 <b>' + by.like.length + '</b> · 不喜欢 <b>' +
+      by.dislike.length + '</b> · 跳过 <b>' + by.skip.length + '</b> · 共 ' +
+      state.list.length + ' 个</p><p>结果在 <code>out/votes-r' + ROUND +
+      '.jsonl</code>，跑 <code>python3 tools/analyze-votes.py --round ' + ROUND +
+      '</code> 出统计。</p>';
+    el.overlay.classList.add('on');
+    el.fill.style.width = '100%';
+  }
+
+  function pause() {
+    el.ovTitle.textContent = '暂停';
+    el.ovBody.innerHTML = '<p>已投 <b>' + voted() + '</b> / ' + state.list.length +
+      '，剩下的下次接着来。</p>';
+    el.overlay.classList.add('on');
+  }
+
+  document.getElementById('yes').addEventListener('click', function () { cast('like'); });
+  document.getElementById('no').addEventListener('click', function () { cast('dislike'); });
+
+  document.addEventListener('keydown', function (e) {
+    if (el.overlay.classList.contains('on')) {
+      if (state.idx >= 0) el.overlay.classList.remove('on');
+      return;
+    }
+    if (e.key === 'ArrowRight' || e.key === 'd') { e.preventDefault(); cast('like'); }
+    else if (e.key === 'ArrowLeft' || e.key === 'a') { e.preventDefault(); cast('dislike'); }
+    else if (e.key === 'Backspace') { e.preventDefault(); undo(); }
+    else if (e.key === ' ') { e.preventDefault(); cast('skip'); }
+    else if (e.key === 'p' || e.key === 'P' || e.key === 'Escape') { e.preventDefault(); pause(); }
+  });
+
+  fetch(MANIFEST).then(function (r) { return r.json(); }).then(function (m) {
+    state.list = (m.files || []).filter(function (it) { return !CAT || it.category === CAT; });
+    return fetch(API_VOTES).then(function (r) { return r.json(); }).catch(function () {
+      state.offline = true; return { votes: [] };
+    });
+  }).then(function (res) {
+    var local = lsRead();
+    state.votes = local.votes || {};
+    state.order = local.order || [];
+
+    if (!state.offline && res && res.votes) {
+      state.votes = {};
+      state.order = [];
+      res.votes.forEach(function (r) {
+        if (r.vote === 'undo') {
+          delete state.votes[r.id];
+          var p = state.order.indexOf(r.id);
+          if (p >= 0) state.order.splice(p, 1);
+        } else {
+          state.votes[r.id] = r.vote;
+          if (state.order.indexOf(r.id) < 0) state.order.push(r.id);
+        }
+      });
+      lsWrite({ votes: state.votes, order: state.order });
+    } else {
+      el.warn.textContent = ' ⚠ 日志服务没起，只记在浏览器里（python3 dev/vote_server.py）';
+    }
+
+    state.idx = nextPending(0);
+    render();
+  }).catch(function (err) {
+    el.warn.textContent = ' 清单读取失败：' + err.message + '（先跑 python3 tools/gen-demos.py --round ' + ROUND + '）';
+  });
+})();
+</script>
+</body>
+</html>

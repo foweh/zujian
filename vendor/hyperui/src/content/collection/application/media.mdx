@@ -1,0 +1,52 @@
+---
+title: Media
+description: Media object components that pair an image or avatar with text. Includes article summaries, people rows, stretched cards, right aligned images, responsive stacking and comments.
+category: application
+slug: media
+wrapper: h-[400px]
+terms:
+  - avatar
+  - image
+components:
+  - {
+      title: 'Article summary',
+      description: 'Image on the left with a linked heading, a summary and a reading time',
+      dark: true,
+    }
+  - {
+      title: 'Person centered',
+      description: 'Avatar on the left with a name, an email and a status badge, centered vertically',
+      dark: true,
+    }
+  - {
+      title: 'Stretch card',
+      description: 'Image on the left that stretches to the card height, with the text spread top to bottom',
+      dark: true,
+    }
+  - {
+      title: 'Image on the right',
+      description: 'Text on the left with an eyebrow, a linked heading and a summary, and the image on the right',
+      dark: true,
+    }
+  - {
+      title: 'Stacked on mobile',
+      description: 'Image above the text on mobile that moves to the side from the sm breakpoint',
+      dark: true,
+    }
+  - {
+      title: 'Comment',
+      description: 'Avatar with an author, a timestamp, a message and reply and resolve actions',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

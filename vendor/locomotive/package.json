@@ -1,0 +1,49 @@
+{
+    "private": true,
+    "name": "locomotive-scroll",
+    "description": "Monorepo for Locomotive Scroll",
+    "license": "MIT",
+    "homepage": "https://github.com/locomotivemtl/locomotive-scroll",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/locomotivemtl/locomotive-scroll.git"
+    },
+    "author": {
+        "name": "Locomotive",
+        "email": "info@locomotive.ca",
+        "homepage": "https://locomotive.ca"
+    },
+    "devDependencies": {
+        "@biomejs/biome": "^2.6.6",
+        "turbo": "^2.7.4",
+        "typescript": "^5.9.3"
+    },
+    "scripts": {
+        "build": "turbo run build",
+        "typecheck": "turbo run typecheck",
+        "lint": "biome check packages/lib scripts",
+        "test": "turbo run test",
+        "build:vercel": "turbo run build --filter=./packages/lib --filter=./packages/demo --filter=./packages/docs --filter=./packages/landing",
+        "build:landing": "npm run build --workspace=packages/landing",
+        "dev": "npm run dev --workspace=packages/demo --if-present"
+    },
+    "workspaces": [
+        "packages/lib",
+        "packages/demo",
+        "packages/landing",
+        "packages/docs"
+    ],
+    "packageManager": "npm@11.19.1",
+    "overrides": {
+        "serialize-javascript": "^7.1.4",
+        "tinypool": "^2.2.0"
+    },
+    "allowScripts": {
+        "core-js": false,
+        "core-js-pure": false,
+        "esbuild": false,
+        "sharp": false,
+        "@parcel/watcher": false,
+        "swup": false
+    }
+}

@@ -1,0 +1,350 @@
+import parseGrid from '../parser/parse-grid.js';
+
+import generateShaders from '../generator/shaders.js';
+import generatePattern, { HELPERS } from '../generator/pattern.js';
+import generateScene from '../generator/scene.js';
+import Func from '../core/function.js';
+
+import createAnimation from './animation.js';
+import { cacheImage, isSafari } from '../lib/browser.js';
+import { NSXHtml } from '../lib/svg.js';
+import { doodleToImage, svgUrl, frameSvg } from './doodle-image.js';
+
+export const draw = {
+    pattern: patternToImage,
+    url: safariImage,
+};
+
+function safariImage(svg, width, height) {
+    if (!isSafari()) {
+        return svgUrl(svg);
+    }
+    if (width && height) {
+        let w = parseFloat(width) + 'px', h = parseFloat(height) + 'px';
+        svg = CSS.supports('scale', 'calc(1px / 1px)')
+            ? svg.replace(/(<foreignObject[^>]*>)([^]*)(?=<\/foreignObject>)/,
+                `$1<div ${NSXHtml} style="width:${w};height:${h};transform-origin:0 0;transform:scale(calc(100vw / ${w}),calc(100vh / ${h}))">$2</div>`)
+            : frameSvg(svg, width, height);
+    }
+    let url = svgUrl(svg);
+    cacheImage(url);
+    return url;
+}
+
+const stills = new WeakMap();
+
+const MAX_URL = 2 ** 21;
+
+const FLOAT = /(?<![\w.])(?:(?<=[(,=]\s*)-)?(?:(?:\d+\.\d*|\.\d+)(?:e[+-]?\d+)?|\d+e[+-]?\d+)(?![\w.])/g;
+
+let batch = null;
+
+function share(list) {
+    let texts = list.map(parsed => [parsed, ((parsed.vertex || '') + '\0' + parsed.fragment).replaceAll(HELPERS, '\x01')]);
+    let groups = Map.groupBy(texts.filter(([, t]) => !/\b(rand|noise|fbm|voronoi)\(/.test(t)), ([, t]) => t.replace(FLOAT, '#'));
+    for (let group of groups.values()) {
+        let [[, text]] = group, found = group.map(([, t]) => t.match(FLOAT)), slots = new Map(), i = 0, fixed;
+        let [vertex, fragment] = text.replace(FLOAT, (m, index) => {
+            let j = i++, column = found.map(f => f[j]);
+            if (column.every(v => v === m)) return m;
+            let before = text.slice(0, index), key = column.join();
+            fixed ||= before.split('{').length <= before.split('}').length || /\bconst\b[^;{}]*$/.test(before);
+            if (!slots.has(key)) slots.set(key, slots.size);
+            return `u_vary[${slots.get(key)}]`;
+        }).replaceAll('\x01', HELPERS).split('\0');
+        if (fixed || !slots.size || slots.size > 64) continue;
+        let decl = `uniform float u_vary[${slots.size}];\n`;
+        [vertex, fragment] = [vertex, fragment].map(s => s.includes('u_vary') ? s.replace(/^(#version.*\n)?/, '$1' + decl) : s);
+        let columns = [...slots.keys()].map(c => c.split(','));
+        group.forEach(([parsed], k) => Object.assign(parsed, { vertex, fragment, values: new Float32Array(columns.map(c => c[k])) }));
+    }
+}
+
+function toDataURL(canvas, scale) {
+    if (scale === 1) return canvas.toDataURL();
+    let small = document.createElement('canvas');
+    small.width = Math.max(1, Math.round(canvas.width * scale));
+    small.height = Math.max(1, Math.round(canvas.height * scale));
+    small.getContext('2d').drawImage(canvas, 0, 0, small.width, small.height);
+    return small.toDataURL();
+}
+
+function canvasUrl(canvas, fit) {
+    let url = toDataURL(canvas, fit.scale);
+    while (url.length > MAX_URL && fit.scale > .1) {
+        fit.scale *= .9 * Math.sqrt(MAX_URL / url.length);
+        url = toDataURL(canvas, fit.scale);
+    }
+    return `url("${url}")`;
+}
+
+async function patternToImage(host, pattern) {
+    let addon = pattern.fname?.split('.').reduce((fn, key) => fn?.[key], Func);
+    let generate = pattern.fname === 'scene' ? generateScene : addon?.shader || generatePattern;
+    let warn = message => host.report([{ message }]);
+    let source;
+    try {
+        source = generate(pattern.source, host.extra, warn);
+    } catch (err) {
+        warn(err.message);
+        return;
+    }
+    let parsed = typeof source === 'string' ? { fragment: source, textures: [] } : source;
+    if (generate !== addon?.shader) (batch ||= []).push(parsed);
+    await null;
+    if (batch) {
+        let list = batch;
+        batch = null;
+        share(list);
+    }
+    return shaderToImage(host, { ...pattern, source: parsed });
+}
+
+async function shaderToImage(host, { source: parsed, cell, id, arg, target, compiled, inside }) {
+    let fixed = arg && parseGrid(arg, Infinity);
+    let width = fixed?.x, height = fixed?.y, textures = [];
+    const loadTextures = () => {
+        let dpr = devicePixelRatio;
+        return Promise.all(parsed.textures.map(async ({ name, value }) => {
+            let options = { width, height, instance: `${id.slice(2)}-${name}`, compiled };
+            let src = await doodleToImage(host, value, options);
+            if (!src) {
+                return { name, value: null };
+            }
+            let img = new Image();
+            img.width = width * dpr;
+            img.height = height * dpr;
+            img.src = src;
+            return { name, value: await img.decode().then(() => img, () => null) };
+        }));
+    };
+    if (inside) {
+        if (!fixed) {
+            ({ width, height } = inside);
+            if (!(width && height)) {
+                let { x, y } = host.gridSize;
+                width = (host.offsetWidth || 300) / x;
+                height = (host.offsetHeight || 300) / y;
+            }
+            if (target.selector[0] !== ':') {
+                width /= inside.grid.x;
+                height /= inside.grid.y;
+            }
+        }
+        textures = await loadTextures();
+        let drawing;
+        try {
+            drawing = generateShaders({ ...parsed, textures, width, height }, compiled.seed);
+            await drawing.ready;
+            drawing.draw(0, width, height, textures, [0, 0]);
+            return canvasUrl(drawing.canvas, { scale: 1 });
+        } catch (err) {
+            host.report([{ message: err.message }]);
+        } finally {
+            drawing?.dispose();
+        }
+        return;
+    }
+    let renders = host.shaderRenders;
+    if (renders.has(id)) return;
+    let elements;
+    if (target.selector === ':host' || (target.selector === ':container' && host._cells)) {
+        elements = [host.frame];
+    } else if (target.selector === ':container') {
+        elements = [host.shadowRoot.querySelector('grid')];
+    } else if (host._cells) {
+        elements = [host._cells[cell.split('-')[1] - 1]];
+    } else {
+        let byId = host.shadowRoot.getElementById(cell);
+        elements = byId ? [byId] : [...host.shadowRoot.querySelectorAll('.' + cell)];
+    }
+    let element = elements[0];
+    if (!element) return;
+
+    const measure = () => {
+        if (target.pseudo) {
+            let { width, height } = getComputedStyle(element, '::' + target.pseudo);
+            if (width.endsWith('px') && height.endsWith('px')) {
+                return { width: parseFloat(width), height: parseFloat(height) };
+            }
+        }
+        return { width: element.offsetWidth, height: element.offsetHeight };
+    };
+
+    let generation = host._generation, content = target.type === 'content';
+    if (content && !fixed) {
+        await host._styleReady;
+        if (host._generation !== generation || renders.has(id)) return;
+    }
+    if (!fixed) ({ width, height } = measure());
+    let turned = [0, 0], pointer, queued, redraw;
+
+    const tick = drawing => {
+        let present, live = drawing.animated || parsed.drag || drawing.mouse;
+        if (content) {
+            let views = elements.map(el => {
+                let view = document.createElement('canvas');
+                el.replaceChildren(view);
+                return view;
+            });
+            let out = live && !drawing.atlas && views[0].getContext('bitmaprenderer');
+            present = () => {
+                let { canvas, rect: [x, y, w, h] } = drawing;
+                for (let view of views) {
+                    if (view.width !== w || view.height !== h) {
+                        view.width = w;
+                        view.height = h;
+                    }
+                }
+                if (out) out.transferFromImageBitmap(canvas.transferToImageBitmap());
+                for (let view of out ? views.slice(1) : views) {
+                    let ctx = view.getContext('2d');
+                    ctx.globalCompositeOperation = 'copy';
+                    ctx.drawImage(out ? views[0] : canvas, x, y, w, h, 0, 0, w, h);
+                }
+            }
+        } else {
+            let urls = stills.get(compiled) || stills.set(compiled, new Map()).get(compiled);
+            let key = !live && !textures.length && [parsed.values, width, height, parsed.vertex, parsed.fragment].join('\n');
+            let fit = { scale: 1 };
+            present = () => {
+                let url = urls.get(key) || canvasUrl(drawing.canvas, fit);
+                if (key) urls.set(key, url);
+                host.vars.setProperty(id, url);
+            }
+        }
+
+        let now = host.clockNow();
+        const frame = t => {
+            if (!width || !height) return;
+            drawing.draw(now = t, width, height, textures, turned, pointer);
+            if (drawing.slot) return present;
+            present();
+        };
+
+        frame(now)?.();
+        redraw = () => frame(now)?.();
+
+        if (drawing.animated) {
+            let animation = createAnimation(frame, now);
+            if (host._offscreen || host.hasAttribute('cssd-paused')) {
+                animation.pause();
+            }
+            host.animations.push(animation);
+        } else if (!live) {
+            drawing.dispose();
+        }
+        renders.get(id)?.dispose();
+        renders.set(id, drawing);
+
+        if (!fixed && !host.observers.has(id)) {
+            watch();
+        }
+        if (parsed.drag && !host.observers.has(id + '-drag')) {
+            grab();
+        }
+        if (drawing.mouse && !host.observers.has(id + '-mouse')) {
+            follow();
+        }
+    }
+
+    const queue = () => {
+        if (!renders.get(id).animated || host.hasAttribute('cssd-paused')) {
+            queued ||= requestAnimationFrame(() => {
+                queued = 0;
+                if (host._generation === generation) redraw();
+            });
+        }
+    }
+
+    const follow = () => {
+        let controller = new AbortController(), { signal } = controller;
+        host.observers.set(id + '-mouse', { disconnect: () => controller.abort() });
+        const point = e => {
+            let box = element.getBoundingClientRect();
+            pointer = [e.clientX - box.left, e.clientY - box.top];
+            queue();
+        };
+        for (let type of ['pointermove', 'pointerdown']) host.frame.addEventListener(type, point, { signal });
+    }
+
+    const grab = () => {
+        let [base, tilts] = parsed.drag, controller = new AbortController(), { signal } = controller;
+        host.observers.set(id + '-drag', {
+            disconnect() {
+                controller.abort();
+                elements.forEach(el => el.style.touchAction = '');
+                host._dragged = false;
+            }
+        });
+        host.addEventListener('pointerdown', () => host._dragged = false, { signal, capture: true });
+        for (let el of elements) {
+            let from, start;
+            el.style.touchAction = 'none';
+            el.addEventListener('pointerdown', e => {
+                if (!e.isPrimary || e.button) return;
+                e.preventDefault();
+                el.setPointerCapture(e.pointerId);
+                from = start = e;
+            }, { signal });
+            el.addEventListener('pointermove', e => {
+                if (!el.hasPointerCapture(e.pointerId)) return;
+                if (Math.hypot(e.clientX - start.clientX, e.clientY - start.clientY) > 3) host._dragged = true;
+                let rate = Math.PI / Math.min(width, height);
+                turned[0] += (e.clientX - from.clientX) * rate * (Math.cos(turned[1] + base) < 0 ? -1 : 1);
+                if (tilts) turned[1] += (e.clientY - from.clientY) * rate;
+                from = e;
+                queue();
+            }, { signal });
+        }
+    }
+
+    let latest = 0;
+    const isStale = token => token !== latest || host._generation !== generation;
+
+    const render = async initial => {
+        let token = ++latest;
+        if (parsed.textures.length) {
+            let result = await loadTextures();
+            if (isStale(token) || (initial && renders.has(id))) return;
+            textures = result;
+        }
+        try {
+            let drawing = generateShaders({ ...parsed, textures, width, height, transfer: content }, host.seed, () => {
+                host.report([{ message: 'WebGL lost' }]);
+            });
+            await drawing.ready;
+            if (isStale(token) || (initial && renders.has(id))) return drawing.dispose();
+            tick(drawing);
+        } catch (err) {
+            host.report([{ message: err.message }]);
+            renders.set(id, { dispose() {} });
+        }
+    }
+
+    const watch = () => {
+        let timer, observer = new ResizeObserver(() => {
+            clearTimeout(timer);
+            timer = setTimeout(() => {
+                if (host.observers.get(id) !== observer) return;
+                let size = measure();
+                if (size.width === width && size.height === height) return;
+                width = size.width;
+                height = size.height;
+                if (renders.get(id).animated) {
+                    let token = ++latest;
+                    loadTextures().then(result => {
+                        if (!isStale(token)) textures = result;
+                    });
+                    redraw();
+                } else {
+                    render();
+                }
+            }, 100);
+        });
+        observer.observe(element);
+        host.observers.set(id, observer);
+    }
+
+    await render(true);
+}

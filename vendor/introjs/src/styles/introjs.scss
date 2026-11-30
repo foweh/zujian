@@ -1,0 +1,584 @@
+$black900: #212121;
+$black800: #424242;
+$black600: #616161;
+$black500: #9e9e9e;
+$black400: #bdbdbd;
+$black300: #e0e0e0;
+$black200: #eeeeee;
+$black100: #f4f4f4;
+$white: #ffffff;
+
+$font_family: "Helvetica Neue", Inter, ui-sans-serif, "Apple Color Emoji", Helvetica, Arial, sans-serif;
+$background_color_9: #08c;
+$background_color_10: rgba(136, 136, 136, 0.24);
+
+/* =================== THEME CLASSES =================== */
+.introjs-light {
+  --introjs-btn-bg: #{$black100};
+  --introjs-btn-color: #{$black800};
+  --introjs-btn-border: #{$black400};
+  --introjs-btn-hover-bg: #{$black300};
+  --introjs-btn-hover-color: #{$black900};
+  --introjs-btn-focus-bg: #{$black200};
+  --introjs-btn-focus-color: #{$black800};
+  --introjs-btn-active-bg: #{$black300};
+  --introjs-btn-active-color: #{$black900};
+  --introjs-btn-active-border: #{$black500};
+  --introjs-btn-textShadow: #{$white};
+
+  --introjs-arrow-color: #{$white};
+  --introjs-overlay-bg: #{$black100};
+  --introjs-bg: #{$white};
+  --introjs-color: #{$black900};
+}
+
+.introjs-dark {
+  --introjs-btn-bg: #{$black600};
+  --introjs-btn-color: #{$white};
+  --introjs-btn-border: #{$white};
+  --introjs-btn-hover-bg: #{$white};
+  --introjs-btn-hover-color: #{$black800};
+  --introjs-btn-focus-bg: #{$black500};
+  --introjs-btn-focus-color: #{$white};
+  --introjs-btn-active-bg: #{$black600};
+  --introjs-btn-active-color: #{$white};
+  --introjs-btn-active-border: #{$black400};
+  --introjs-btn-textShadow: #{$black800};
+
+  --introjs-arrow-color: #{$black800};
+  --introjs-overlay-bg: #{$black800};
+  --introjs-bg: #{$black800};
+  --introjs-color: #{$white};
+}
+
+// `.introjs-tour` wraps the overlay/helper/tooltip layers, all of which rely
+// on huge z-index values (see below) to stay above the page - and stay
+// correctly ordered *against each other*: the real target element gets a
+// z-index of its own (`.introjs-showElement`, 9999999) specifically so it
+// renders above the overlay/helper layers and stays clickable, while
+// `.introjs-disableInteraction` (99999999) renders above *that* to block
+// clicks when asked to. This only works as long as every one of these
+// elements is compared directly against the page (and each other) at the
+// same level - so `.introjs-tour` itself must never become a stacking
+// context of its own, or it would flatten all of its children into a single
+// rank, breaking that ordering (e.g. the real target could no longer poke
+// above the helper layer). That means `.introjs-tour` can't carry the
+// fade-in/out transition directly, since a `position` or `opacity` below 1
+// would do exactly that (this was tried, and did - see #2134/#2251).
+// Instead, the fade is driven by a CSS variable (set on `.introjs-tour` by
+// TourRoot.ts) that only the layers which are ever actually visible - the
+// helper layer and the tooltip - read into their own `opacity`, so each
+// keeps comparing its own z-index directly against the page throughout.
+.introjs-overlay {
+  position: absolute;
+  box-sizing: content-box;
+  z-index: 999999;
+  opacity: 0;
+  transition: all 0.3s ease-out;
+}
+
+.introjs-showElement {
+  z-index: 9999999 !important;
+}
+
+tr.introjs-showElement {
+  > td {
+    z-index: 9999999 !important;
+    position: relative;
+  }
+
+  > th {
+    z-index: 9999999 !important;
+    position: relative;
+  }
+}
+
+.introjs-disableInteraction {
+  z-index: 99999999 !important;
+  position: absolute;
+  background-color: $white;
+  opacity: 0;
+  filter: alpha(opacity=0);
+}
+
+.introjs-relativePosition {
+  position: relative;
+}
+
+.introjs-helperLayer {
+  box-sizing: content-box;
+  position: absolute;
+  z-index: 9999998;
+  // the helper layer only draws the highlight; it must never take clicks
+  // from the target it sits on top of (it does when the target is inside a
+  // parent with its own stacking context, see setOverlayHole)
+  pointer-events: none;
+  border-radius: 4px;
+  // fades in/out with the rest of the tour - see the comment above
+  // `.introjs-overlay` for why this isn't done via `.introjs-tour` instead.
+  opacity: var(--introjs-fade-opacity, 1);
+  transition: all 0.3s ease-out;
+
+  * {
+    box-sizing: content-box;
+
+    &:before {
+      box-sizing: content-box;
+    }
+
+    &:after {
+      box-sizing: content-box;
+    }
+  }
+}
+
+.introjs-tooltipReferenceLayer {
+  font-family: $font_family;
+  box-sizing: content-box;
+  position: absolute;
+  visibility: hidden;
+  z-index: 100000000;
+  background-color: transparent;
+  // fades in/out with the rest of the tour - see the comment above
+  // `.introjs-overlay` for why this isn't done via `.introjs-tour` instead.
+  opacity: var(--introjs-fade-opacity, 1);
+  transition: all 0.3s ease-out;
+
+  * {
+    font-family: $font_family;
+  }
+}
+
+.introjs-helperNumberLayer {
+  font-family: $font_family;
+  color: $black500;
+  text-align: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.introjs-arrow {
+  border: 5px solid transparent;
+  content: "";
+  position: absolute;
+}
+
+.introjs-arrow.top {
+  top: -10px;
+  left: 10px;
+  border-bottom-color: var(--introjs-arrow-color, #{$white});
+}
+
+.introjs-arrow.top-right {
+  top: -10px;
+  right: 10px;
+  border-bottom-color: var(--introjs-arrow-color, #{$white});
+}
+
+.introjs-arrow.top-middle {
+  top: -10px;
+  left: 50%;
+  margin-left: -5px;
+  border-bottom-color: var(--introjs-arrow-color, #{$white});
+}
+
+.introjs-arrow.right {
+  right: -10px;
+  top: 10px;
+  border-left-color: var(--introjs-arrow-color, #{$white});
+}
+
+.introjs-arrow.right-bottom {
+  bottom: 10px;
+  right: -10px;
+  border-left-color: var(--introjs-arrow-color, #{$white});
+}
+
+.introjs-arrow.bottom {
+  bottom: -10px;
+  left: 10px;
+  border-top-color: var(--introjs-arrow-color, #{$white});
+}
+
+.introjs-arrow.bottom-right {
+  bottom: -10px;
+  right: 10px;
+  border-top-color: var(--introjs-arrow-color, #{$white});
+}
+
+.introjs-arrow.bottom-middle {
+  bottom: -10px;
+  left: 50%;
+  margin-left: -5px;
+  border-top-color: var(--introjs-arrow-color, #{$white});
+}
+
+.introjs-arrow.left {
+  left: -10px;
+  top: 10px;
+  border-right-color: var(--introjs-arrow-color, #{$white});
+}
+
+.introjs-arrow.left-bottom {
+  left: -10px;
+  bottom: 10px;
+  border-right-color: var(--introjs-arrow-color, #{$white});
+}
+
+.introjs-tooltip {
+  box-sizing: content-box;
+  position: absolute;
+  // `.introjs-tooltipReferenceLayer` (its parent) is `visibility: hidden` so
+  // that only the tooltip itself - not the whole huge, z-index:100000000
+  // reference layer - is ever interactive/hit-testable. On some WebKit
+  // versions (widely reported on iOS 18+ and recent macOS Safari, see
+  // https://github.com/usablica/intro.js/issues/2081 and
+  // https://github.com/usablica/intro.js/issues/2080 - same root cause,
+  // filed separately) this `visibility: visible` override is inherited
+  // unreliably once past the very first step's tooltip, leaving every
+  // later tooltip invisible (issue #2080 notes it can even repaint
+  // correctly after an unrelated scroll event forces a style recalc -
+  // consistent with a stale/unrecalculated inherited value rather than a
+  // positioning bug). `!important` forces the override through regardless.
+  // Fixing this on the parent instead (as suggested in that issue) also
+  // "fixes" it, but makes the *entire* reference layer clickable, breaking
+  // interaction with anything underneath it - keep the override scoped to
+  // the tooltip itself.
+  visibility: visible !important;
+  background-color: var(--introjs-bg, #{$white});
+  min-width: 250px;
+  max-width: 300px;
+  border-radius: 5px;
+  box-shadow: 0 3px 30px rgba($black900, 0.3);
+  transition: opacity 0.1s ease-out;
+}
+
+.introjs-tooltiptext {
+  padding: 20px;
+  color: var(--introjs-color, #{$black900});
+}
+
+.introjs-dontShowAgain {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.introjs-dontShowAgain input {
+  padding: 0;
+  margin: 0;
+  margin-bottom: 2px;
+  display: inline;
+  width: 10px;
+  height: 10px;
+}
+
+.introjs-dontShowAgain label {
+  font-size: 14px;
+  display: inline-block;
+  font-weight: normal;
+  margin: 0 0 0 5px;
+  padding: 0;
+  background-color: var(--introjs-bg, #{$white});
+  color: $black600;
+  user-select: none;
+}
+
+.introjs-tooltip-title {
+  font-size: 18px;
+  width: 90%;
+  min-height: 1.5em;
+  margin: 0;
+  padding: 0;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--introjs-color, #{$black900});
+}
+
+.introjs-tooltip-header {
+  position: relative;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 10px;
+  min-height: 1.5em;
+  color: var(--introjs-color, #{$black900});
+}
+
+.introjs-tooltipbuttons {
+  border-top: 1px solid $black300;
+  padding: 10px;
+  text-align: right;
+  white-space: nowrap;
+
+  &:after {
+    content: "";
+    visibility: hidden;
+    display: block;
+    height: 0;
+    clear: both;
+  }
+}
+
+.introjs-button {
+  box-sizing: content-box;
+  position: relative;
+  overflow: visible;
+
+  padding: 0.5rem 1rem;
+
+  border: 1px solid $black400;
+  text-decoration: none;
+  text-shadow: 1px 1px 0 var(--introjs-btn-textShadow, #{$white});
+  font-size: 14px;
+  color: var(--introjs-btn-color, #{$black800});
+  white-space: nowrap;
+  cursor: pointer;
+  outline: none;
+  background-color: var(--introjs-btn-bg, #{$black100});
+  border-radius: 0.2em;
+  zoom: 1;
+  display: inline;
+
+  &:hover {
+    outline: none;
+    text-decoration: none;
+    border-color: var(--introjs-btn-border, #{$black400});
+    background-color: var(--introjs-btn-hover-bg, #{$black300});
+    color: var(--introjs-btn-hover-color, #{$black900});
+  }
+
+  &:focus {
+    outline: none;
+    text-decoration: none;
+    background-color: var(--introjs-btn-focus-bg, #{$black200});
+    box-shadow: 0 0 0 0.2rem rgba($black500, 0.5);
+    border: 1px solid var(--introjs-btn-border, #{$black400});
+    color: var(--introjs-btn-focus-color, #{$black800});
+  }
+
+  &:active {
+    outline: none;
+    text-decoration: none;
+    background-color: var(--introjs-btn-active-bg, #{$black300});
+    border-color: var(--introjs-btn-active-border, #{$black500});
+    color: var(--introjs-btn-active-color, #{$black900});
+  }
+
+  &::-moz-focus-inner {
+    padding: 0;
+    border: 0;
+  }
+}
+
+.introjs-skipbutton {
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  display: inline-block;
+  width: 45px;
+  height: 45px;
+  line-height: 45px;
+
+  color: var(--introjs-btn-color, #{$black800});
+  font-size: 22px;
+  cursor: pointer;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+
+  &:hover,
+  &:focus {
+    color: var(--introjs-btn-focus-color, #{$black800});
+    outline: none;
+    text-decoration: none;
+  }
+}
+
+.introjs-prevbutton {
+  float: left;
+  color: var(--introjs-btn-color, #{$black800});
+}
+
+.introjs-nextbutton {
+  float: right;
+  color: var(--introjs-btn-color, #{$black800});
+}
+
+.introjs-disabled {
+  color: var(--introjs-btn-color, #{$black800});
+  border-color: var(--introjs-btn-border, #{$black400});
+  box-shadow: none;
+  cursor: default;
+  background-color: var(--introjs-btn-bg, #{$black100});
+  background-image: none;
+  text-decoration: none;
+
+  &:hover,
+  &:focus {
+    color: var(--introjs-btn-focus-color, #{$black800});
+    border-color: var(--introjs-btn-border, #{$black400});
+    box-shadow: none;
+    cursor: default;
+    background-color: var(--introjs-btn-focus-bg, #{$black200});
+    background-image: none;
+    text-decoration: none;
+  }
+}
+
+.introjs-hidden {
+  display: none;
+}
+
+.introjs-bullets {
+  text-align: center;
+  padding-top: 10px;
+  padding-bottom: 10px;
+
+  ul {
+    box-sizing: content-box;
+    clear: both;
+    margin: 0 auto 0;
+    padding: 0;
+    display: inline-block;
+
+    li {
+      box-sizing: content-box;
+      list-style: none;
+      float: left;
+      margin: 0 2px;
+
+      a {
+        transition: width 0.1s ease-in;
+        box-sizing: content-box;
+        display: block;
+        width: 6px;
+        height: 6px;
+        background: #ccc;
+        border-radius: 10px;
+        text-decoration: none;
+        cursor: pointer;
+
+        &:hover,
+        &:focus {
+          width: 15px;
+          background: #999;
+          text-decoration: none;
+          outline: none;
+        }
+      }
+
+      a.active {
+        width: 15px;
+        background: #999;
+      }
+    }
+  }
+}
+
+.introjs-progress {
+  box-sizing: content-box;
+  overflow: hidden;
+  height: 10px;
+  margin: 10px;
+  border-radius: 4px;
+  background-color: $black300;
+}
+
+.introjs-progressbar {
+  box-sizing: content-box;
+  float: left;
+  width: 0%;
+  height: 100%;
+  font-size: 10px;
+  line-height: 10px;
+  text-align: center;
+  background-color: $background_color_9;
+}
+
+.introjsFloatingElement {
+  position: absolute;
+  height: 0;
+  width: 0;
+  left: 50%;
+  top: 50%;
+}
+
+.introjs-fixedTooltip {
+  position: fixed;
+}
+
+.introjs-hint {
+  box-sizing: content-box;
+  position: absolute;
+  background: transparent;
+  width: 20px;
+  height: 15px;
+  cursor: pointer;
+
+  &:focus {
+    border: 0;
+    outline: 0;
+  }
+
+  &:hover {
+    > .introjs-hint-pulse {
+      background-color: rgba(60, 60, 60, 0.57);
+    }
+  }
+}
+
+.introjs-hidehint {
+  display: none;
+}
+
+.introjs-fixedhint {
+  position: fixed;
+}
+
+@keyframes introjspulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.7);
+  }
+
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 10px rgba(0, 0, 0, 0);
+  }
+
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(0, 0, 0, 0);
+  }
+}
+
+.introjs-hint-pulse {
+  box-sizing: content-box;
+  width: 15px;
+  height: 15px;
+  border-radius: 30px;
+  background-color: $background_color_10;
+  z-index: 10;
+  position: absolute;
+  transition: all 0.2s ease-out;
+  animation: introjspulse 2s infinite;
+}
+
+.introjs-hint-no-anim {
+  .introjs-hint-pulse {
+    animation: none;
+  }
+}
+
+.introjs-hint-dot {
+  box-sizing: content-box;
+  background: transparent;
+  border-radius: 60px;
+  height: 50px;
+  width: 50px;
+  position: absolute;
+  top: -18px;
+  left: -18px;
+  z-index: 1;
+  opacity: 0;
+}

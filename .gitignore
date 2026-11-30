@@ -1,0 +1,32 @@
+# 图片/视频不进仓库（投票是 iframe 实时渲染，不需要截图）
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.avif
+*.ico
+*.svgz
+*.mp4
+*.webm
+*.mov
+*.zip
+*.tar
+*.gz
+
+# 依赖与缓存
+node_modules/
+__pycache__/
+*.pyc
+.cache/
+
+# 抓取产物里的噪音
+vendor/**/.git/
+vendor/**/.github/
+vendor/**/test/
+vendor/**/tests/
+vendor/**/docs/
+
+# 投票日志要进仓库（这是真凭据），只忽略临时文件
+out/*.tmp
+out/.chrome-profile/

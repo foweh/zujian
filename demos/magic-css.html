@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>magic-css</title>
+<link rel="stylesheet" href="../vendor/magic-css/dist/magic.css">
+<style>
+    /* 只做版面，不碰字体/颜色/圆角 —— 那都是被比较对象自己的事 */
+    html, body { margin: 0; }
+    .zj-wrap { max-width: 780px; margin: 0 auto; padding: 24px 26px 40px; }
+    .zj-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 14px 0; }
+    .zj-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+    .zj-grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .zj-label { margin: 10px 0 4px; }
+    .zj-table { width: 100%; }
+    .zj-cell { border: 1px dotted rgba(128,128,128,.45); border-radius: 10px;
+               padding: 16px; display: flex; flex-direction: column; gap: 10px;
+               align-items: center; justify-content: center; min-height: 96px; }
+    .zj-cell-name { font: 11px/1.3 ui-monospace, monospace; opacity: .55;
+                    word-break: break-all; text-align: center; }
+    .zj-tag { font: 11px/1 ui-monospace, monospace; opacity: .5; }
+</style>
+</head>
+<body>
+<main class="zj-wrap">
+<h3 class="zj-tag">magic-css · 15 个效果</h3>
+<div class="zj-grid3"><div class="zj-cell"><div class="magictime puffIn">动画</div><span class="zj-cell-name">.puffIn</span></div><div class="zj-cell"><div class="magictime puffOut">动画</div><span class="zj-cell-name">.puffOut</span></div><div class="zj-cell"><div class="magictime vanishOut">动画</div><span class="zj-cell-name">.vanishOut</span></div><div class="zj-cell"><div class="magictime boingOut">动画</div><span class="zj-cell-name">.boingOut</span></div><div class="zj-cell"><div class="magictime bombRightOut">动画</div><span class="zj-cell-name">.bombRightOut</span></div><div class="zj-cell"><div class="magictime foolishIn">动画</div><span class="zj-cell-name">.foolishIn</span></div><div class="zj-cell"><div class="magictime holeOut">动画</div><span class="zj-cell-name">.holeOut</span></div><div class="zj-cell"><div class="magictime swashOut">动画</div><span class="zj-cell-name">.swashOut</span></div><div class="zj-cell"><div class="magictime spaceIn">动画</div><span class="zj-cell-name">.spaceIn</span></div><div class="zj-cell"><div class="magictime openDownLeftOut">动画</div><span class="zj-cell-name">.openDownLeftOut</span></div><div class="zj-cell"><div class="magictime openUpLeftOut">动画</div><span class="zj-cell-name">.openUpLeftOut</span></div><div class="zj-cell"><div class="magictime tinDownIn">动画</div><span class="zj-cell-name">.tinDownIn</span></div><div class="zj-cell"><div class="magictime tinLeftIn">动画</div><span class="zj-cell-name">.tinLeftIn</span></div><div class="zj-cell"><div class="magictime tinRightIn">动画</div><span class="zj-cell-name">.tinRightIn</span></div><div class="zj-cell"><div class="magictime tinUpIn">动画</div><span class="zj-cell-name">.tinUpIn</span></div></div>
+</main>
+
+</body>
+</html>

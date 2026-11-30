@@ -1,0 +1,29 @@
+{
+  "name": "@tsparticles/astro-demo",
+  "type": "module",
+  "version": "4.6.0",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tsparticles/tsparticles.git",
+    "directory": "demo/astro"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "build:ci": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@tsparticles/astro": "workspace:*",
+    "@tsparticles/engine": "workspace:*",
+    "astro": "^7.3.2",
+    "tsparticles": "workspace:*"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.10",
+    "typescript": "^6.0.3"
+  }
+}

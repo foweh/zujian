@@ -1,0 +1,68 @@
+---
+title: Empty States
+description: Empty state components for Tailwind CSS. Task-oriented patterns for workspaces and dashboards, plus no results, coming soon and out of stock messages for marketing sites and stores, with clear actions to create, import, search or get notified.
+category: application
+slug: empty-states
+terms:
+  - placeholder
+  - cta
+  - search
+  - ecommerce
+components:
+  - {
+      title: 'Create first item',
+      description: 'Empty state with a heading, short text, a create button and a sample link',
+      dark: true,
+    }
+  - {
+      title: 'Import or create',
+      description: 'Empty state with two action cards, one to import a CSV and one to add a record by hand',
+      dark: true,
+    }
+  - {
+      title: 'Upload data',
+      description: 'Empty state with a dashed drop zone and a keyboard accessible file picker',
+      dark: true,
+    }
+  - {
+      title: 'Get started',
+      description: 'Setup checklist with a progress bar, completed and pending steps, and one next action',
+      dark: true,
+    }
+  - {
+      title: 'No results with filters',
+      description: 'No results state that lists the active filters as removable chips and a clear all button',
+      dark: true,
+    }
+  - {
+      title: 'No search results',
+      description: 'No search results message that names the query, gives a spelling tip and suggests popular searches',
+      dark: true,
+    }
+  - {
+      title: 'Coming soon',
+      description: 'Coming soon message with a labelled email form to be notified at launch',
+      dark: true,
+    }
+  - {
+      title: 'Related content',
+      description: 'Empty section that points visitors to related guides as linked cards',
+      dark: true,
+    }
+  - {
+      title: 'Out of stock',
+      description: 'Out of stock product card with a restock estimate, an email form and a link to similar products',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

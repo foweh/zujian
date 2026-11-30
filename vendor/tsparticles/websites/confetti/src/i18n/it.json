@@ -1,0 +1,141 @@
+{
+  "languageName": "Italiano",
+  "title": "tsParticles Confetti | Animazioni di coriandoli, particelle e fuochi d’artificio per il tuo sito",
+  "description": "Crea animazioni personalizzabili di coriandoli, particelle e fuochi d’artificio come sfondi per il tuo sito. Componenti per React, Vue, Angular, Svelte, jQuery, Preact e Inferno.",
+  "ogTitle": "tsParticles Confetti | Animazioni di coriandoli, particelle e fuochi d’artificio per il tuo sito",
+  "ogDescription": "Crea spettacolari effetti di coriandoli, particelle e fuochi d’artificio con tsParticles. Playground interattivo con editor di codice. Supporta React, Vue, Angular e Svelte.",
+  "twitterTitle": "tsParticles Confetti | Animazioni di coriandoli, particelle e fuochi d’artificio per il tuo sito",
+  "twitterDescription": "Crea spettacolari effetti di coriandoli, particelle e fuochi d’artificio con tsParticles. Playground interattivo con editor di codice.",
+  "header": {
+    "switchTheme": "Cambia tema",
+    "visitGitHub": "Visita GitHub",
+    "viewSource": "Visualizza il codice su GitHub",
+    "joinDiscord": "Unisciti a Discord",
+    "joinDiscordAria": "Unisciti al Discord di tsParticles",
+    "visitReddit": "Visita Reddit",
+    "visitRedditAria": "Visita tsParticles su Reddit",
+    "visitWebsite": "Visita il sito di tsParticles",
+    "visitWebsiteAria": "Visita il sito di tsParticles",
+    "visitRibbons": "Visita il sito Ribbons di tsParticles",
+    "visitRibbonsAria": "Visita il sito Ribbons di tsParticles",
+    "language": "Lingua"
+  },
+  "share": {
+    "shareThisPage": "Condividi questa pagina",
+    "share": "Condividi",
+    "facebook": "Facebook",
+    "x": "X",
+    "linkedin": "LinkedIn",
+    "reddit": "Reddit",
+    "telegram": "Telegram",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "copyLink": "Copia link"
+  },
+  "usage": {
+    "title": "Uso",
+    "description": "Includi lo script nella pagina se usi HTML/JS senza framework:"
+  },
+  "run": "Esegui",
+  "copied": "Copiato",
+  "footer": {
+    "with": "con",
+    "by": "da",
+    "cookiePreferences": "Preferenze cookie"
+  },
+  "cookie": {
+    "title": "Impostazioni privacy",
+    "text": "Scegli come questo sito può usare le tecnologie di analisi e pubblicità. Se disattivi i cookie analitici, continuerà la misurazione anonima senza cookie.",
+    "cookiePolicy": "informativa sui cookie",
+    "analytics": "Cookie analitici",
+    "adsense": "Google AdSense",
+    "rejectAll": "Rifiuta tutto",
+    "saveChoices": "Salva le scelte",
+    "acceptAll": "Accetta tutto"
+  },
+  "modes": {
+    "cannon": {
+      "name": "Cannone classico",
+      "description": [
+        "La modalità predefinita: una semplice raffica di coriandoli, sempre divertente."
+      ]
+    },
+    "random": {
+      "name": "Direzione casuale",
+      "description": [
+        "Spara quantità casuali di coriandoli in direzioni casuali. Premi il pulsante più volte."
+      ]
+    },
+    "realistic": {
+      "name": "Effetto realistico",
+      "description": [
+        "Con molte particelle, il cono uniforme sembra artificiale. Combina effetti per rendere i coriandoli più naturali."
+      ]
+    },
+    "hearts": {
+      "name": "San Valentino",
+      "description": [
+        "Crea un effetto romantico con coriandoli a forma di cuore.",
+        "❤️ Buon San Valentino! ❤️"
+      ]
+    },
+    "stars": {
+      "name": "Stelle",
+      "description": [
+        "Combina forme, dimensioni e impostazioni diverse; sfalsa le chiamate per più vivacità.",
+        "✨ Festeggia con una pioggia di stelle! ✨"
+      ]
+    },
+    "emoji": {
+      "name": "Emoji e unicorni",
+      "description": [
+        "Aggiungi emoji di unicorni a un effetto arcobaleno. 🦄",
+        "🦄 Gli unicorni adorano gli arcobaleni! 🦄"
+      ]
+    },
+    "images": {
+      "name": "Immagini",
+      "description": [
+        "Usa le tue immagini preferite come forme dei coriandoli e verifica che abbiano dimensioni adatte.",
+        "🍎🥑🍌🍉🍍🍓 Questi frutti non sono adorabili? 🍒🍑🍈🍇🍊🍋"
+      ]
+    },
+    "fireworks": {
+      "name": "Fuochi d’artificio",
+      "description": [
+        "Lancia coriandoli dai lati della pagina, lasciando libero il contenuto al centro."
+      ]
+    },
+    "snow": {
+      "name": "Neve",
+      "description": [
+        "Crea un’atmosfera invernale con particelle che cadono lentamente su tutta la pagina."
+      ]
+    },
+    "continuous": {
+      "name": "Orgoglio scolastico",
+      "description": [
+        "Mostra i tuoi colori con due cannoni ai lati della pagina.",
+        "🌰 Forza Buckeyes! 🌰"
+      ]
+    },
+    "customShapes": {
+      "name": "Forme personalizzate",
+      "description": [
+        "Festeggia con forme a tema usando qualsiasi tracciato SVG. Libera la fantasia!",
+        "🎃🎄💜"
+      ]
+    },
+    "custom": {
+      "name": "Canvas personalizzato",
+      "description": ["Specifica un elemento canvas per limitare l’area dei coriandoli."]
+    },
+    "confettiRibbons": {
+      "name": "Coriandoli e nastri",
+      "description": [
+        "Unisci coriandoli e nastri per festeggiare il doppio: ideali per lanci, traguardi e auguri.",
+        "Raddoppia la festa!"
+      ]
+    }
+  }
+}

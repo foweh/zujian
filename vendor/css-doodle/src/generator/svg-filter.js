@@ -1,0 +1,129 @@
+import parseValueGroup from '../parser/parse-value-group.js';
+import parseFilterRegion from '../parser/parse-filter-region.js';
+import { removeQuotes } from '../lib/type.js';
+import { expandColorMatrices } from './color-matrix.js';
+
+export const FILTER_COMMANDS = [
+    'frequency', 'scale', 'octave', 'seed', 'blur', 'erode', 'dilate'
+];
+
+const DEFAULT_REGION = parseFilterRegion('20%');
+
+function statement(name, value) {
+    return { type: 'statement', name, value };
+}
+
+function findStatement(list, name) {
+    return list.find(token => token.type === 'statement' && token.name === name);
+}
+
+function isPrimitive(token) {
+    return token?.type === 'block'
+        && Array.isArray(token.value)
+        && /^(fe[A-Z]|channels$)/i.test(token.name);
+}
+
+function expandGroup(g, output, seed, warn, nextResult, chainInput) {
+    let el = (name, attrs) => output.push({
+        type: 'block', name,
+        value: Object.entries(attrs).map(([n, v]) => statement(n, v)),
+    });
+    for (let operator of ['dilate', 'erode']) {
+        if (g[operator]) el('feMorphology', { operator, radius: g[operator] });
+    }
+    if (g.blur) el('feGaussianBlur', { stdDeviation: g.blur });
+    if (!g.frequency) {
+        if (g.scale || g.octave || g.seed) warn('missing frequency');
+        return;
+    }
+    let [x, y = x] = parseValueGroup(g.frequency);
+    let turbulence = { type: 'fractalNoise', baseFrequency: `${x} ${y}`, seed: g.seed ?? seed };
+    if (g.octave) turbulence.numOctaves = g.octave;
+    let input = 'SourceGraphic', noise;
+    if (g.scale && chainInput) {
+        let last = output.findLast(isPrimitive);
+        if (last) {
+            let result = findStatement(last.value, 'result');
+            if (!result) {
+                last.value.push(result = statement('result', nextResult('input')));
+            }
+            input = removeQuotes(result.value);
+        }
+        noise = nextResult('noise');
+        turbulence.result = noise;
+    }
+    el('feTurbulence', turbulence);
+    if (g.scale) {
+        el('feDisplacementMap', { in: input, ...noise && { in2: noise }, scale: g.scale });
+    }
+}
+
+export function expandFilterShorthands(root, seed, warn, chainInput = true) {
+    let used = new Set(root.value.filter(isPrimitive).flatMap(token => {
+        let result = findStatement(token.value, 'result');
+        return result ? [removeQuotes(result.value)] : [];
+    }));
+    let id = 0;
+    let nextResult = kind => {
+        let name;
+        do name = `cssd-${kind}-${++id}`;
+        while (used.has(name));
+        used.add(name);
+        return name;
+    };
+    let output = [];
+    let group = null;
+    let found = false;
+    let region;
+
+    let flush = () => {
+        if (group) expandGroup(group, output, seed, warn, nextResult, chainInput);
+        group = null;
+    };
+
+    for (let token of root.value) {
+        let name = token.type === 'statement' && token.name.toLowerCase();
+        if (name === 'region') {
+            flush();
+            found = true;
+            let parsed = parseFilterRegion(token.value);
+            if (parsed) region = parsed;
+            else warn('invalid region');
+            continue;
+        }
+        if (name && FILTER_COMMANDS.includes(name)) {
+            found = true;
+            (group ??= { __proto__: null })[name] = token.value;
+            continue;
+        }
+        flush();
+        output.push(token);
+    }
+    flush();
+
+    if (found) {
+        output.unshift(...Object.entries(region || DEFAULT_REGION)
+            .filter(([name]) => !findStatement(output, name))
+            .map(([name, value]) => statement(name, value)));
+    }
+    root.value = output;
+    for (let token of output) {
+        if (token.type !== 'block' || token.name !== 'feTurbulence') continue;
+        token.value = token.value.filter(t => {
+            if (t.type !== 'statement' || t.name !== 'numOctaves') return true;
+            let n = Math.trunc(t.value);
+            if (Number.isFinite(n)) {
+                t.value = String(Math.max(1, n));
+                return true;
+            }
+            warn('invalid numOctaves');
+        });
+    }
+    return root;
+}
+
+export function expandFilter(root, seed, warn, chainInput) {
+    expandFilterShorthands(root, seed, warn, chainInput);
+    expandColorMatrices(root, warn);
+    return root;
+}

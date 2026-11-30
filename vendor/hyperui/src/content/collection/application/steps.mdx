@@ -1,0 +1,49 @@
+---
+title: Steps
+description: Step indicator components for onboarding, progress tracking, and multi-step forms in web applications.
+category: application
+slug: steps
+wrapper: h-[200px]
+# pattern: https://js.hyperui.dev/patterns/stepper/
+terms:
+  - breadcrumb
+  - progress
+  - navigation
+components:
+  - {
+      title: 'Title, icon and progress bar',
+      description: 'Three-step indicator with icons for each step and a progress bar',
+      dark: { contributors: ['WinnyChang'] },
+    }
+  - {
+      title: 'Title, step/total and progress bar',
+      description: 'Step indicator showing the current step out of the total, with a progress bar',
+      dark: { contributors: ['WinnyChang'] },
+    }
+  - {
+      title: 'Title, check icon and progress bar',
+      description: 'Step indicator with check icons for completed steps and a progress bar',
+      dark: { contributors: ['WinnyChang'] },
+    }
+  - {
+      description: 'Grouped steps with a title and short description each, highlighting the current step',
+      title: 'Grouped with title and description, with highlighted current step',
+      dark: { contributors: ['WinnyChang'] },
+    }
+  - {
+      description: 'Numbered timeline-style steps with the current step highlighted',
+      title: 'Timeline with title, with highlighted current step',
+      dark: { contributors: ['WinnyChang'] },
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

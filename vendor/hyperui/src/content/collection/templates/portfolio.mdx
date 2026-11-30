@@ -1,0 +1,45 @@
+---
+title: Portfolio
+description: A portfolio template built with Tailwind CSS, combining a header, hero, case-study rows, about section, testimonial, and contact CTA, plus an individual case-study page for writing up one project in full. Accessible, responsive and dark mode ready.
+category: templates
+slug: portfolio
+featured: true
+wrapper: h-[800px]
+terms:
+  - portfolio
+  - full page
+  - personal
+  - freelance
+  - case study
+  - blog
+  - article
+components:
+  - {
+      title: 'Home',
+      description: 'Portfolio home page with an introduction and a list of selected work',
+      dark: true,
+    }
+  - {
+      title: 'Case study',
+      description: 'Portfolio case study page covering the problem, what was tried first, the rebuild and the result',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+import TemplateInterest from '../../../components/TemplateInterest.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>
+
+<TemplateInterest
+  slug={frontmatter.slug}
+  title="A fuller portfolio"
+  description="A fuller version is in the works: a project index, more case-study layouts, a blog and a contact form. Want it?"
+/>

@@ -1,0 +1,41 @@
+---
+title: Checkboxes
+description: Checkbox input components with styled checkboxes, labels, descriptions, and responsive designs for forms, settings, and user interfaces.
+category: application
+slug: checkboxes
+wrapper: h-[400px]
+terms:
+  - filter
+  - form
+  - input
+components:
+  - {
+      title: 'Base',
+      description: 'Simple group of labelled checkboxes under a legend',
+      dark: true,
+      plugins: ['@tailwindcss/forms'],
+    }
+  - {
+      title: 'Described',
+      description: 'Checkbox options that each include a short description below the label',
+      dark: true,
+      plugins: ['@tailwindcss/forms'],
+    }
+  - {
+      title: 'Described with divide',
+      description: 'Described checkbox options separated by dividers',
+      dark: true,
+      plugins: ['@tailwindcss/forms'],
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

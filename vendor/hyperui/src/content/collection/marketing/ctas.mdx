@@ -1,0 +1,61 @@
+---
+title: CTAs
+description: Discover high-converting CTA components built with Tailwind CSS. Boost your marketing campaigns with modern, responsive call-to-action designs optimized for engagement and conversion.
+category: marketing
+slug: ctas
+terms:
+  - marketing
+  - signup
+components:
+  - {
+      title: 'Split with image',
+      description: 'Call to action with a heading, supporting text and two buttons on the left and an image on the right',
+      dark: true,
+    }
+  - {
+      title: 'Newsletter',
+      description: 'Centered call to action with a labelled email form and a privacy note',
+      dark: true,
+    }
+  - {
+      title: 'Offset image',
+      description: 'Call to action with an eyebrow, a heading and a button, beside an image on an offset background',
+      dark: true,
+    }
+  - {
+      title: 'Colored block with image grid',
+      description: 'Call to action in a colored block beside a pair of images',
+      dark: true,
+    }
+  - {
+      title: 'Banner',
+      description: 'Compact banner with a heading and one button that stacks on mobile',
+      dark: true,
+    }
+  - {
+      title: 'With social proof',
+      description: 'Centered call to action with an avatar stack and a rating above the heading',
+      dark: true,
+    }
+  - {
+      title: 'Dark band',
+      description: 'Full-width dark band with a centered heading, supporting text and two buttons',
+      dark: true,
+    }
+  - {
+      title: 'Dark band with install command',
+      description: 'Full-width dark band with a centered heading, a copyable install command and one button',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

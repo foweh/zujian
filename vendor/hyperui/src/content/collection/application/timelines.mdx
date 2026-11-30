@@ -1,0 +1,36 @@
+---
+title: Timelines
+description: Timeline components for visualizing project roadmaps, company histories, event sequences, and progress tracking with responsive designs.
+category: application
+slug: timelines
+terms:
+  - history
+  - roadmap
+components:
+  - {
+      title: 'Vertical',
+      description: 'Vertical timeline with dated entries down one side of a line',
+      dark: true,
+    }
+  - {
+      title: 'Vertical with middle line',
+      description: 'Vertical timeline with the line in the middle and entries alternating either side',
+      dark: true,
+    }
+  - {
+      title: 'Horizontal',
+      description: 'Horizontal timeline with dated entries along a line',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

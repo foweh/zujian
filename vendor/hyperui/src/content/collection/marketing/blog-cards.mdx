@@ -1,0 +1,52 @@
+---
+title: Blog Cards
+description: Discover modern blog card components built with Tailwind CSS. Enhance your marketing pages with responsive, customizable blog cards for posts, articles, and news—optimized for performance and SEO.
+category: marketing
+slug: blog-cards
+featured: true
+terms:
+  - blog
+  - post
+components:
+  - {
+      title: 'Image with author',
+      description: 'Blog card with an image, a category, a title, an excerpt, and an author with the date and reading time',
+      dark: true,
+    }
+  - {
+      title: 'Horizontal',
+      description: 'Blog card with the image beside the text, stacking on mobile',
+      dark: true,
+    }
+  - {
+      title: 'Image overlay',
+      description: 'Blog card with a background image, a gradient overlay and text on top',
+      dark: true,
+    }
+  - {
+      title: 'Text with tags',
+      description: 'Text only blog card with the date, a title, an excerpt and tags',
+      dark: true,
+    }
+  - {
+      title: 'Latest posts list',
+      description: 'List of recent posts with a small thumbnail beside each title and date',
+      dark: true,
+    }
+  - {
+      title: 'Icon guide',
+      description: 'Card for a guide, with an icon, a title, a short description and a link',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

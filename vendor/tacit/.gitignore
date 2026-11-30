@@ -1,0 +1,11 @@
+*.iml
+.claude/
+.DS_Store
+.idea/
+.sass-cache/
+dist/
+node_modules/
+package-lock.json
+tacit.min.css
+tacit.min.css.map
+target/

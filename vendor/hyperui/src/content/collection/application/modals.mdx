@@ -1,0 +1,52 @@
+---
+title: Modals
+description: Modal and dialog components for web applications. Includes confirmations, destructive actions with typed confirmation, forms, success messages, scrollable content and link sharing, all built on the native dialog element.
+category: application
+slug: modals
+pattern: https://js.hyperui.dev/patterns/dialog/
+terms:
+  - dialog
+  - popup
+components:
+  - {
+      title: 'Confirm',
+      description: 'Confirmation modal that names what is at stake, with a safe cancel and a clear destructive action',
+      dark: true,
+    }
+  - {
+      title: 'Delete with confirmation',
+      description: 'Destructive modal that keeps the delete button disabled until the user types the project name',
+      dark: true,
+    }
+  - {
+      title: 'Invite form',
+      description: 'Form modal with a labelled email input, a role select, a close button and a submit action',
+      dark: true,
+    }
+  - {
+      title: 'Success',
+      description: 'Centered success modal with an icon, a receipt summary and a primary and secondary action',
+      dark: true,
+    }
+  - {
+      title: 'Scrollable terms',
+      description: 'Modal with a keyboard focusable scroll area for long content and accept or decline actions',
+      dark: true,
+    }
+  - {
+      title: 'Share link',
+      description: 'Modal with a read-only link, a copy button and a live status message',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>

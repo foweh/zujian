@@ -1,0 +1,42 @@
+---
+title: Support Inbox
+description: A support helpdesk template built with Tailwind CSS, combining a ticket queue with filters and a ticket detail view with a conversation timeline and customer panel. Accessible, responsive and dark mode ready.
+category: templates
+slug: support-inbox
+wrapper: h-[800px]
+terms:
+  - helpdesk
+  - support
+  - tickets
+  - full page
+  - application
+components:
+  - {
+      title: 'Inbox',
+      description: 'Support inbox with ticket queues, search and a list of tickets',
+      dark: true,
+    }
+  - {
+      title: 'Ticket',
+      description: 'Support ticket view with the conversation and ticket details',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+import TemplateInterest from '../../../components/TemplateInterest.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>
+
+<TemplateInterest
+  slug={frontmatter.slug}
+  title="A full helpdesk"
+  description="A fuller version is in the works: saved replies, assignment, internal notes and reporting. Want it?"
+/>

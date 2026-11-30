@@ -1,0 +1,41 @@
+---
+title: Storefront
+description: An eCommerce template built with Tailwind CSS, combining a shop listing with filters and a product detail page with gallery, variants, and reviews. Accessible, responsive and dark mode ready.
+category: templates
+slug: storefront
+wrapper: h-[800px]
+terms:
+  - ecommerce
+  - shop
+  - full page
+  - product
+components:
+  - {
+      title: 'Collection',
+      description: 'Storefront collection page showing a grid of tents and shelters',
+      dark: true,
+    }
+  - {
+      title: 'Product',
+      description: 'Storefront product page with product details, reviews and related products',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+import TemplateInterest from '../../../components/TemplateInterest.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>
+
+<TemplateInterest
+  slug={frontmatter.slug}
+  title="A full store"
+  description="A fuller version is in the works: a cart, checkout, order history and account pages. Want it?"
+/>

@@ -1,0 +1,48 @@
+---
+title: Dividers
+description: Responsive layout divider components with basic, gradient, and aligned styles for separating content sections in web applications and UI designs.
+category: application
+slug: dividers
+wrapper: h-[200px]
+terms:
+  - layout
+  - separator
+components:
+  - { title: 'Base', description: 'Horizontal divider with a centered title', dark: true }
+  - {
+      title: 'Gradient',
+      description: 'Centered-title divider with the lines fading out in a gradient',
+      dark: true,
+    }
+  - {
+      title: 'Left align',
+      description: 'Horizontal divider with the title on the left',
+      dark: true,
+    }
+  - {
+      title: 'Left align gradient',
+      description: 'Left-aligned title divider with a gradient line',
+      dark: true,
+    }
+  - {
+      title: 'Right align',
+      description: 'Horizontal divider with the title on the right',
+      dark: true,
+    }
+  - {
+      title: 'Right align gradient',
+      description: 'Right-aligned title divider with a gradient line',
+      dark: true,
+    }
+---
+
+import BaseHero from '../../../components/BaseHero.astro'
+import BackLink from '../../../components/BackLink.astro'
+
+<BaseHero title={frontmatter.title} description={frontmatter.description}>
+  <BackLink
+    slot="back"
+    href={`/components/${frontmatter.category}`}
+    label={`Back to ${frontmatter.category} components`}
+  />
+</BaseHero>
