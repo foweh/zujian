@@ -1,0 +1,278 @@
+{
+ "round": "c2",
+ "generated_at": "2026-11-30T23:12:44",
+ "total": 30,
+ "voted": 30,
+ "like": [
+  "bpmfhuninn-mint",
+  "bpmfhuninn-night",
+  "bpmfhuninn-ocean",
+  "bpmfhuninn-paper",
+  "bpmfiansui-mint",
+  "bpmfiansui-neutral",
+  "bpmfiansui-night",
+  "bpmfiansui-ocean",
+  "bpmfiansui-paper",
+  "bpmfzihikaistd-mint",
+  "bpmfzihikaistd-neutral",
+  "bpmfzihikaistd-night",
+  "bpmfzihikaistd-ocean",
+  "bpmfzihikaistd-paper",
+  "chironsunghk-mint",
+  "chironsunghk-neutral",
+  "chironsunghk-night",
+  "chironsunghk-ocean",
+  "chironsunghk-paper",
+  "iansui-mint",
+  "iansui-neutral",
+  "iansui-night",
+  "iansui-ocean",
+  "iansui-paper",
+  "zpix-mint",
+  "zpix-neutral",
+  "zpix-night",
+  "zpix-ocean",
+  "zpix-paper"
+ ],
+ "dislike": [
+  "bpmfhuninn-neutral"
+ ],
+ "skip": [],
+ "unvoted": [],
+ "net": 93.33333333333333,
+ "fast_votes": [],
+ "by_category": {
+  "cjk": {
+   "like": 29,
+   "dislike": 1,
+   "skip": 0,
+   "total": 30
+  }
+ },
+ "by_license": {
+  "OFL": {
+   "like": 24,
+   "dislike": 1,
+   "skip": 0,
+   "total": 25
+  },
+  "unknown": {
+   "like": 5,
+   "dislike": 0,
+   "skip": 0,
+   "total": 5
+  }
+ },
+ "items": {
+  "bpmfhuninn-neutral": {
+   "vote": "dislike",
+   "ms": 8856,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfhuninn-paper": {
+   "vote": "like",
+   "ms": 4906,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfhuninn-night": {
+   "vote": "like",
+   "ms": 4923,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfhuninn-ocean": {
+   "vote": "like",
+   "ms": 2636,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfhuninn-mint": {
+   "vote": "like",
+   "ms": 1447,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfiansui-neutral": {
+   "vote": "like",
+   "ms": 1279,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfiansui-paper": {
+   "vote": "like",
+   "ms": 1247,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfiansui-night": {
+   "vote": "like",
+   "ms": 1822,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfiansui-ocean": {
+   "vote": "like",
+   "ms": 1710,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfiansui-mint": {
+   "vote": "like",
+   "ms": 1885,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfzihikaistd-neutral": {
+   "vote": "like",
+   "ms": 1420,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfzihikaistd-paper": {
+   "vote": "like",
+   "ms": 1279,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfzihikaistd-night": {
+   "vote": "like",
+   "ms": 1969,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfzihikaistd-ocean": {
+   "vote": "like",
+   "ms": 1319,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfzihikaistd-mint": {
+   "vote": "like",
+   "ms": 1513,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "chironsunghk-neutral": {
+   "vote": "like",
+   "ms": 2577,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "chironsunghk-paper": {
+   "vote": "like",
+   "ms": 1341,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "chironsunghk-night": {
+   "vote": "like",
+   "ms": 1239,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "chironsunghk-ocean": {
+   "vote": "like",
+   "ms": 1303,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "chironsunghk-mint": {
+   "vote": "like",
+   "ms": 1256,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "iansui-neutral": {
+   "vote": "like",
+   "ms": 1260,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "iansui-paper": {
+   "vote": "like",
+   "ms": 1428,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "iansui-night": {
+   "vote": "like",
+   "ms": 2157,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "iansui-ocean": {
+   "vote": "like",
+   "ms": 2254,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "iansui-mint": {
+   "vote": "like",
+   "ms": 1187,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "zpix-neutral": {
+   "vote": "like",
+   "ms": 1193,
+   "category": "cjk",
+   "license": "unknown",
+   "repo": "google/fonts"
+  },
+  "zpix-paper": {
+   "vote": "like",
+   "ms": 1186,
+   "category": "cjk",
+   "license": "unknown",
+   "repo": "google/fonts"
+  },
+  "zpix-night": {
+   "vote": "like",
+   "ms": 818,
+   "category": "cjk",
+   "license": "unknown",
+   "repo": "google/fonts"
+  },
+  "zpix-ocean": {
+   "vote": "like",
+   "ms": 950,
+   "category": "cjk",
+   "license": "unknown",
+   "repo": "google/fonts"
+  },
+  "zpix-mint": {
+   "vote": "like",
+   "ms": 1141,
+   "category": "cjk",
+   "license": "unknown",
+   "repo": "google/fonts"
+  }
+ }
+}
