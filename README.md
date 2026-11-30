@@ -86,6 +86,23 @@ node    tools/smoke.js --round 1                # 投票台本身能不能用
 | `out/votes-r*.jsonl` | 投票日志 |
 | `docs/统计-r*.md` | 给人看的结论 |
 
+## 推到 GitHub
+
+远端已经配好：`git@github.com:foweh/zujian.git`（走 SSH 密钥，不用 token）。
+
+仓库还没建的时候，先建一个空仓库再推 —— **建的时候不要勾选 README / .gitignore / license**，
+否则远端会先有一个提交，推不上去：
+
+1. 打开 https://github.com/new ，名字填 `zujian`，选 Public，什么都不勾，Create
+2. 然后：
+
+```bash
+git remote add origin git@github.com:foweh/zujian.git   # 已经加过了就跳过
+git push -u origin main
+```
+
+仓库里**没有图片**（投票是 iframe 实时渲染，不需要截图），74MB 全是可读的源码 + 统计。
+
 ## 许可
 
 抓取时读每个仓库的 `LICENSE` 自动归类：
