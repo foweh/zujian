@@ -10,7 +10,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "800+ 极简描边 · 454 个 SVG",
+   "note": "SVG图标资源，极简描边风格 · #图标库 #SVG资源 #极简风格（800+ 极简描边 · 454 个 SVG）",
    "commit": "a88023a51bfc3cb86c3bbb3db8fce39b1a58729b",
    "preview": "svg-grid"
   },
@@ -23,7 +23,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "Bootstrap官方图标集 SVG · #Bootstrap图标 #SVG图标 #图标库（Bootstrap 官方图标 · 2079 个 SVG）",
+   "note": "Bootstrap官方图标集 SVG · #Bootstrap图标 #SVG图标 #图标库（Bootstrap官方图标集 SVG · #Bootstrap图标 #SVG图标 #图标库（Bootstrap 官方图标 · 2079 个 SVG））",
    "commit": "8ead55224786ab489ad7e5db78b3ab23b2045934",
    "preview": "svg-grid"
   },
@@ -36,7 +36,7 @@
    "categoryName": "图标集",
    "license": "CC-BY-4.0",
    "licenseClass": "unknown",
-   "note": "VS Code 图标（CC BY 4.0） · 663 个 SVG",
+   "note": "VS Code 图标素材包 663个图标 · #图标库 #VS Code #SVG（VS Code 图标（CC BY 4.0） · 663 个 SVG）",
    "commit": "fe3a7b00f32d8349a4457ac9778ae3b6d2fa82eb",
    "preview": "svg-grid"
   },
@@ -49,7 +49,7 @@
    "categoryName": "图标集",
    "license": "SEE LICENSE",
    "licenseClass": "unknown",
-   "note": "纯 CSS/SVG 双形态，700+ · 704 个 SVG",
+   "note": "纯CSS/SVG图标库，700+样式 · #图标库 #CSS图标 #SVG图标（纯 CSS/SVG 双形态，700+ · 704 个 SVG）",
    "commit": "ad0428df5491082b29a81d64dbdc59b9602cc059",
    "preview": "svg-grid"
   },
@@ -62,7 +62,7 @@
    "categoryName": "品牌标识",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "技术栈 logo，彩色 · 2121 个 SVG",
+   "note": "技术栈logo，彩色图标库 · #图标库 #技术栈 #彩色（技术栈 logo，彩色 · 2121 个 SVG）",
    "commit": "32fe1d3b3f36ad11f90ab94f7db59738139c2bf6",
    "preview": "svg-grid"
   },
@@ -75,7 +75,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "极简线条图标库，24px网格 · #图标库 #极简风格 #线条图标（极简线条，24px 网格，最常用 · 287 个 SVG）",
+   "note": "极简线条图标库，24px网格 · #图标库 #极简风格 #线条图标（极简线条图标库，24px网格 · #图标库 #极简风格 #线条图标（极简线条，24px 网格，最常用 · 287 个 SVG））",
    "commit": "3dc050d97405062eba78aa57115c0a15c63abdaa",
    "preview": "svg-grid"
   },
@@ -88,7 +88,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "微软 Fluent，多尺寸多字重 · 6000 个 SVG",
+   "note": "微软 Fluent 图标库，多尺寸多字重 · #图标库 #微软 Fluent #SVG（微软 Fluent，多尺寸多字重 · 6000 个 SVG）",
    "commit": "a3de63245b4fa49c30e20d9838593a105affe774",
    "preview": "svg-grid"
   },
@@ -101,7 +101,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "Free 版图标（图标本身 CC BY 4.0） · 6000 个 SVG",
+   "note": "FortAwesome SVG图标库，6000个免费图标 · #图标库 #SVG #Font-Awesome（Free 版图标（图标本身 CC BY 4.0） · 6000 个 SVG）",
    "commit": "14c65a3747d0f3b751f15831fc719236aea8729d",
    "preview": "svg-grid"
   },
@@ -114,7 +114,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "Tailwind 官方图标库，solid/outline 双套 · #图标库 #Tailwind #Heroicons（Tailwind 官方，solid/outline 双套 · 2576 个 SVG）",
+   "note": "Tailwind 官方图标库，solid/outline 双套 · #图标库 #Tailwind #Heroicons（Tailwind 官方图标库，solid/outline 双套 · #图标库 #Tailwind #Heroicons（Tailwind 官方，solid/outline 双套 · 2576 个 SVG））",
    "commit": "616b7a4dbbf3d011760af8066262cd5c6b3868f3",
    "preview": "svg-grid"
   },
@@ -127,7 +127,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "1600+ 描边，圆润 · 1676 个 SVG",
+   "note": "图标库，圆润风格，1600+描边 · #图标库 #圆润风格 #描边（1600+ 描边，圆润 · 1676 个 SVG）",
    "commit": "39834e3f193bc0cca2c36bebb6a650471977433d",
    "preview": "svg-grid"
   },
@@ -140,7 +140,7 @@
    "categoryName": "图标集",
    "license": "Apache-2.0",
    "licenseClass": "permissive",
-   "note": "字节 IconPark，2600+ 多主题 · 2658 个 SVG",
+   "note": "字节IconPark图标库，多主题风格 · #图标库 #IconPark #多主题（字节 IconPark，2600+ 多主题 · 2658 个 SVG）",
    "commit": "8dc132da4c85671ba6a5962c87aa2bdafbf158e9",
    "preview": "svg-grid"
   },
@@ -153,7 +153,7 @@
    "categoryName": "插画",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "100+ 扁平插画（开源版） · 146 个 SVG",
+   "note": "扁平插画开源版 · #扁平插画 #开源 #SVG图源（100+ 扁平插画（开源版） · 146 个 SVG）",
    "commit": "b6d6f3286995e6efbbf397eff21b572245c336fd",
    "preview": "svg-grid"
   },
@@ -166,7 +166,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "Ionic 官方，outline/filled/sharp · 1368 个 SVG",
+   "note": "Ionic官方图标库，多风格 · #图标库 #Ionic #多风格（Ionic 官方，outline/filled/sharp · 1368 个 SVG）",
    "commit": "89cba595a74a36596b7e3a461474bb517a9685a1",
    "preview": "svg-grid"
   },
@@ -179,7 +179,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "图标库 lucide 1500+图标 · #图标库 #Lucide #Feather（Feather 的活跃后继，1500+ · 2499 个 SVG）",
+   "note": "图标库 lucide 1500+图标 · #图标库 #Lucide #Feather（图标库 lucide 1500+图标 · #图标库 #Lucide #Feather（Feather 的活跃后继，1500+ · 2499 个 SVG））",
    "commit": "3a699de8e6e66fc6d8d8cfc9b97ce920fd5b59cf",
    "preview": "svg-grid"
   },
@@ -192,7 +192,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "GitHub 自家图标 · 795 个 SVG",
+   "note": "GitHub自家图标集，简约风格 · #图标库 #GitHub #简约（GitHub 自家图标 · 795 个 SVG）",
    "commit": "35b70b19ae02abf88ae6d91af1e523ac44b9d9eb",
    "preview": "svg-grid"
   },
@@ -205,7 +205,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "6 种字重 × 9000 个，风格统一 · 6000 个 SVG",
+   "note": "SVG图标库，风格统一，6000个图标，6种字重 · #图标库 #SVG #风格统一（6 种字重 × 9000 个，风格统一 · 6000 个 SVG）",
    "commit": "2b75f3ad12b420c9504ef05df8d2564a28f8500e",
    "preview": "svg-grid"
   },
@@ -218,7 +218,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "像素风图标，2000+ · 1036 个 SVG",
+   "note": "像素风图标库，2000+图标 · #图标库 #像素风 #图标（像素风图标，2000+ · 1036 个 SVG）",
    "commit": "c9ecc2da61afde85dbe539025e3d931c6152ad75",
    "preview": "svg-grid"
   },
@@ -231,7 +231,7 @@
    "categoryName": "品牌标识",
    "license": "CC0-1.0",
    "licenseClass": "permissive",
-   "note": "品牌 logo 单色 SVG，3200+（CC0） · 3476 个 SVG",
+   "note": "品牌单色SVG图标库 · #图标库 #SVG #品牌（品牌 logo 单色 SVG，3200+（CC0） · 3476 个 SVG）",
    "commit": "2890d4bd37a8a7262442a0d558325cd040217522",
    "preview": "svg-grid"
   },
@@ -244,7 +244,7 @@
    "categoryName": "品牌标识",
    "license": "CC0-1.0",
    "licenseClass": "permissive",
-   "note": "品牌标识合集（CC0） · 2097 个 SVG",
+   "note": "品牌标识合集 logo · #logo #品牌标识 #CC0（品牌标识合集（CC0） · 2097 个 SVG）",
    "commit": "875d71c5a8e4aa90a33f8b3ea15b8945de9cc183",
    "preview": "svg-grid"
   },
@@ -257,7 +257,7 @@
    "categoryName": "加载动画",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "纯 SVG 加载动画，可着色 · 186 个 SVG",
+   "note": "纯SVG加载动画，可着色 · #SVG #加载动画 #纯SVG（纯 SVG 加载动画，可着色 · 186 个 SVG）",
    "commit": "abfa05c49acf005b8b1e0ef8eb25a67a7057eb20",
    "preview": "svg-grid"
   },
@@ -270,7 +270,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "SVG图标资源，风格现代，6000个图标 · #图标库 #SVG资源 #现代风格（5000+ 描边图标，尺寸齐全 · 6000 个 SVG）",
+   "note": "SVG图标资源，风格现代，6000个图标 · #图标库 #SVG资源 #现代风格（SVG图标资源，风格现代，6000个图标 · #图标库 #SVG资源 #现代风格（5000+ 描边图标，尺寸齐全 · 6000 个 SVG））",
    "commit": "219e486d52361e449e4c975256e16bb767e332a8",
    "preview": "svg-grid"
   },
@@ -283,7 +283,7 @@
    "categoryName": "图标集",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "天气图标（OFL） · 222 个 SVG",
+   "note": "天气图标SVG资源 · #天气图标 #SVG #图标库（天气图标（OFL） · 222 个 SVG）",
    "commit": "bb80982bf1f43f2d57f9dd753e7413bf88beb9ed",
    "preview": "svg-grid"
   }

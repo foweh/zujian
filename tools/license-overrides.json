@@ -1,5 +1,47 @@
 {
   "_note": "机器识别不出来、或识别出来会误导人的许可，人工核对后写在这里。tools/fetch.py --relint 会应用它。",
+  "lxgwwenkai": {
+    "spdx": "OFL-1.1",
+    "class": "permissive",
+    "source": "OFL.txt（已核原文）",
+    "note": "OFL-1.1，但带**保留字体名（RFN）附加条款**：霞鹜/LXGW 这些名字不能用在修改版上；原文还写了「子集化/转 woff 只用于网页投递可以，但不能把修改版当可安装桌面字体发布」。"
+  },
+  "lxgwwenkaitc": {
+    "spdx": "OFL-1.1",
+    "class": "permissive",
+    "source": "OFL.txt",
+    "note": "霞鹜文楷繁体版，同样带 RFN 保留字体名条款。"
+  },
+  "smiley-sans": {
+    "spdx": "OFL-1.1",
+    "class": "permissive",
+    "source": "仓库 LICENSE / GitHub 元数据",
+    "note": "得意黑，OFL-1.1。倾斜 8° 的几何黑体，做标题很抓眼。"
+  },
+  "lxgwneoxihei": {
+    "spdx": "OFL-1.1",
+    "class": "permissive",
+    "source": "仓库 OFL.txt / GitHub 元数据",
+    "note": "霞鹜新晰黑，OFL-1.1，基于 IPAex 黑体衍生。"
+  },
+  "glow-sans": {
+    "spdx": "MIT",
+    "class": "permissive",
+    "source": "GitHub 元数据",
+    "note": "未来荧黑，MIT（许可文件在 release 包里，仓库根目录没有）。"
+  },
+  "i-ming": {
+    "spdx": "IPA-1.0-like",
+    "class": "unknown",
+    "source": "人工核对",
+    "note": "一点明体用类似 IPA Font License 的自定义免费许可：可商用可修改，但修改版要沿用同样条款，且不能单独售卖字体本身。"
+  },
+  "zpix": {
+    "spdx": "unknown",
+    "class": "unknown",
+    "source": "人工核对",
+    "note": "最像素 Zpix：仓库没有标准许可文件，README 写免费商用。正式产品里用之前先跟作者确认。"
+  },
   "typed-js": {
     "spdx": "GPL-3.0",
     "class": "copyleft",

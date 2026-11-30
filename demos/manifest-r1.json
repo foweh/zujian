@@ -10,7 +10,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "极简半/暗双主题CSS库 · #CSS库 #极简风格 #主题切换（极简半/暗双主题，自动美化原生标签）",
+   "note": "极简半/暗双主题CSS库 · #CSS库 #极简风格 #主题切换（极简半/暗双主题CSS库 · #CSS库 #极简风格 #主题切换（极简半/暗双主题，自动美化原生标签））",
    "commit": "d950cbc9f8607521587fae1aa523f85e25f8396f",
    "preview": "uniform"
   },
@@ -23,7 +23,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "语义化CSS库，20+主题色 · #CSS库 #语义化 #主题色（classless 语义化，20+ 主题色）",
+   "note": "语义化CSS库，20+主题色 · #CSS库 #语义化 #主题色（语义化CSS库，20+主题色 · #CSS库 #语义化 #主题色（classless 语义化，20+ 主题色））",
    "commit": "a07563ddc856e6ed31a740e33b0397814227d469",
    "preview": "uniform"
   },
@@ -36,7 +36,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "微型CSS基础框架 · #CSS框架 #基础样式 #轻量级（3KB 微型框架）",
+   "note": "微型CSS基础框架 · #CSS框架 #基础样式 #轻量级（微型CSS基础框架 · #CSS框架 #基础样式 #轻量级（3KB 微型框架））",
    "commit": "7d780731421fc987d8f7a1c8f66c730d8573684c",
    "preview": "uniform"
   },
@@ -49,7 +49,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "纸感樱花主题css库 · #樱花主题 #CSS库（纸感樱花主题）",
+   "note": "纸感樱花主题css库 · #樱花主题 #CSS库（纸感樱花主题css库 · #樱花主题 #CSS库（纸感樱花主题））",
    "commit": "1eab9fd871abc74ec74d1a6f18ee56148f5a4b8f",
    "preview": "uniform"
   },
@@ -62,7 +62,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "纯CSS，无类名风格 · #CSS基础 #简洁风格（纯 classless，超小）",
+   "note": "纯CSS，无类名风格 · #CSS基础 #简洁风格（纯CSS，无类名风格 · #CSS基础 #简洁风格（纯 classless，超小））",
    "commit": "375a937537159abd11c89a07137e53d2411b4487",
    "preview": "uniform"
   },
@@ -75,7 +75,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "暗色主题CSS库，支持主题切换 · #CSS库 #暗色主题 #主题切换（暗色为主，带主题切换变量）",
+   "note": "暗色主题CSS库，支持主题切换 · #CSS库 #暗色主题 #主题切换（暗色主题CSS库，支持主题切换 · #CSS库 #暗色主题 #主题切换（暗色为主，带主题切换变量））",
    "commit": "b6eab64c47692afd18c50bab0d5e656fd51d1695",
    "preview": "uniform"
   },
@@ -88,7 +88,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "简洁classless CSS库 · #CSS库 #简洁风格 #无类名（classless，排版干净）",
+   "note": "简洁classless CSS库 · #CSS库 #简洁风格 #无类名（简洁classless CSS库 · #CSS库 #简洁风格 #无类名（classless，排版干净））",
    "commit": "bdd8344192f50aff887299116fa3403e43e0cd0d",
    "preview": "uniform"
   },
@@ -101,7 +101,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "LaTeX论文CSS样式库 · #LaTeX #CSS #论文样式（LaTeX 论文观感）",
+   "note": "LaTeX论文CSS样式库 · #LaTeX #CSS #论文样式（LaTeX论文CSS样式库 · #LaTeX #CSS #论文样式（LaTeX 论文观感））",
    "commit": "1fbe1d74f8ca33595a1d50c677810033da40aa52",
    "preview": "uniform"
   },
@@ -114,7 +114,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "双主题无类CSS基础库 · #CSS基础库 #双主题 #无类（双主题 classless）",
+   "note": "双主题无类CSS基础库 · #CSS基础库 #双主题 #无类（双主题无类CSS基础库 · #CSS基础库 #双主题 #无类（双主题 classless））",
    "commit": "4f56944658ea0ab353254e57a795e830ac8d99e1",
    "preview": "uniform"
   },
@@ -127,7 +127,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "水泥灰粗野主义css库 · #css库 #粗野主义 #水泥灰（水泥灰，粗野主义）",
+   "note": "水泥灰粗野主义css库 · #css库 #粗野主义 #水泥灰（水泥灰粗野主义css库 · #css库 #粗野主义 #水泥灰（水泥灰，粗野主义））",
    "commit": "828f9e641bee0a7fca0fc244ad8af67b4848faac",
    "preview": "uniform"
   },
@@ -140,7 +140,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "零class CSS框架 · #CSS框架 #零class（零 class 的 CSS 框架）",
+   "note": "零class CSS框架 · #CSS框架 #零class（零class CSS框架 · #CSS框架 #零class（零 class 的 CSS 框架））",
    "commit": "d1393b67d2abe1a3a6632cf12eda5d17cf49e7b3",
    "preview": "uniform"
   },
@@ -153,7 +153,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "Bamboo轻量CSS库 · #CSS库 #轻量级 #实用类（轻量实用类）",
+   "note": "Bamboo轻量CSS库 · #CSS库 #轻量级 #实用类（Bamboo轻量CSS库 · #CSS库 #轻量级 #实用类（轻量实用类））",
    "commit": "f7fdb9b8002bbee7aa22b0ea17103686d503308a",
    "preview": "uniform"
   },
@@ -166,7 +166,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "极简2KB CSS库 · #CSS #基础库 #极简风格（极简，2KB gzip）",
+   "note": "极简2KB CSS库 · #CSS #基础库 #极简风格（极简2KB CSS库 · #CSS #基础库 #极简风格（极简，2KB gzip））",
    "commit": "5e56af462aea08baf5011a045bf1bfaaef72552c",
    "preview": "uniform"
   },
@@ -179,7 +179,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "老牌栅格基础样式 · #栅格系统 #CSS基础（老牌栅格 + 基础样式）",
+   "note": "老牌栅格基础样式 · #栅格系统 #CSS基础（老牌栅格基础样式 · #栅格系统 #CSS基础（老牌栅格 + 基础样式））",
    "commit": "88f03612b05f093e3f235ced77cf89d3a8fcf846",
    "preview": "uniform"
   },
@@ -192,7 +192,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "轻量CSS框架，多组件风格 · #CSS框架 #组件库 #轻量级（轻量完整框架，组件多）",
+   "note": "轻量CSS框架，多组件风格 · #CSS框架 #组件库 #轻量级（轻量CSS框架，多组件风格 · #CSS框架 #组件库 #轻量级（轻量完整框架，组件多））",
    "commit": "8847251d71b4dac27e8407cbdb71ae89ce156a43",
    "preview": "uniform"
   },
@@ -205,7 +205,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "纯CSS组件库，全功能 · #CSS库 #Bulma #无依赖（纯 CSS，无 JS 依赖，组件最全）",
+   "note": "纯CSS组件库，全功能 · #CSS库 #Bulma #无依赖（纯CSS组件库，全功能 · #CSS库 #Bulma #无依赖（纯 CSS，无 JS 依赖，组件最全））",
    "commit": "7e6e20c230b07d75ee794ad2b7ecc84bbe4292f6",
    "preview": "uniform"
   },
@@ -218,7 +218,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "UI组件+动效库 · #UI组件 #动效库 #CSS基础（组件 + 动效都全）",
+   "note": "UI组件+动效库 · #UI组件 #动效库 #CSS基础（UI组件+动效库 · #UI组件 #动效库 #CSS基础（组件 + 动效都全））",
    "commit": "1a5774785ea47f65f83449b8b18485b4fabb308a",
    "preview": "uniform"
   },
@@ -231,7 +231,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "CSS原子类库，简洁风格 · #CSS框架 #简洁设计 #响应式（原子类鼻祖）",
+   "note": "CSS原子类库，简洁风格 · #CSS框架 #简洁设计 #响应式（CSS原子类库，简洁风格 · #CSS框架 #简洁设计 #响应式（原子类鼻祖））",
    "commit": "2cb90e90f934e405cc51f9a49ba3e1a2c74bda0c",
    "preview": "uniform"
   },
@@ -244,7 +244,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "纯CSS变量样式库 · #CSS变量 #样式库（纯 CSS 变量：颜色/阴影/缓动）",
+   "note": "纯CSS变量样式库 · #CSS变量 #样式库（纯CSS变量样式库 · #CSS变量 #样式库（纯 CSS 变量：颜色/阴影/缓动））",
    "commit": "f39ab7c377a0e047f930982e3611bbc95254a260",
    "preview": "tokens"
   },
@@ -257,7 +257,7 @@
    "categoryName": "纯 CSS 基架 / 微型框架",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "5KB单文件无类CSS框架 · #CSS框架 #轻量级 #单文件（5KB classless 单文件）",
+   "note": "5KB单文件无类CSS框架 · #CSS框架 #轻量级 #单文件（5KB单文件无类CSS框架 · #CSS框架 #轻量级 #单文件（5KB classless 单文件））",
    "commit": "629ba5eb91362afe2504fdd09a1ac039e2fca420",
    "preview": "uniform"
   },
@@ -270,7 +270,7 @@
    "categoryName": "拟物复古皮肤",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "Windows 98拟物风格皮肤 · #retro-skin #Windows 98 #拟物（Windows 98 拟物）",
+   "note": "Windows 98拟物风格皮肤 · #retro-skin #Windows 98 #拟物（Windows 98拟物风格皮肤 · #retro-skin #Windows 98 #拟物（Windows 98 拟物））",
    "commit": "b1d7a907371bbe523d6f64e3af97f714fdbd6d6a",
    "preview": "uniform"
   },
@@ -283,7 +283,7 @@
    "categoryName": "拟物复古皮肤",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "Windows XP拟物风格皮肤 · #retro-skin #Windows XP #拟物（Windows XP 拟物）",
+   "note": "Windows XP拟物风格皮肤 · #retro-skin #Windows XP #拟物（Windows XP拟物风格皮肤 · #retro-skin #Windows XP #拟物（Windows XP 拟物））",
    "commit": "376f42eb274361939eaad3b0943204c053ad26c4",
    "preview": "uniform"
   },
@@ -296,7 +296,7 @@
    "categoryName": "拟物复古皮肤",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "Windows 7拟物皮肤 · #retro-skin #Windows 7 #拟物（Windows 7 拟物）",
+   "note": "Windows 7拟物皮肤 · #retro-skin #Windows 7 #拟物（Windows 7拟物皮肤 · #retro-skin #Windows 7 #拟物（Windows 7 拟物））",
    "commit": "76d29abe7e76598fc521e707933f9ffa1b320259",
    "preview": "uniform"
   },
@@ -309,7 +309,7 @@
    "categoryName": "拟物复古皮肤",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "终端风格复古皮肤 · #复古皮肤 #终端风格 #皮肤（终端风）",
+   "note": "终端风格复古皮肤 · #复古皮肤 #终端风格 #皮肤（终端风格复古皮肤 · #复古皮肤 #终端风格 #皮肤（终端风））",
    "commit": "9f1659540ca95e2b86ea2a23d8050a0c9287d85c",
    "preview": "uniform"
   },
@@ -322,7 +322,7 @@
    "categoryName": "按钮与 hover 特效",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "纯CSS按钮样式库 · #CSS按钮 #样式库 #纯CSS（100+ 纯 CSS 按钮）",
+   "note": "纯CSS按钮样式库 · #CSS按钮 #样式库 #纯CSS（纯CSS按钮样式库 · #CSS按钮 #样式库 #纯CSS（100+ 纯 CSS 按钮））",
    "commit": "0d0f18ff90cc1e5ea4cbca16ca024bd538cddd6b",
    "preview": "effects"
   },
@@ -335,7 +335,7 @@
    "categoryName": "按钮与 hover 特效",
    "license": "custom-noncommercial",
    "licenseClass": "unknown",
-   "note": "经典按钮hover效果集 · #按钮效果 #hover动画 #CSS效果（经典 hover 效果集）",
+   "note": "经典按钮hover效果集 · #按钮效果 #hover动画 #CSS效果（经典按钮hover效果集 · #按钮效果 #hover动画 #CSS效果（经典 hover 效果集））",
    "commit": "eb8629df13850d78bbcccd4fed68d231aec0c535",
    "preview": "effects"
   },
@@ -348,7 +348,7 @@
    "categoryName": "按钮与 hover 特效",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "魔法风格按钮动效 · #魔法按钮 #动效 #CSS3（CSS3 动效集合）",
+   "note": "魔法风格按钮动效 · #魔法按钮 #动效 #CSS3（魔法风格按钮动效 · #魔法按钮 #动效 #CSS3（CSS3 动效集合））",
    "commit": "f26d3c3beaf3017c90fb27ac6f67168fac26de06",
    "preview": "effects"
   },
@@ -361,7 +361,7 @@
    "categoryName": "按钮与 hover 特效",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "Uiverse社区按钮组件库 · #Uiverse组件 #按钮库 #社区资源（Uiverse 社区组件代码库（数千条））",
+   "note": "Uiverse社区按钮组件库 · #Uiverse组件 #按钮库 #社区资源（Uiverse社区按钮组件库 · #Uiverse组件 #按钮库 #社区资源（Uiverse 社区组件代码库（数千条）））",
    "commit": "adbd2adde0a299a3956ea288fb444ec01891ca41",
    "preview": "grid"
   },
@@ -374,7 +374,7 @@
    "categoryName": "按钮与 hover 特效",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "汉堡菜单动画，简洁风格 · #动画按钮 #汉堡图标 #响应式设计（汉堡菜单动画）",
+   "note": "汉堡菜单动画，简洁风格 · #动画按钮 #汉堡图标 #响应式设计（汉堡菜单动画，简洁风格 · #动画按钮 #汉堡图标 #响应式设计（汉堡菜单动画））",
    "commit": "b26b25f8c70d1412a73a0bf046c980710843dfca",
    "preview": "repo-demo"
   },
@@ -387,7 +387,7 @@
    "categoryName": "加载动画",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "纯CSS载入动画样式库 · #CSS动画 #加载动画 #样式库（纯 CSS 载入动画）",
+   "note": "纯CSS载入动画样式库 · #CSS动画 #加载动画 #样式库（纯CSS载入动画样式库 · #CSS动画 #加载动画 #样式库（纯 CSS 载入动画））",
    "commit": "dee8aabed3adbfb121b931a42e3ebc233fafdd68",
    "preview": "repo-demo"
   },
@@ -400,7 +400,7 @@
    "categoryName": "加载动画",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "12种风格loading动画 · #动画 #加载中 #风格（12 种 spinner）",
+   "note": "12种风格loading动画 · #动画 #加载中 #风格（12种风格loading动画 · #动画 #加载中 #风格（12 种 spinner））",
    "commit": "742a71277c49b69053b5beb9fad80d720840a2ab",
    "preview": "repo-demo"
   },
@@ -413,7 +413,7 @@
    "categoryName": "加载动画",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "三点加载动画，简洁风格 · #动画 #加载 #简洁（三点加载，单 class）",
+   "note": "三点加载动画，简洁风格 · #动画 #加载 #简洁（三点加载动画，简洁风格 · #动画 #加载 #简洁（三点加载，单 class））",
    "commit": "d6d6f51af17e015ecadf21f76ce4af081a44b3de",
    "preview": "grid"
   },
@@ -426,7 +426,7 @@
    "categoryName": "加载动画",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "8种纯CSS加载动画 · #CSS动画 #加载效果 #纯CSS（8 种纯 CSS 载入）",
+   "note": "8种纯CSS加载动画 · #CSS动画 #加载效果 #纯CSS（8种纯CSS加载动画 · #CSS动画 #加载效果 #纯CSS（8 种纯 CSS 载入））",
    "commit": "c7fdf5ac73c71fec3142414adf8d592c7d2c6bf4",
    "preview": "grid"
   },
@@ -439,7 +439,7 @@
    "categoryName": "加载动画",
    "license": "MIT",
    "licenseClass": "permissive",
-   "note": "顶部细进度条，路由切换用 · #loading #进度条 #路由（顶部细进度条，路由切换常配）",
+   "note": "顶部细进度条，路由切换用 · #loading #进度条 #路由（顶部细进度条，路由切换用 · #loading #进度条 #路由（顶部细进度条，路由切换常配））",
    "commit": "e1a8b7fb6e059085df5f83c45d3c2308a147ca18",
    "preview": "custom"
   },
@@ -452,7 +452,7 @@
    "categoryName": "加载动画",
    "license": "CC0-1.0",
    "licenseClass": "permissive",
-   "note": "loading.io CSS spinner，开源加载动画样式 · #加载动画 #CSS样式 #开源（loading.io 开源 spinner（许可需核））",
+   "note": "loading.io CSS spinner，开源加载动画样式 · #加载动画 #CSS样式 #开源（loading.io CSS spinner，开源加载动画样式 · #加载动画 #CSS样式 #开源（loading.io 开源 spinner（许可需核）））",
    "commit": "b7a5312fb5188f23eac93cae910b7482832c6df5",
    "preview": "grid"
   }

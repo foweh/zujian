@@ -171,7 +171,8 @@ def fetch_one(family, force=False):
             lic_text, lic_name = raw, lf
             break
 
-    want_cjk = 'chinese-simplified' in meta['subsets'] or 'chinese-traditional' in meta['subsets']
+    # HK 族的 subset 名是 chinese-hongkong，别只认 simplified/traditional（会漏掉整个香港字族）
+    want_cjk = any(s.startswith('chinese') for s in meta['subsets'])
     files = pick_files(meta['fonts'], want_cjk)
     if not files:
         return {'family': family, 'status': 'error', 'error': 'METADATA 里没有字体文件'}

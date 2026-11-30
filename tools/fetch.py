@@ -55,6 +55,7 @@ BSD = re.compile(r'redistribution and use in source and binary forms', re.I)
 CC0 = re.compile(r'cc0 1\.0 universal|creative commons zero', re.I)
 UNLICENSE = re.compile(r'this is free and unencumbered software released into the public domain', re.I)
 MPL = re.compile(r'mozilla public license', re.I)
+OFL = re.compile(r'SIL Open Font License|SIL OPEN FONT LICENSE|Open Font License, Version 1\.1', re.I)
 AGPL = re.compile(r'gnu affero general public license', re.I)
 LGPL = re.compile(r'gnu lesser general public license', re.I)
 GPL = re.compile(r'gnu general public license', re.I)
@@ -76,6 +77,11 @@ def classify_license(text):
         return 'LGPL-3.0', 'copyleft'
     if 'GNU GENERAL PUBLIC LICENSE' in head:
         return 'GPL-3.0', 'copyleft'
+    # OFL 必须排在 MIT 前面：OFL 1.1 正文里有 "Permission is hereby granted, free of charge,
+    # to any person obtaining a copy of the Font Software" —— 和 MIT 的开头几乎一模一样，
+    # 先判 MIT 会把所有 OFL 字体误判成 MIT（霞鹜文楷就是这么被误判的）。
+    if OFL.search(text):
+        return 'OFL-1.1', 'permissive'
     if MPL.search(text):
         return 'MPL-2.0', 'permissive'
     if APACHE.search(text):

@@ -2522,5 +2522,319 @@
    "图标库"
   ],
   "kind": "svg"
+ },
+ "notosanstc": {
+  "desc": "Noto Sans TC SANS_SERIF 字体",
+  "tags": [
+   "字体设计",
+   "Google字体"
+  ],
+  "kind": "font"
+ },
+ "notosanshk": {
+  "desc": "Noto Sans HK 无衬线字体",
+  "tags": [
+   "Google字体",
+   "HK风格",
+   "无衬线"
+  ],
+  "kind": "font"
+ },
+ "notoseriftc": {
+  "desc": "Noto Serif TC 字体，台文SERIF风格",
+  "tags": [
+   "Noto Serif T",
+   "台文字体",
+   "SERIF字体"
+  ],
+  "kind": "font"
+ },
+ "notoserifhk": {
+  "desc": "HK风格衬线字体",
+  "tags": [
+   "Noto Serif H",
+   "衬线字体",
+   "Google设计"
+  ],
+  "kind": "font"
+ },
+ "chironsunghk": {
+  "desc": "Chiron Sung HK serif字体",
+  "tags": [
+   "Chiron Sung ",
+   "SERIF",
+   "Tamcy"
+  ],
+  "kind": "font"
+ },
+ "bpmfhuninn": {
+  "desc": "Bpmf Huninn SANS_SERIF 字体",
+  "tags": [
+   "Bpmf Huninn",
+   "SANS_SERIF",
+   "But Ko"
+  ],
+  "kind": "font"
+ },
+ "bpmfiansui": {
+  "desc": "Bpmf Iansui手写字体",
+  "tags": [
+   "手写字体",
+   "Bpmf Iansui",
+   "But Ko"
+  ],
+  "kind": "font"
+ },
+ "bpmfzihikaistd": {
+  "desc": "Bpmf Zihi Kai Std SANS_SERIF 字体",
+  "tags": [
+   "Bpmf Zihi Ka",
+   "SANS_SERIF",
+   "But Ko"
+  ],
+  "kind": "font"
+ },
+ "chirongoroundtc": {
+  "desc": "Chiron GoRound TC 无衬线字体",
+  "tags": [
+   "字体设计",
+   "SANS_SERIF",
+   "Tamcy设计"
+  ],
+  "kind": "font"
+ },
+ "iansui": {
+  "desc": "手写风格字体 Iansui",
+  "tags": [
+   "手写字体",
+   "设计风格",
+   "But Ko设计"
+  ],
+  "kind": "font"
+ },
+ "lxgwmarkergothic": {
+  "desc": "LXGW Marker Gothic SANS_SERIF 字体",
+  "tags": [
+   "字体设计",
+   "LXGW",
+   "SANS_SERIF"
+  ],
+  "kind": "font"
+ },
+ "lxgwwenkaimonotc": {
+  "desc": "LXGW文楷等宽字体，现代简约风格",
+  "tags": [
+   "字体设计",
+   "等宽字体",
+   "现代风格"
+  ],
+  "kind": "font"
+ },
+ "smiley-sans": {
+  "desc": "得意黑SANS_SERIF字体设计",
+  "tags": [
+   "字体设计",
+   "SANS_SERIF",
+   "得意黑"
+  ],
+  "kind": "font"
+ },
+ "lxgwwenkai": {
+  "desc": "霞鹜文楷书法字体",
+  "tags": [
+   "书法字体",
+   "手写字体",
+   "LXGW设计"
+  ],
+  "kind": "font"
+ },
+ "lxgwneoxihei": {
+  "desc": "霞鹜新晰黑字体，现代SANS风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "SANS_SERIF"
+  ],
+  "kind": "font"
+ },
+ "glow-sans": {
+  "desc": "未来风格SANS_SERIF字体",
+  "tags": [
+   "字体设计",
+   "SANS_SERIF",
+   "未来风格"
+  ],
+  "kind": "font"
+ },
+ "i-ming": {
+  "desc": "明体字体，经典SERIF风格",
+  "tags": [
+   "明体字体",
+   "SERIF风格",
+   "Ichiten Font"
+  ],
+  "kind": "font"
+ },
+ "zpix": {
+  "desc": "像素字体，复古风格",
+  "tags": [
+   "字体设计",
+   "复古",
+   "像素字体"
+  ],
+  "kind": "font"
+ },
+ "phosphor": {
+  "desc": "SVG图标库，风格统一，6000个图标，6种字重",
+  "tags": [
+   "图标库",
+   "SVG",
+   "风格统一"
+  ],
+  "kind": "svg"
+ },
+ "iconoir": {
+  "desc": "图标库，圆润风格，1600+描边",
+  "tags": [
+   "图标库",
+   "圆润风格",
+   "描边"
+  ],
+  "kind": "svg"
+ },
+ "ionicons": {
+  "desc": "Ionic官方图标库，多风格",
+  "tags": [
+   "图标库",
+   "Ionic",
+   "多风格"
+  ],
+  "kind": "svg"
+ },
+ "octicons": {
+  "desc": "GitHub自家图标集，简约风格",
+  "tags": [
+   "图标库",
+   "GitHub",
+   "简约"
+  ],
+  "kind": "svg"
+ },
+ "fluent-icons": {
+  "desc": "微软 Fluent 图标库，多尺寸多字重",
+  "tags": [
+   "图标库",
+   "微软 Fluent",
+   "SVG"
+  ],
+  "kind": "svg"
+ },
+ "iconpark": {
+  "desc": "字节IconPark图标库，多主题风格",
+  "tags": [
+   "图标库",
+   "IconPark",
+   "多主题"
+  ],
+  "kind": "svg"
+ },
+ "css-gg": {
+  "desc": "纯CSS/SVG图标库，700+样式",
+  "tags": [
+   "图标库",
+   "CSS图标",
+   "SVG图标"
+  ],
+  "kind": "svg"
+ },
+ "akar-icons": {
+  "desc": "SVG图标资源，极简描边风格",
+  "tags": [
+   "图标库",
+   "SVG资源",
+   "极简风格"
+  ],
+  "kind": "svg"
+ },
+ "pixelarticons": {
+  "desc": "像素风图标库，2000+图标",
+  "tags": [
+   "图标库",
+   "像素风",
+   "图标"
+  ],
+  "kind": "svg"
+ },
+ "simple-icons": {
+  "desc": "品牌单色SVG图标库",
+  "tags": [
+   "图标库",
+   "SVG",
+   "品牌"
+  ],
+  "kind": "svg"
+ },
+ "devicon": {
+  "desc": "技术栈logo，彩色图标库",
+  "tags": [
+   "图标库",
+   "技术栈",
+   "彩色"
+  ],
+  "kind": "svg"
+ },
+ "svg-logos": {
+  "desc": "品牌标识合集 logo",
+  "tags": [
+   "logo",
+   "品牌标识",
+   "CC0"
+  ],
+  "kind": "svg"
+ },
+ "font-awesome": {
+  "desc": "FortAwesome SVG图标库，6000个免费图标",
+  "tags": [
+   "图标库",
+   "SVG",
+   "Font-Awesome"
+  ],
+  "kind": "svg"
+ },
+ "weather-icons": {
+  "desc": "天气图标SVG资源",
+  "tags": [
+   "天气图标",
+   "SVG",
+   "图标库"
+  ],
+  "kind": "svg"
+ },
+ "codicons": {
+  "desc": "VS Code 图标素材包 663个图标",
+  "tags": [
+   "图标库",
+   "VS Code",
+   "SVG"
+  ],
+  "kind": "svg"
+ },
+ "svg-spinners": {
+  "desc": "纯SVG加载动画，可着色",
+  "tags": [
+   "SVG",
+   "加载动画",
+   "纯SVG"
+  ],
+  "kind": "svg"
+ },
+ "illlustrations": {
+  "desc": "扁平插画开源版",
+  "tags": [
+   "扁平插画",
+   "开源",
+   "SVG图源"
+  ],
+  "kind": "svg"
  }
 }

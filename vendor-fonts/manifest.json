@@ -3092,7 +3092,7 @@
    "family": "lxgwwenkaitc",
    "status": "ok",
    "name": "LXGW WenKai TC",
-   "license": "OFL",
+   "license": "OFL-1.1",
    "license_file": "OFL.txt",
    "category": "HANDWRITING",
    "designer": "LXGW",
@@ -3102,7 +3102,10 @@
    ],
    "size": 13110528,
    "license_dir": "ofl",
-   "fetched_at": "2026-11-30T21:37:46"
+   "fetched_at": "2026-11-30T21:37:46",
+   "license_class": "permissive",
+   "license_source": "OFL.txt",
+   "license_note": "霞鹜文楷繁体版，同样带 RFN 保留字体名条款。"
   },
   "liujianmaocao": {
    "family": "liujianmaocao",
@@ -3151,7 +3154,345 @@
    "size": 31144580,
    "license_dir": "ofl",
    "fetched_at": "2026-11-30T21:38:12"
+  },
+  "notosanstc": {
+   "family": "notosanstc",
+   "status": "ok",
+   "name": "Noto Sans TC",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Google",
+   "script": "cjk",
+   "files": [
+    "NotoSansTC[wght].ttf"
+   ],
+   "size": 11941968,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T22:28:55"
+  },
+  "notosanshk": {
+   "family": "notosanshk",
+   "status": "ok",
+   "name": "Noto Sans HK",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Google",
+   "script": "cjk",
+   "files": [
+    "NotoSansHK[wght].ttf"
+   ],
+   "size": 11905808,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T22:28:47"
+  },
+  "notoseriftc": {
+   "family": "notoseriftc",
+   "status": "ok",
+   "name": "Noto Serif TC",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Google",
+   "script": "cjk",
+   "files": [
+    "NotoSerifTC[wght].ttf"
+   ],
+   "size": 16851596,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T22:28:18"
+  },
+  "notoserifhk": {
+   "family": "notoserifhk",
+   "status": "ok",
+   "name": "Noto Serif HK",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Google",
+   "script": "cjk",
+   "files": [
+    "NotoSerifHK[wght].ttf"
+   ],
+   "size": 16828640,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T22:28:06"
+  },
+  "chironsunghk": {
+   "family": "chironsunghk",
+   "status": "ok",
+   "name": "Chiron Sung HK",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Tamcy",
+   "script": "cjk",
+   "files": [
+    "ChironSungHK[wght].ttf"
+   ],
+   "size": 50652520,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T22:35:41"
+  },
+  "bpmfhuninn": {
+   "family": "bpmfhuninn",
+   "status": "ok",
+   "name": "Bpmf Huninn",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "But Ko, justfont",
+   "script": "cjk",
+   "files": [
+    "BpmfHuninn-Regular.ttf"
+   ],
+   "size": 4809404,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T22:27:44"
+  },
+  "bpmfiansui": {
+   "family": "bpmfiansui",
+   "status": "ok",
+   "name": "Bpmf Iansui",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "But Ko",
+   "script": "cjk",
+   "files": [
+    "BpmfIansui-Regular.ttf"
+   ],
+   "size": 7698176,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T22:28:06"
+  },
+  "bpmfzihikaistd": {
+   "family": "bpmfzihikaistd",
+   "status": "ok",
+   "name": "Bpmf Zihi Kai Std",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "But Ko",
+   "script": "cjk",
+   "files": [
+    "BpmfZihiKaiStd-Regular.ttf"
+   ],
+   "size": 17497872,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T22:29:10"
+  },
+  "chirongoroundtc": {
+   "family": "chirongoroundtc",
+   "status": "ok",
+   "name": "Chiron GoRound TC",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Tamcy",
+   "script": "cjk",
+   "files": [
+    "ChironGoRoundTC[wght].ttf"
+   ],
+   "size": 51170304,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T22:32:50"
+  },
+  "iansui": {
+   "family": "iansui",
+   "status": "ok",
+   "name": "Iansui",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "But Ko",
+   "script": "cjk",
+   "files": [
+    "Iansui-Regular.ttf"
+   ],
+   "size": 9420560,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T22:29:07"
+  },
+  "lxgwmarkergothic": {
+   "family": "lxgwmarkergothic",
+   "status": "ok",
+   "name": "LXGW Marker Gothic",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "LXGW",
+   "script": "cjk",
+   "files": [
+    "LXGWMarkerGothic-Regular.ttf"
+   ],
+   "size": 3187360,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T22:29:01"
+  },
+  "lxgwwenkaimonotc": {
+   "family": "lxgwwenkaimonotc",
+   "status": "ok",
+   "name": "LXGW WenKai Mono TC",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "MONOSPACE",
+   "designer": "LXGW",
+   "script": "cjk",
+   "files": [
+    "LXGWWenKaiMonoTC-Regular.ttf"
+   ],
+   "size": 13122932,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T22:29:25"
+  },
+  "smiley-sans": {
+   "id": "smiley-sans",
+   "repo": "atelier-anchor/smiley-sans",
+   "status": "ok",
+   "name": "得意黑",
+   "license": "OFL-1.1",
+   "license_class": "permissive",
+   "license_file": "LICENSE",
+   "category": "SANS_SERIF",
+   "designer": "Atelier Anchor",
+   "script": "cjk",
+   "files": [
+    "SmileySans-Oblique.otf",
+    "SmileySans-Oblique.ttf"
+   ],
+   "size": 4643842,
+   "files_count": 4,
+   "commit": "cbf2ce4a27933855e400f693265ef890fb60f21d",
+   "url_used": "https://ghfast.top/https://github.com/atelier-anchor/smiley-sans.git",
+   "note": "倾斜 8° 的黑体，标题感极强（OFL-1.1）",
+   "source_kind": "github",
+   "fetched_at": "2026-11-30T22:35:47",
+   "license_source": "仓库 LICENSE / GitHub 元数据",
+   "license_note": "得意黑，OFL-1.1。倾斜 8° 的几何黑体，做标题很抓眼。"
+  },
+  "lxgwwenkai": {
+   "id": "lxgwwenkai",
+   "repo": "lxgw/LxgwWenKai",
+   "status": "ok",
+   "name": "霞鹜文楷",
+   "license": "OFL-1.1",
+   "license_class": "permissive",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "LXGW",
+   "script": "cjk",
+   "files": [
+    "LXGWWenKai-Medium.ttf"
+   ],
+   "size": 25800076,
+   "files_count": 1,
+   "commit": "release:LXGWWenKai-Medium.ttf",
+   "url_used": "release:LXGWWenKai-Medium.ttf",
+   "note": "楷体骨架 + 现代字形，正文可读性好（OFL-1.1）",
+   "source_kind": "github",
+   "fetched_at": "2026-11-30T22:41:57",
+   "license_source": "OFL.txt（已核原文）",
+   "license_note": "OFL-1.1，但带**保留字体名（RFN）附加条款**：霞鹜/LXGW 这些名字不能用在修改版上；原文还写了「子集化/转 woff 只用于网页投递可以，但不能把修改版当可安装桌面字体发布」。"
+  },
+  "lxgwneoxihei": {
+   "id": "lxgwneoxihei",
+   "repo": "lxgw/LxgwNeoXiHei",
+   "status": "ok",
+   "name": "霞鹜新晰黑",
+   "license": "OFL-1.1",
+   "license_class": "permissive",
+   "license_file": "LICENSE.md",
+   "category": "SANS_SERIF",
+   "designer": "LXGW",
+   "script": "cjk",
+   "files": [
+    "LXGWNeoXiHei.ttf"
+   ],
+   "size": 7475784,
+   "files_count": 1,
+   "commit": "release:LXGWNeoXiHei.ttf",
+   "url_used": "release:LXGWNeoXiHei.ttf",
+   "note": "基于 IPAex 黑体的中文黑体（OFL）",
+   "source_kind": "github",
+   "fetched_at": "2026-11-30T22:42:39",
+   "license_source": "仓库 OFL.txt / GitHub 元数据",
+   "license_note": "霞鹜新晰黑，OFL-1.1，基于 IPAex 黑体衍生。"
+  },
+  "glow-sans": {
+   "id": "glow-sans",
+   "repo": "welai/glow-sans",
+   "status": "ok",
+   "name": "未来荧黑",
+   "license": "MIT",
+   "license_class": "permissive",
+   "license_file": "未找到",
+   "category": "SANS_SERIF",
+   "designer": "Welai",
+   "script": "cjk",
+   "files": [
+    "GlowSansSC-Normal-Regular.otf",
+    "GlowSansSC-Normal-Medium.otf"
+   ],
+   "size": 18295548,
+   "files_count": 2,
+   "commit": "release:GlowSansSC-Normal-v0.93.zip",
+   "url_used": "release:GlowSansSC-Normal-v0.93.zip",
+   "note": "思源黑体衍生，几何感强（MIT）",
+   "source_kind": "github",
+   "fetched_at": "2026-11-30T22:57:17",
+   "license_source": "GitHub 元数据",
+   "license_note": "未来荧黑，MIT（许可文件在 release 包里，仓库根目录没有）。"
+  },
+  "i-ming": {
+   "id": "i-ming",
+   "repo": "ichitenfont/I.Ming",
+   "status": "ok",
+   "name": "一点明体",
+   "license": "IPA-1.0-like",
+   "license_class": "unknown",
+   "license_file": "未找到",
+   "category": "SERIF",
+   "designer": "Ichiten Font",
+   "script": "cjk",
+   "files": [
+    "I.Ming-8.10.ttf"
+   ],
+   "size": 25887784,
+   "files_count": 1,
+   "commit": "release:I.Ming-8.10.ttf",
+   "url_used": "release:I.Ming-8.10.ttf",
+   "note": "明体骨架，横细竖粗明显（自定义免费许可，需核）",
+   "source_kind": "github",
+   "fetched_at": "2026-11-30T22:58:39",
+   "license_source": "人工核对",
+   "license_note": "一点明体用类似 IPA Font License 的自定义免费许可：可商用可修改，但修改版要沿用同样条款，且不能单独售卖字体本身。"
+  },
+  "zpix": {
+   "id": "zpix",
+   "repo": "SolidZORO/zpix-pixel-font",
+   "status": "ok",
+   "name": "最像素 Zpix",
+   "license": "unknown",
+   "license_class": "unknown",
+   "license_file": "未找到",
+   "category": "DISPLAY",
+   "designer": "SolidZORO",
+   "script": "cjk",
+   "files": [
+    "zpix.ttf"
+   ],
+   "size": 4681088,
+   "files_count": 1,
+   "commit": "release:zpix.ttf",
+   "url_used": "release:zpix.ttf",
+   "note": "12px 中文像素字体（许可需核）",
+   "source_kind": "github",
+   "fetched_at": "2026-11-30T22:59:38",
+   "license_source": "人工核对",
+   "license_note": "最像素 Zpix：仓库没有标准许可文件，README 写免费商用。正式产品里用之前先跟作者确认。"
   }
  },
- "updated_at": "2026-11-30T21:38:12"
+ "updated_at": "2026-11-30T22:59:41"
 }

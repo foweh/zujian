@@ -1,0 +1,66 @@
+{
+ "_note": "Google Fonts 之外的开源中文字体。体积现实：中文字体单文件 5~30MB，仓库历史动辄几十 GB，所以只做浅克隆 + 每个项目只留 1~2 个字重。keep 字段控制留几个字体文件。",
+ "items": [
+  {
+   "id": "smiley-sans",
+   "repo": "atelier-anchor/smiley-sans",
+   "name": "得意黑",
+   "category": "SANS_SERIF",
+   "designer": "Atelier Anchor",
+   "keep": 2,
+   "note": "倾斜 8° 的黑体，标题感极强（OFL-1.1）"
+  },
+  {
+   "id": "lxgwwenkai",
+   "repo": "lxgw/LxgwWenKai",
+   "name": "霞鹜文楷",
+   "category": "HANDWRITING",
+   "designer": "LXGW",
+   "keep": 2,
+   "note": "楷体骨架 + 现代字形，正文可读性好（OFL-1.1）",
+   "asset_only": true
+  },
+  {
+   "id": "lxgwneoxihei",
+   "repo": "lxgw/LxgwNeoXiHei",
+   "name": "霞鹜新晰黑",
+   "category": "SANS_SERIF",
+   "designer": "LXGW",
+   "keep": 2,
+   "note": "基于 IPAex 黑体的中文黑体（OFL）",
+   "asset_only": true
+  },
+  {
+   "id": "glow-sans",
+   "repo": "welai/glow-sans",
+   "name": "未来荧黑",
+   "category": "SANS_SERIF",
+   "designer": "Welai",
+   "keep": 2,
+   "asset_hint": "SC-Normal",
+   "note": "思源黑体衍生，几何感强（MIT）",
+   "asset_only": true
+  },
+  {
+   "id": "i-ming",
+   "repo": "ichitenfont/I.Ming",
+   "name": "一点明体",
+   "category": "SERIF",
+   "designer": "Ichiten Font",
+   "keep": 1,
+   "asset_hint": "I.Ming-8",
+   "note": "明体骨架，横细竖粗明显（自定义免费许可，需核）",
+   "asset_only": true
+  },
+  {
+   "id": "zpix",
+   "repo": "SolidZORO/zpix-pixel-font",
+   "name": "最像素 Zpix",
+   "category": "DISPLAY",
+   "designer": "SolidZORO",
+   "keep": 1,
+   "note": "12px 中文像素字体（许可需核）",
+   "asset_only": true
+  }
+ ]
+}

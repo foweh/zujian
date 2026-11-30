@@ -58,14 +58,7 @@ PAGE = """<!doctype html>
 <body>
 <div class="card">
   <div class="tag">{family} · {label}</div>
-  <div class="display">山月记 Nightfall</div>
-  <div class="hv2">把复杂的事情说清楚，是设计的本分。</div>
-  <div class="rule"></div>
-  <p class="body">同一段文字、同一字号、同一留白，只有字体不同。请看字形、字距、重心，
-  以及整段读下来的速度感。这一段故意写长一点，好让你判断连续阅读累不累。</p>
-  <p class="body">The quick brown fox jumps over the lazy dog. 0123456789 ABC abc
-  — ￥ $ % &amp; ？！“引号”《书名》。</p>
-  <div class="num">0123456789 · 一 二 三 四 五 · 0.618</div>
+{content}
   <div class="small">{license} · {designer}</div>
 </div>
 <script>
@@ -84,6 +77,28 @@ PAGE = """<!doctype html>
 
 FMT = {'.ttf': 'truetype', '.otf': 'opentype', '.woff2': 'woff2', '.woff': 'woff'}
 
+# 通用样本：拉丁为主，中文顺带看一眼
+CONTENT_MIXED = """  <div class="display">山月记 Nightfall</div>
+  <div class="hv2">把复杂的事情说清楚，是设计的本分。</div>
+  <div class="rule"></div>
+  <p class="body">同一段文字、同一字号、同一留白，只有字体不同。请看字形、字距、重心，
+  以及整段读下来的速度感。这一段故意写长一点，好让你判断连续阅读累不累。</p>
+  <p class="body">The quick brown fox jumps over the lazy dog. 0123456789 ABC abc
+  — ￥ $ % &amp; ？！“引号”《书名》。</p>
+  <div class="num">0123456789 · 一 二 三 四 五 · 0.618</div>
+"""
+
+# 中文专项：判断中文字体要看这些 —— 笔画转折、部件疏密、标点占位、竖排标的字、
+# 常用字密集段（读起来累不累），以及和拉丁/数字混排时的比例对不对。
+CONTENT_CJK = """  <div class="display">山月记 · 夜航</div>
+  <div class="hv2">设计不是把东西弄好看，是把话说清楚。</div>
+  <div class="rule"></div>
+  <p class="body">国字的骨架在于横平竖直之间的那口气。永字八法、凹凸晝夜、鬱鬱蔥蔥、
+  醫蠶響籲——部件越密越能看出字面大小是否整齐。竖排标的：、、。；：！？「」『』（）——</p>
+  <p class="body">常用字连排：的一是在不了有和人这中大为上个国我以要他时来用们生到作地于出就分对成会可主发年动同工也能下过子说产种面而方后多定行学法所民得经十三之进着等部度家电力里如水化高自二理起小物现实加量都两体制机当使点从业本去把性好应开它合还因由其些然前外天政四日那社义事平形相全表间样与关各重新线内数正心反你明看原又么利比或但质气第向道命此变条只没结解问意建月公无系军很情者最立代想已通并提直题党程展五果料象员革位入常文总次品式活设及管特件长求老头基资边流路级少图山统接知较将组见计别她手角期根论运农指几九区强放决西被干做必战先回则任取据处队南给色光门即保治北造百规热领七海口东导器压志世金增争济阶油思术极交受联什认六共权收证改清己美再采转更单风切打白教速花带安场身车例真务具万每目至达走积示议声报斗完类八离华名确才科张信马节话米整空元况今集温传土许步群广石记需段研界拉林律叫且究观越织装影算低持音众书布复容儿须际商非验连断深难近矿千周委素技备半办青省列习响约支般史感劳便团往酸历市克何除消构府称太准精值号率族维划选标写存候毛亲快效斯院查江型眼王按格养易置派层片始却专状育厂京识适属圆包火住调满县局照参红细引听该铁价严龙飞</p>
+  <p class="body">混排：2026 年 11 月 30 日 · iPhone 15 Pro · ￥1,299.00 · 98.6% · A/B 测试 · 35mm</p>
+"""
+
 
 def main():
     ap = argparse.ArgumentParser()
@@ -92,12 +107,18 @@ def main():
     ap.add_argument('--palettes', type=int, default=1,
                     help='每个字体生成几套配色（1=只中性；>1 做 f2 颜色交叉）')
     ap.add_argument('--force', action='store_true')
+    ap.add_argument('--cjk', action='store_true',
+                    help='用中文字体专用样本（笔画转折、密部件、标点、常用字连排）')
+    ap.add_argument('--cjk-only', action='store_true',
+                    help='只处理 script=cjk 的字体')
     args = ap.parse_args()
 
     if not os.path.isfile(MAN):
         sys.exit('没有 vendor-fonts/manifest.json —— 先跑 tools/fetch-fonts.py')
     items = json.load(open(MAN, encoding='utf-8'))['items']
     ok = {k: v for k, v in items.items() if v.get('status') == 'ok'}
+    if args.cjk_only:
+        ok = {k: v for k, v in ok.items() if v.get('script') == 'cjk'}
     if args.only:
         want = {x.strip() for x in args.only.split(',') if x.strip()}
         ok = {k: v for k, v in ok.items() if k in want}
@@ -116,7 +137,8 @@ def main():
             open(path, 'w', encoding='utf-8').write(PAGE.format(
                 family=family, file=quote(fname), fmt=FMT.get(ext, 'truetype'),
                 label=label, license=rec.get('license', '?'),
-                designer=(rec.get('designer') or '')[:60]))
+                designer=(rec.get('designer') or '')[:60],
+                content=CONTENT_CJK if args.cjk else CONTENT_MIXED))
 
         for pname, bg, fg, accent in palettes:
             if len(palettes) == 1:
