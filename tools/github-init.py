@@ -33,25 +33,46 @@ def token():
     return t
 
 
-def call(path, method='GET', payload=None, tok=None):
-    data = json.dumps(payload).encode('utf-8') if payload is not None else None
-    req = urllib.request.Request(API + path, data=data, method=method)
-    req.add_header('Authorization', 'token ' + tok)
-    req.add_header('Accept', 'application/vnd.github+json')
-    if data:
-        req.add_header('Content-Type', 'application/json')
+def real_ip(host='api.github.com'):
+    """拿 GitHub 的真实 IP。
+
+    这台机器开着 SteamTools（Watt Toolkit）加速：/etc/hosts 把 api.github.com
+    指到 127.0.0.1:443，由它做中间人重签证书（issuer=SteamTools Certificate）。
+    curl / python 的 CA 不认那张自签证书，所以 SSL 校验必然失败。
+    正确绕法不是 -k（那等于把 token 交给中间人还不验身份），而是问公共 DNS 要真 IP
+    再 --resolve 直连 —— 拿到的是 GitHub 真证书，照样能验。
+    """
     try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            body = r.read().decode('utf-8')
-            return r.status, (json.loads(body) if body else {})
-    except urllib.error.HTTPError as e:
-        body = e.read().decode('utf-8', 'replace')
-        try:
-            return e.code, json.loads(body)
-        except ValueError:
-            return e.code, {'message': body[:200]}
-    except urllib.error.URLError as e:
-        sys.exit('连不上 GitHub API：%s' % e)
+        with urllib.request.urlopen(
+                'https://dns.alidns.com/resolve?name=%s&type=A' % host, timeout=15) as r:
+            data = json.loads(r.read().decode('utf-8'))
+        for a in data.get('Answer', []):
+            if a.get('type') == 1:
+                return a['data']
+    except Exception:
+        pass
+    return None
+
+
+def call(path, method='GET', payload=None, tok=None):
+    ip = real_ip()
+    args = ['curl', '-sS', '--max-time', '40']
+    if ip:
+        args += ['--resolve', 'api.github.com:443:%s' % ip]
+    args += ['-X', method, API + path,
+             '-H', 'Authorization: token ' + tok,
+             '-H', 'Accept: application/vnd.github+json',
+             '-w', '\n%{http_code}']
+    if payload is not None:
+        args += ['-H', 'Content-Type: application/json', '--data-binary', json.dumps(payload)]
+    r = subprocess.run(args, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True)
+    if r.returncode != 0:
+        sys.exit('调 GitHub API 失败：%s' % r.stderr.strip()[:300])
+    body, _, code = r.stdout.rpartition('\n')
+    try:
+        return int(code), (json.loads(body) if body.strip() else {})
+    except ValueError:
+        return int(code or 0), {'message': body[:300]}
 
 
 def main():
