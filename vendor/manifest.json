@@ -32,7 +32,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:33"
+   "fetched_at": "2026-11-30T20:43:33",
+   "license_source": "LICENSE.md"
   },
   "pico": {
    "id": "pico",
@@ -64,7 +65,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:34"
+   "fetched_at": "2026-11-30T20:43:34",
+   "license_source": "LICENSE.md"
   },
   "sakura": {
    "id": "sakura",
@@ -96,7 +98,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:34"
+   "fetched_at": "2026-11-30T20:43:34",
+   "license_source": "LICENSE.txt"
   },
   "chota": {
    "id": "chota",
@@ -128,7 +131,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:31"
+   "fetched_at": "2026-11-30T20:43:31",
+   "license_source": "LICENSE"
   },
   "new-css": {
    "id": "new-css",
@@ -155,7 +159,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:33"
+   "fetched_at": "2026-11-30T20:43:33",
+   "license_source": "LICENSE"
   },
   "simple-css": {
    "id": "simple-css",
@@ -183,7 +188,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:32"
+   "fetched_at": "2026-11-30T20:43:32",
+   "license_source": "LICENSE"
   },
   "marx": {
    "id": "marx",
@@ -213,7 +219,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:34"
+   "fetched_at": "2026-11-30T20:43:34",
+   "license_source": "LICENSE.md"
   },
   "latex-css": {
    "id": "latex-css",
@@ -245,7 +252,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:38"
+   "fetched_at": "2026-11-30T20:43:38",
+   "license_source": "LICENSE"
   },
   "holiday-css": {
    "id": "holiday-css",
@@ -277,7 +285,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:36"
+   "fetched_at": "2026-11-30T20:43:36",
+   "license_source": "LICENSE"
   },
   "concrete-css": {
    "id": "concrete-css",
@@ -303,7 +312,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:36"
+   "fetched_at": "2026-11-30T20:43:36",
+   "license_source": "LICENSE"
   },
   "tacit": {
    "id": "tacit",
@@ -329,7 +339,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:36"
+   "fetched_at": "2026-11-30T20:43:36",
+   "license_source": "LICENSE.txt"
   },
   "bamboo": {
    "id": "bamboo",
@@ -356,7 +367,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:38"
+   "fetched_at": "2026-11-30T20:43:38",
+   "license_source": "LICENSE"
   },
   "milligram": {
    "id": "milligram",
@@ -385,7 +397,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:41"
+   "fetched_at": "2026-11-30T20:43:41",
+   "license_source": "license"
   },
   "skeleton": {
    "id": "skeleton",
@@ -411,7 +424,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:40"
+   "fetched_at": "2026-11-30T20:43:40",
+   "license_source": "LICENSE.md"
   },
   "spectre": {
    "id": "spectre",
@@ -443,7 +457,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:45"
+   "fetched_at": "2026-11-30T20:43:45",
+   "license_source": "LICENSE"
   },
   "bulma": {
    "id": "bulma",
@@ -469,7 +484,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:46:46"
+   "fetched_at": "2026-11-30T20:46:46",
+   "license_source": "LICENSE"
   },
   "uikit": {
    "id": "uikit",
@@ -504,7 +520,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:59"
+   "fetched_at": "2026-11-30T20:43:59",
+   "license_source": "LICENSE.md"
   },
   "tachyons": {
    "id": "tachyons",
@@ -534,7 +551,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:42"
+   "fetched_at": "2026-11-30T20:43:42",
+   "license_source": "license"
   },
   "open-props": {
    "id": "open-props",
@@ -571,7 +589,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:52"
+   "fetched_at": "2026-11-30T20:43:52",
+   "license_source": "LICENSE"
   },
   "mvp-css": {
    "id": "mvp-css",
@@ -596,7 +615,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:46"
+   "fetched_at": "2026-11-30T20:43:46",
+   "license_source": "LICENSE"
   },
   "98-css": {
    "id": "98-css",
@@ -624,7 +644,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:45"
+   "fetched_at": "2026-11-30T20:43:45",
+   "license_source": "LICENSE"
   },
   "xp-css": {
    "id": "xp-css",
@@ -650,7 +671,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:13"
+   "fetched_at": "2026-11-30T20:44:13",
+   "license_source": "LICENSE"
   },
   "7css": {
    "id": "7css",
@@ -676,7 +698,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:49"
+   "fetched_at": "2026-11-30T20:43:49",
+   "license_source": "LICENSE"
   },
   "terminal-css": {
    "id": "terminal-css",
@@ -704,7 +727,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:42"
+   "fetched_at": "2026-11-30T20:44:42",
+   "license_source": "LICENSE"
   },
   "css-buttons": {
    "id": "css-buttons",
@@ -734,14 +758,15 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:17"
+   "fetched_at": "2026-11-30T20:44:17",
+   "license_source": "LICENSE"
   },
   "hover-css": {
    "id": "hover-css",
    "repo": "IanLunn/Hover",
    "url_used": "https://ghfast.top/https://github.com/IanLunn/Hover.git",
    "commit": "eb8629df13850d78bbcccd4fed68d231aec0c535",
-   "license_spdx": "unknown",
+   "license_spdx": "custom-noncommercial",
    "license_class": "unknown",
    "license_file": "license.txt",
    "license_hint_in_catalog": "MIT",
@@ -763,7 +788,9 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:56"
+   "fetched_at": "2026-11-30T20:43:56",
+   "license_note": "个人/开源项目免费，商用需购买授权（dual license）。不是 MIT，拿进商业项目前必须买。",
+   "license_source": "人工核对 license.txt"
   },
   "magic-css": {
    "id": "magic-css",
@@ -791,7 +818,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:43:59"
+   "fetched_at": "2026-11-30T20:43:59",
+   "license_source": "LICENSE"
   },
   "uiverse-galaxy": {
    "id": "uiverse-galaxy",
@@ -814,7 +842,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:17"
+   "fetched_at": "2026-11-30T20:44:17",
+   "license_source": "LICENSE"
   },
   "hamburgers": {
    "id": "hamburgers",
@@ -842,7 +871,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:03"
+   "fetched_at": "2026-11-30T20:44:03",
+   "license_source": "LICENSE"
   },
   "loaders-css": {
    "id": "loaders-css",
@@ -871,7 +901,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:06"
+   "fetched_at": "2026-11-30T20:44:06",
+   "license_source": "package.json"
   },
   "spinkit": {
    "id": "spinkit",
@@ -897,7 +928,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:08"
+   "fetched_at": "2026-11-30T20:44:08",
+   "license_source": "LICENSE"
   },
   "three-dots": {
    "id": "three-dots",
@@ -925,7 +957,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:12"
+   "fetched_at": "2026-11-30T20:44:12",
+   "license_source": "LICENSE"
   },
   "css-loaders": {
    "id": "css-loaders",
@@ -957,7 +990,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:15"
+   "fetched_at": "2026-11-30T20:44:15",
+   "license_source": "LICENSE"
   },
   "nprogress": {
    "id": "nprogress",
@@ -985,7 +1019,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:15"
+   "fetched_at": "2026-11-30T20:44:15",
+   "license_source": "License.md"
   },
   "loadingio": {
    "id": "loadingio",
@@ -1022,14 +1057,16 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:24"
+   "fetched_at": "2026-11-30T20:44:24",
+   "license_note": "package.json 写 CC0-1.0；仓库根目录没有 LICENSE 文件。",
+   "license_source": "package.json"
   },
   "typed-js": {
    "id": "typed-js",
    "repo": "mattboldt/typed.js",
    "url_used": "https://ghfast.top/https://github.com/mattboldt/typed.js.git",
    "commit": "b2d6a7d9af6d9cd39830701f6b6a7cd98a37e13f",
-   "license_spdx": "AGPL-3.0",
+   "license_spdx": "GPL-3.0",
    "license_class": "copyleft",
    "license_file": "LICENSE.txt",
    "license_hint_in_catalog": "MIT",
@@ -1054,7 +1091,9 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:23"
+   "fetched_at": "2026-11-30T20:44:23",
+   "license_note": "2026 年的新版改成了 GPL-3.0（老版本是 MIT），仓库里另有 LIMITED/UNLIMITED_COMMERCIAL_LICENSE.md 可买。拿来用之前看清楚版本。",
+   "license_source": "LICENSE.txt"
   },
   "typewriterjs": {
    "id": "typewriterjs",
@@ -1084,7 +1123,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:22"
+   "fetched_at": "2026-11-30T20:44:22",
+   "license_source": "LICENSE"
   },
   "splitting": {
    "id": "splitting",
@@ -1117,7 +1157,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:30"
+   "fetched_at": "2026-11-30T20:44:30",
+   "license_source": "LICENSE.md"
   },
   "fitty": {
    "id": "fitty",
@@ -1145,7 +1186,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:29"
+   "fetched_at": "2026-11-30T20:44:29",
+   "license_source": "LICENSE"
   },
   "text-spinners": {
    "id": "text-spinners",
@@ -1171,7 +1213,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:27"
+   "fetched_at": "2026-11-30T20:44:27",
+   "license_source": "LICENSE"
   },
   "aos": {
    "id": "aos",
@@ -1203,7 +1246,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:27"
+   "fetched_at": "2026-11-30T20:44:27",
+   "license_source": "LICENSE"
   },
   "scrollreveal": {
    "id": "scrollreveal",
@@ -1233,7 +1277,9 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:31"
+   "fetched_at": "2026-11-30T20:44:31",
+   "license_note": "package.json 写 GPL-3.0（README 另提商业授权），闭源商用别直接拷。",
+   "license_source": "package.json"
   },
   "sal": {
    "id": "sal",
@@ -1262,7 +1308,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:30"
+   "fetched_at": "2026-11-30T20:44:30",
+   "license_source": "LICENSE"
   },
   "rellax": {
    "id": "rellax",
@@ -1292,7 +1339,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:33"
+   "fetched_at": "2026-11-30T20:44:33",
+   "license_source": "LICENSE"
   },
   "laxjs": {
    "id": "laxjs",
@@ -1319,7 +1367,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:46"
+   "fetched_at": "2026-11-30T20:44:46",
+   "license_source": "LICENSE"
   },
   "locomotive": {
    "id": "locomotive",
@@ -1356,7 +1405,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:40"
+   "fetched_at": "2026-11-30T20:44:40",
+   "license_source": "LICENSE"
   },
   "rough-notation": {
    "id": "rough-notation",
@@ -1381,7 +1431,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:34"
+   "fetched_at": "2026-11-30T20:44:34",
+   "license_source": "LICENSE"
   },
   "roughjs": {
    "id": "roughjs",
@@ -1406,7 +1457,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:52"
+   "fetched_at": "2026-11-30T20:44:52",
+   "license_source": "LICENSE"
   },
   "zdog": {
    "id": "zdog",
@@ -1436,7 +1488,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:39"
+   "fetched_at": "2026-11-30T20:44:39",
+   "license_source": "package.json"
   },
   "twojs": {
    "id": "twojs",
@@ -1466,7 +1519,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:47"
+   "fetched_at": "2026-11-30T20:44:47",
+   "license_source": "LICENSE"
   },
   "vivus": {
    "id": "vivus",
@@ -1495,7 +1549,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:46"
+   "fetched_at": "2026-11-30T20:44:46",
+   "license_source": "LICENSE"
   },
   "animejs": {
    "id": "animejs",
@@ -1527,7 +1582,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:28"
+   "fetched_at": "2026-11-30T20:45:28",
+   "license_source": "LICENSE.md"
   },
   "particles-js": {
    "id": "particles-js",
@@ -1557,7 +1613,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:48"
+   "fetched_at": "2026-11-30T20:44:48",
+   "license_source": "LICENSE.md"
   },
   "tsparticles": {
    "id": "tsparticles",
@@ -1594,7 +1651,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:54"
+   "fetched_at": "2026-11-30T20:44:54",
+   "license_source": "LICENSE.md"
   },
   "granim": {
    "id": "granim",
@@ -1624,14 +1682,15 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:53"
+   "fetched_at": "2026-11-30T20:44:53",
+   "license_source": "LICENSE"
   },
   "trianglify": {
    "id": "trianglify",
    "repo": "qrohlf/trianglify",
    "url_used": "https://ghfast.top/https://github.com/qrohlf/trianglify.git",
    "commit": "b959ccd656ca7294ebe363ee0c1dfbe72929a16e",
-   "license_spdx": "AGPL-3.0",
+   "license_spdx": "GPL-3.0",
    "license_class": "copyleft",
    "license_file": "LICENSE",
    "license_hint_in_catalog": "GPL-3.0",
@@ -1654,7 +1713,9 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:57"
+   "fetched_at": "2026-11-30T20:44:57",
+   "license_note": "GPL-3.0，传染性。做背景图生成自己实现更省事。",
+   "license_source": "LICENSE"
   },
   "bubbly-bg": {
    "id": "bubbly-bg",
@@ -1680,7 +1741,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:16"
+   "fetched_at": "2026-11-30T20:45:16",
+   "license_source": "LICENSE"
   },
   "waves": {
    "id": "waves",
@@ -1711,7 +1773,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:44:58"
+   "fetched_at": "2026-11-30T20:44:58",
+   "license_source": "LICENSE"
   },
   "siriwave": {
    "id": "siriwave",
@@ -1741,7 +1804,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:48:50"
+   "fetched_at": "2026-11-30T20:48:50",
+   "license_source": "LICENSE"
   },
   "css-doodle": {
    "id": "css-doodle",
@@ -1771,7 +1835,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:04"
+   "fetched_at": "2026-11-30T20:45:04",
+   "license_source": "LICENSE"
   },
   "canvas-confetti": {
    "id": "canvas-confetti",
@@ -1798,7 +1863,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:07"
+   "fetched_at": "2026-11-30T20:45:07",
+   "license_source": "LICENSE"
   },
   "sweetalert2": {
    "id": "sweetalert2",
@@ -1835,7 +1901,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:23"
+   "fetched_at": "2026-11-30T20:45:23",
+   "license_source": "LICENSE"
   },
   "toastify-js": {
    "id": "toastify-js",
@@ -1865,7 +1932,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:18"
+   "fetched_at": "2026-11-30T20:45:18",
+   "license_source": "LICENSE"
   },
   "tippyjs": {
    "id": "tippyjs",
@@ -1895,7 +1963,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:24"
+   "fetched_at": "2026-11-30T20:45:24",
+   "license_source": "LICENSE"
   },
   "micromodal": {
    "id": "micromodal",
@@ -1921,7 +1990,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:27"
+   "fetched_at": "2026-11-30T20:45:27",
+   "license_source": "LICENSE.md"
   },
   "driver-js": {
    "id": "driver-js",
@@ -1950,7 +2020,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:39"
+   "fetched_at": "2026-11-30T20:45:39",
+   "license_source": "license"
   },
   "introjs": {
    "id": "introjs",
@@ -1987,7 +2058,9 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:40"
+   "fetched_at": "2026-11-30T20:45:40",
+   "license_note": "AGPL-3.0：连服务端使用都要求开源，慎用。",
+   "license_source": "LICENSE"
   },
   "countup": {
    "id": "countup",
@@ -2017,7 +2090,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:38"
+   "fetched_at": "2026-11-30T20:45:38",
+   "license_source": "LICENSE.md"
   },
   "swiper": {
    "id": "swiper",
@@ -2054,7 +2128,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:44"
+   "fetched_at": "2026-11-30T20:45:44",
+   "license_source": "LICENSE"
   },
   "embla-carousel": {
    "id": "embla-carousel",
@@ -2090,7 +2165,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:55"
+   "fetched_at": "2026-11-30T20:45:55",
+   "license_source": "LICENSE"
   },
   "photoswipe": {
    "id": "photoswipe",
@@ -2127,7 +2203,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:46"
+   "fetched_at": "2026-11-30T20:45:46",
+   "license_source": "LICENSE"
   },
   "choices-js": {
    "id": "choices-js",
@@ -2162,7 +2239,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:46:00"
+   "fetched_at": "2026-11-30T20:46:00",
+   "license_source": "LICENSE"
   },
   "tom-select": {
    "id": "tom-select",
@@ -2188,7 +2266,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:51"
+   "fetched_at": "2026-11-30T20:45:51",
+   "license_source": "LICENSE"
   },
   "flatpickr": {
    "id": "flatpickr",
@@ -2214,7 +2293,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:45:55"
+   "fetched_at": "2026-11-30T20:45:55",
+   "license_source": "LICENSE.md"
   },
   "cleave-js": {
    "id": "cleave-js",
@@ -2244,7 +2324,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:46:01"
+   "fetched_at": "2026-11-30T20:46:01",
+   "license_source": "LICENSE"
   },
   "sb-agency": {
    "id": "sb-agency",
@@ -2276,14 +2357,15 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:46:01"
+   "fetched_at": "2026-11-30T20:46:01",
+   "license_source": "LICENSE"
   },
   "tailwind-landing": {
    "id": "tailwind-landing",
    "repo": "cruip/tailwind-landing-page-template",
    "url_used": "https://ghfast.top/https://github.com/cruip/tailwind-landing-page-template.git",
    "commit": "909e38e3249ac575017864a202188b48ef016c9c",
-   "license_spdx": "unknown",
+   "license_spdx": "custom",
    "license_class": "unknown",
    "license_file": null,
    "license_hint_in_catalog": "custom",
@@ -2303,7 +2385,9 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:46:04"
+   "fetched_at": "2026-11-30T20:46:04",
+   "license_note": "Cruip 模板许可：个人/商用项目免费，但不能把这个模板本身再分发出去卖。",
+   "license_source": "人工核对"
   },
   "hyperui": {
    "id": "hyperui",
@@ -2336,7 +2420,8 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:46:06"
+   "fetched_at": "2026-11-30T20:46:06",
+   "license_source": "LICENSE"
   },
   "daisyui": {
    "id": "daisyui",
@@ -2373,7 +2458,9 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:46:21"
+   "fetched_at": "2026-11-30T20:46:21",
+   "license_note": "npm 包与官方文档都写 MIT，仓库里缺 LICENSE 文件，属仓库疏漏。",
+   "license_source": "GitHub 仓库元数据（仓库内无 LICENSE 文件，packages/ 里也没有）"
   },
   "flowbite": {
    "id": "flowbite",
@@ -2410,8 +2497,9 @@
    "trimmed_variants": 0,
    "over_budget": false,
    "status": "ok",
-   "fetched_at": "2026-11-30T20:46:35"
+   "fetched_at": "2026-11-30T20:46:35",
+   "license_source": "LICENSE.md"
   }
  },
- "updated_at": "2026-11-30T21:02:46"
+ "updated_at": "2026-11-30T21:04:54"
 }
