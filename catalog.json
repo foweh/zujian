@@ -76,7 +76,6 @@
     { "id": "animejs",         "repo": "juliangarnier/anime",                   "category": "svg-anim",   "license_hint": "MIT",        "preview": "custom", "note": "动画引擎，时间轴" },
 
     { "id": "particles-js",    "repo": "VincentGarreau/particles.js",           "category": "bg-fx",      "license_hint": "MIT",        "preview": "custom", "note": "粒子连线背景（经典）" },
-    { "id": "tsparticles",     "repo": "tsparticles/tsparticles",               "category": "bg-fx",      "license_hint": "MIT",        "preview": "custom", "note": "particles.js 现代重写" },
     { "id": "vanta",           "repo": "tengbao/vanta",                         "category": "bg-fx",      "license_hint": "MIT",        "preview": "custom", "note": "WebGL 3D 背景，效果最炫" },
     { "id": "granim",          "repo": "sarcadass/granim.js",                   "category": "bg-fx",      "license_hint": "MIT",        "preview": "custom", "note": "渐变流动背景" },
     { "id": "trianglify",      "repo": "qrohlf/trianglify",                     "category": "bg-fx",      "license_hint": "GPL-3.0",    "preview": "custom", "note": "三角剖分几何背景（GPL，注意）" },

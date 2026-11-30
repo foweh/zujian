@@ -1616,13 +1616,6 @@
    "fetched_at": "2026-11-30T20:44:48",
    "license_source": "LICENSE.md"
   },
-  "tsparticles": {
-   "id": "tsparticles",
-   "repo": "tsparticles/tsparticles",
-   "status": "error",
-   "error": "timeout via https://gh-proxy.com/",
-   "fetched_at": "2026-11-30T20:59:47"
-  },
   "vanta": {
    "id": "vanta",
    "repo": "tengbao/vanta",

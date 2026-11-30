@@ -16,7 +16,7 @@
 | 1 | CSS 框架 / 拟物皮肤 / 按钮特效 / 加载动画，35 个库 | **可以投了**（demo 全过渲染检查） |
 | u1 | uiverse 社区组件抽样 108 个，11 类 | **可以投了** |
 | 2 | 文字特效 / 滚动入场 / SVG 手绘（17 个 JS 库） | 源码已抓，demo 待写 |
-| 3 | 背景粒子 / WebGL / 弹窗提示 / 轮播 / 表单增强（23 个） | 源码已抓，demo 待写 |
+| 3 | 背景粒子 / WebGL / 弹窗提示 / 轮播 / 表单增强（22 个） | 源码已抓，demo 待写 |
 | 4 | 整页模板与 Tailwind 组件集（5 个） | 源码已抓，demo 待写 |
 
 第 2~4 轮都是要 JS 初始化的库，每个得单独写一小段初始化代码 —— 不能套统一样板，
@@ -70,7 +70,7 @@ node    tools/smoke.js --round 1                # 投票台本身能不能用
 
 | 路径 | 是什么 |
 | --- | --- |
-| `catalog.json` | 源清单：81 个仓库，id / 类别 / 许可 / 预览方式 |
+| `catalog.json` | 源清单：80 个仓库，id / 类别 / 许可 / 预览方式 |
 | `tools/verify-catalog.py` | 校验每个仓库真的存在（走 git 协议，不吃 GitHub API 限额） |
 | `tools/fetch.py` | 浅克隆 + 镜像兜底 + 剪裁（去 .git / node_modules / 大图 / 视频 / 大字体）+ 许可识别；`--relint` 只重跑许可识别 |
 | `tools/gen-demos.py` | 生成统一样板 demo（控制变量的核心：同一份 markup，只换库） |
@@ -85,6 +85,8 @@ node    tools/smoke.js --round 1                # 投票台本身能不能用
 | `demos/<id>.html` | 生成出来的统一样板 |
 | `out/votes-r*.jsonl` | 投票日志 |
 | `docs/统计-r*.md` | 给人看的结论 |
+| `docs/许可清单.md` | 哪些能直接商用（脚本生成） |
+| `docs/未收录与许可坑.md` | 查过但没收、或收录了但许可有坑的库 |
 
 ## 推到 GitHub
 

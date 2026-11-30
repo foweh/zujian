@@ -1,5 +1,0 @@
-{
-  "extends": [
-    "@tsparticles/tsconfig/dist/typedoc.json"
-  ]
-}

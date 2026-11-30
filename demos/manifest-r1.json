@@ -333,7 +333,7 @@
    "repo": "IanLunn/Hover",
    "category": "button",
    "categoryName": "按钮与 hover 特效",
-   "license": "unknown",
+   "license": "custom-noncommercial",
    "licenseClass": "unknown",
    "note": "经典 hover 效果集",
    "commit": "eb8629df13850d78bbcccd4fed68d231aec0c535",
