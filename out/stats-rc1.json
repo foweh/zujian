@@ -1,0 +1,296 @@
+{
+ "round": "c1",
+ "generated_at": "2026-11-30T23:08:00",
+ "total": 30,
+ "voted": 30,
+ "like": [
+  "bpmfhuninn",
+  "bpmfiansui",
+  "bpmfzihikaistd",
+  "chirongoroundtc",
+  "chironsunghk",
+  "iansui",
+  "liujianmaocao",
+  "smiley-sans",
+  "zcoolkuaile",
+  "zcoolqingkehuangyou",
+  "zcoolxiaowei",
+  "zhimangxing",
+  "zpix"
+ ],
+ "dislike": [
+  "chironheihk",
+  "glow-sans",
+  "huninn",
+  "i-ming",
+  "longcang",
+  "lxgwmarkergothic",
+  "lxgwneoxihei",
+  "lxgwwenkai",
+  "lxgwwenkaimonotc",
+  "lxgwwenkaitc",
+  "mashanzheng",
+  "notosanshk",
+  "notosanssc",
+  "notosanstc",
+  "notoserifhk",
+  "notoserifsc",
+  "notoseriftc"
+ ],
+ "skip": [],
+ "unvoted": [],
+ "net": -13.333333333333334,
+ "fast_votes": [],
+ "by_category": {
+  "cjk": {
+   "like": 13,
+   "dislike": 17,
+   "skip": 0,
+   "total": 30
+  }
+ },
+ "by_license": {
+  "OFL": {
+   "like": 11,
+   "dislike": 12,
+   "skip": 0,
+   "total": 23
+  },
+  "MIT": {
+   "like": 0,
+   "dislike": 1,
+   "skip": 0,
+   "total": 1
+  },
+  "IPA-1.0-like": {
+   "like": 0,
+   "dislike": 1,
+   "skip": 0,
+   "total": 1
+  },
+  "OFL-1.1": {
+   "like": 1,
+   "dislike": 3,
+   "skip": 0,
+   "total": 4
+  },
+  "unknown": {
+   "like": 1,
+   "dislike": 0,
+   "skip": 0,
+   "total": 1
+  }
+ },
+ "items": {
+  "bpmfhuninn": {
+   "vote": "like",
+   "ms": 15798,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfiansui": {
+   "vote": "like",
+   "ms": 2674,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bpmfzihikaistd": {
+   "vote": "like",
+   "ms": 1971,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "chirongoroundtc": {
+   "vote": "like",
+   "ms": 2294,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "chironheihk": {
+   "vote": "dislike",
+   "ms": 4061,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "chironsunghk": {
+   "vote": "like",
+   "ms": 2145,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "glow-sans": {
+   "vote": "dislike",
+   "ms": 2322,
+   "category": "cjk",
+   "license": "MIT",
+   "repo": "google/fonts"
+  },
+  "huninn": {
+   "vote": "dislike",
+   "ms": 857,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "i-ming": {
+   "vote": "dislike",
+   "ms": 1371,
+   "category": "cjk",
+   "license": "IPA-1.0-like",
+   "repo": "google/fonts"
+  },
+  "iansui": {
+   "vote": "like",
+   "ms": 1420,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "liujianmaocao": {
+   "vote": "like",
+   "ms": 1582,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "longcang": {
+   "vote": "dislike",
+   "ms": 1302,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "lxgwmarkergothic": {
+   "vote": "dislike",
+   "ms": 952,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "lxgwneoxihei": {
+   "vote": "dislike",
+   "ms": 856,
+   "category": "cjk",
+   "license": "OFL-1.1",
+   "repo": "google/fonts"
+  },
+  "lxgwwenkai": {
+   "vote": "dislike",
+   "ms": 1905,
+   "category": "cjk",
+   "license": "OFL-1.1",
+   "repo": "google/fonts"
+  },
+  "lxgwwenkaimonotc": {
+   "vote": "dislike",
+   "ms": 922,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "lxgwwenkaitc": {
+   "vote": "dislike",
+   "ms": 923,
+   "category": "cjk",
+   "license": "OFL-1.1",
+   "repo": "google/fonts"
+  },
+  "mashanzheng": {
+   "vote": "dislike",
+   "ms": 1341,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "notosanshk": {
+   "vote": "dislike",
+   "ms": 1464,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "notosanssc": {
+   "vote": "dislike",
+   "ms": 1265,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "notosanstc": {
+   "vote": "dislike",
+   "ms": 1002,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "notoserifhk": {
+   "vote": "dislike",
+   "ms": 851,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "notoserifsc": {
+   "vote": "dislike",
+   "ms": 1041,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "notoseriftc": {
+   "vote": "dislike",
+   "ms": 787,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "smiley-sans": {
+   "vote": "like",
+   "ms": 1043,
+   "category": "cjk",
+   "license": "OFL-1.1",
+   "repo": "google/fonts"
+  },
+  "zcoolkuaile": {
+   "vote": "like",
+   "ms": 870,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "zcoolqingkehuangyou": {
+   "vote": "like",
+   "ms": 1006,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "zcoolxiaowei": {
+   "vote": "like",
+   "ms": 934,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "zhimangxing": {
+   "vote": "like",
+   "ms": 1022,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "zpix": {
+   "vote": "like",
+   "ms": 1124,
+   "category": "cjk",
+   "license": "unknown",
+   "repo": "google/fonts"
+  }
+ }
+}

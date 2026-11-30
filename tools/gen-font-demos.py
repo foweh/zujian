@@ -111,6 +111,8 @@ def main():
                     help='用中文字体专用样本（笔画转折、密部件、标点、常用字连排）')
     ap.add_argument('--cjk-only', action='store_true',
                     help='只处理 script=cjk 的字体')
+    ap.add_argument('--latin-only', action='store_true',
+                    help='只处理 script!=cjk 的字体（拉丁轮不该混进中文字体）')
     args = ap.parse_args()
 
     if not os.path.isfile(MAN):
@@ -119,6 +121,8 @@ def main():
     ok = {k: v for k, v in items.items() if v.get('status') == 'ok'}
     if args.cjk_only:
         ok = {k: v for k, v in ok.items() if v.get('script') == 'cjk'}
+    if args.latin_only:
+        ok = {k: v for k, v in ok.items() if v.get('script') != 'cjk'}
     if args.only:
         want = {x.strip() for x in args.only.split(',') if x.strip()}
         ok = {k: v for k, v in ok.items() if k in want}

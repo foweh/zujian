@@ -1,0 +1,1620 @@
+{
+ "round": "f1",
+ "generated_at": "2026-11-30T23:08:00",
+ "total": 197,
+ "voted": 197,
+ "like": [
+  "abrilfatface",
+  "aladin",
+  "allura",
+  "amaticsc",
+  "anton",
+  "architectsdaughter",
+  "archivoblack",
+  "arizonia",
+  "audiowide",
+  "badscript",
+  "baloo2",
+  "bebasneue",
+  "berkshireswash",
+  "bevan",
+  "bigshotone",
+  "boogaloo",
+  "bowlbyone",
+  "bubblegumsans",
+  "bungee",
+  "bungeeinline",
+  "bungeeshade",
+  "cabinsketch",
+  "caesardressing",
+  "caveat",
+  "caveatbrush",
+  "chelaone",
+  "cherrybombone",
+  "chicle",
+  "cinzel",
+  "cinzeldecorative",
+  "concertone",
+  "cookie",
+  "courgette",
+  "creepster",
+  "cutefont",
+  "damion",
+  "dancingscript",
+  "devonshire",
+  "dmsans",
+  "dmserifdisplay",
+  "domine",
+  "dynalight",
+  "eaglelake",
+  "eater",
+  "ephesis",
+  "euphoriascript",
+  "ewert",
+  "explora",
+  "fingerpaint",
+  "fjallaone",
+  "flamenco",
+  "fraunces",
+  "freckleface",
+  "frederickathegreat",
+  "frijole",
+  "fugazone",
+  "gabriela",
+  "galada",
+  "geostar",
+  "geostarfill",
+  "germaniaone",
+  "girassol",
+  "gloriahallelujah",
+  "gluten",
+  "gochihand",
+  "grapenuts",
+  "greatvibes",
+  "hennypenny",
+  "homemadeapple",
+  "honk",
+  "huninn",
+  "ibmplexsans",
+  "ibmplexserif",
+  "indieflower",
+  "inter",
+  "jacquard24",
+  "jetbrainsmono",
+  "jockeyone",
+  "josefinsans",
+  "jost",
+  "justmeagaindownhere",
+  "kalam",
+  "karla",
+  "kaushanscript",
+  "kellyslab",
+  "kronaone",
+  "lacquer",
+  "librebaskerville",
+  "literata",
+  "liujianmaocao",
+  "lobster",
+  "lobstertwo",
+  "longcang",
+  "lxgwwenkaitc",
+  "martianmono",
+  "mashanzheng",
+  "metalmania",
+  "nabla",
+  "nanumpenscript",
+  "nosifer",
+  "orbitron",
+  "oswald",
+  "outfit",
+  "pacifico",
+  "patrickhand",
+  "paytoneone",
+  "pirataone",
+  "plaster",
+  "reeniebeanie",
+  "rubikmonoone",
+  "russoone",
+  "sacramento",
+  "shadowsintolight",
+  "shrikhand",
+  "silkscreen",
+  "sourcesans3",
+  "spacemono",
+  "specialelite",
+  "staatliches",
+  "teko",
+  "ultra",
+  "vampiroone",
+  "yatraone",
+  "yesevaone",
+  "zcoolkuaile",
+  "zcoolqingkehuangyou",
+  "zcoolxiaowei",
+  "zhimangxing"
+ ],
+ "dislike": [
+  "alfaslabone",
+  "amethysta",
+  "anonymouspro",
+  "antonio",
+  "anybody",
+  "archivo",
+  "archivonarrow",
+  "bangers",
+  "barlowcondensed",
+  "bitter",
+  "bricolagegrotesque",
+  "bungeeoutline",
+  "cardo",
+  "carterone",
+  "chango",
+  "chironheihk",
+  "climatecrisis",
+  "comicneue",
+  "cormorantgaramond",
+  "cousine",
+  "crimsonpro",
+  "crimsontext",
+  "dmmono",
+  "ebgaramond",
+  "fascinate",
+  "felipa",
+  "figtree",
+  "firacode",
+  "fragmentmono",
+  "gaegu",
+  "galindo",
+  "geistmono",
+  "gelasio",
+  "goblinone",
+  "gorditas",
+  "graduate",
+  "grandstander",
+  "gravitasone",
+  "ibmplexmono",
+  "lato",
+  "lexend",
+  "librebarcode39",
+  "limelight",
+  "lora",
+  "manrope",
+  "merriweather",
+  "monofett",
+  "monoton",
+  "mulish",
+  "newsreader",
+  "notosans",
+  "notosanssc",
+  "notoserif",
+  "notoserifsc",
+  "nunito",
+  "nunitosans",
+  "opensans",
+  "petrona",
+  "playfairdisplay",
+  "plusjakartasans",
+  "publicsans",
+  "rubik",
+  "sixcaps",
+  "sourceserif4",
+  "spacegrotesk",
+  "spectral",
+  "unicaone",
+  "vidaloka",
+  "worksans"
+ ],
+ "skip": [],
+ "unvoted": [],
+ "net": 29.949238578680202,
+ "fast_votes": [],
+ "by_category": {
+  "latin": {
+   "like": 119,
+   "dislike": 66,
+   "skip": 0,
+   "total": 185
+  },
+  "cjk": {
+   "like": 9,
+   "dislike": 3,
+   "skip": 0,
+   "total": 12
+  }
+ },
+ "by_license": {
+  "OFL": {
+   "like": 125,
+   "dislike": 69,
+   "skip": 0,
+   "total": 194
+  },
+  "APACHE2": {
+   "like": 3,
+   "dislike": 0,
+   "skip": 0,
+   "total": 3
+  }
+ },
+ "items": {
+  "abrilfatface": {
+   "vote": "like",
+   "ms": 7400,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "aladin": {
+   "vote": "like",
+   "ms": 2278,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "alfaslabone": {
+   "vote": "dislike",
+   "ms": 2526,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "allura": {
+   "vote": "like",
+   "ms": 1618,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "amaticsc": {
+   "vote": "like",
+   "ms": 3437,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "amethysta": {
+   "vote": "dislike",
+   "ms": 2822,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "anonymouspro": {
+   "vote": "dislike",
+   "ms": 2402,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "anton": {
+   "vote": "like",
+   "ms": 1595,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "antonio": {
+   "vote": "dislike",
+   "ms": 3591,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "anybody": {
+   "vote": "dislike",
+   "ms": 1244,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "architectsdaughter": {
+   "vote": "like",
+   "ms": 4675,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "archivo": {
+   "vote": "dislike",
+   "ms": 2293,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "archivoblack": {
+   "vote": "like",
+   "ms": 1694,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "archivonarrow": {
+   "vote": "dislike",
+   "ms": 4527,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "arizonia": {
+   "vote": "like",
+   "ms": 1155,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "audiowide": {
+   "vote": "like",
+   "ms": 1841,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "badscript": {
+   "vote": "like",
+   "ms": 2411,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "baloo2": {
+   "vote": "like",
+   "ms": 1408,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bangers": {
+   "vote": "dislike",
+   "ms": 2975,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "barlowcondensed": {
+   "vote": "dislike",
+   "ms": 1437,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bebasneue": {
+   "vote": "like",
+   "ms": 1852,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "berkshireswash": {
+   "vote": "like",
+   "ms": 1085,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bevan": {
+   "vote": "like",
+   "ms": 1183,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bigshotone": {
+   "vote": "like",
+   "ms": 1063,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bitter": {
+   "vote": "dislike",
+   "ms": 2593,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "boogaloo": {
+   "vote": "like",
+   "ms": 1407,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bowlbyone": {
+   "vote": "like",
+   "ms": 1372,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bricolagegrotesque": {
+   "vote": "dislike",
+   "ms": 3687,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bubblegumsans": {
+   "vote": "like",
+   "ms": 1385,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bungee": {
+   "vote": "like",
+   "ms": 1070,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bungeeinline": {
+   "vote": "like",
+   "ms": 1273,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bungeeoutline": {
+   "vote": "dislike",
+   "ms": 2224,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "bungeeshade": {
+   "vote": "like",
+   "ms": 1388,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "cabinsketch": {
+   "vote": "like",
+   "ms": 2044,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "caesardressing": {
+   "vote": "like",
+   "ms": 2113,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "cardo": {
+   "vote": "dislike",
+   "ms": 1484,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "carterone": {
+   "vote": "dislike",
+   "ms": 2524,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "caveat": {
+   "vote": "like",
+   "ms": 1431,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "caveatbrush": {
+   "vote": "like",
+   "ms": 1250,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "chango": {
+   "vote": "dislike",
+   "ms": 1361,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "chelaone": {
+   "vote": "like",
+   "ms": 2223,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "cherrybombone": {
+   "vote": "like",
+   "ms": 2811,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "chicle": {
+   "vote": "like",
+   "ms": 3921,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "chironheihk": {
+   "vote": "dislike",
+   "ms": 4331,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "cinzel": {
+   "vote": "like",
+   "ms": 5218,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "cinzeldecorative": {
+   "vote": "like",
+   "ms": 2433,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "climatecrisis": {
+   "vote": "dislike",
+   "ms": 1859,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "comicneue": {
+   "vote": "dislike",
+   "ms": 1655,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "concertone": {
+   "vote": "like",
+   "ms": 1439,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "cookie": {
+   "vote": "like",
+   "ms": 937,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "cormorantgaramond": {
+   "vote": "dislike",
+   "ms": 2863,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "courgette": {
+   "vote": "like",
+   "ms": 1557,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "cousine": {
+   "vote": "dislike",
+   "ms": 1628,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "creepster": {
+   "vote": "like",
+   "ms": 1099,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "crimsonpro": {
+   "vote": "dislike",
+   "ms": 1496,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "crimsontext": {
+   "vote": "dislike",
+   "ms": 1155,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "cutefont": {
+   "vote": "like",
+   "ms": 2044,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "damion": {
+   "vote": "like",
+   "ms": 1140,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "dancingscript": {
+   "vote": "like",
+   "ms": 1004,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "devonshire": {
+   "vote": "like",
+   "ms": 952,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "dmmono": {
+   "vote": "dislike",
+   "ms": 1340,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "dmsans": {
+   "vote": "like",
+   "ms": 1124,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "dmserifdisplay": {
+   "vote": "like",
+   "ms": 1076,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "domine": {
+   "vote": "like",
+   "ms": 1317,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "dynalight": {
+   "vote": "like",
+   "ms": 1521,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "eaglelake": {
+   "vote": "like",
+   "ms": 1348,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "eater": {
+   "vote": "like",
+   "ms": 1804,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "ebgaramond": {
+   "vote": "dislike",
+   "ms": 1303,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "ephesis": {
+   "vote": "like",
+   "ms": 1881,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "euphoriascript": {
+   "vote": "like",
+   "ms": 1027,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "ewert": {
+   "vote": "like",
+   "ms": 1163,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "explora": {
+   "vote": "like",
+   "ms": 941,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "fascinate": {
+   "vote": "dislike",
+   "ms": 1462,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "felipa": {
+   "vote": "dislike",
+   "ms": 1879,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "figtree": {
+   "vote": "dislike",
+   "ms": 1399,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "fingerpaint": {
+   "vote": "like",
+   "ms": 1417,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "firacode": {
+   "vote": "dislike",
+   "ms": 1333,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "fjallaone": {
+   "vote": "like",
+   "ms": 1115,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "flamenco": {
+   "vote": "like",
+   "ms": 1919,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "fragmentmono": {
+   "vote": "dislike",
+   "ms": 2104,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "fraunces": {
+   "vote": "like",
+   "ms": 900,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "freckleface": {
+   "vote": "like",
+   "ms": 1152,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "frederickathegreat": {
+   "vote": "like",
+   "ms": 1019,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "frijole": {
+   "vote": "like",
+   "ms": 1798,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "fugazone": {
+   "vote": "like",
+   "ms": 1376,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "gabriela": {
+   "vote": "like",
+   "ms": 983,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "gaegu": {
+   "vote": "dislike",
+   "ms": 1699,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "galada": {
+   "vote": "like",
+   "ms": 1034,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "galindo": {
+   "vote": "dislike",
+   "ms": 1242,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "geistmono": {
+   "vote": "dislike",
+   "ms": 1242,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "gelasio": {
+   "vote": "dislike",
+   "ms": 1062,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "geostar": {
+   "vote": "like",
+   "ms": 2840,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "geostarfill": {
+   "vote": "like",
+   "ms": 1069,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "germaniaone": {
+   "vote": "like",
+   "ms": 1002,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "girassol": {
+   "vote": "like",
+   "ms": 773,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "gloriahallelujah": {
+   "vote": "like",
+   "ms": 1586,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "gluten": {
+   "vote": "like",
+   "ms": 801,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "goblinone": {
+   "vote": "dislike",
+   "ms": 1867,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "gochihand": {
+   "vote": "like",
+   "ms": 1303,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "gorditas": {
+   "vote": "dislike",
+   "ms": 1405,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "graduate": {
+   "vote": "dislike",
+   "ms": 1005,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "grandstander": {
+   "vote": "dislike",
+   "ms": 1072,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "grapenuts": {
+   "vote": "like",
+   "ms": 2282,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "gravitasone": {
+   "vote": "dislike",
+   "ms": 1440,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "greatvibes": {
+   "vote": "like",
+   "ms": 904,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "hennypenny": {
+   "vote": "like",
+   "ms": 1000,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "homemadeapple": {
+   "vote": "like",
+   "ms": 980,
+   "category": "latin",
+   "license": "APACHE2",
+   "repo": "google/fonts"
+  },
+  "honk": {
+   "vote": "like",
+   "ms": 1204,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "huninn": {
+   "vote": "like",
+   "ms": 3214,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "ibmplexmono": {
+   "vote": "dislike",
+   "ms": 2059,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "ibmplexsans": {
+   "vote": "like",
+   "ms": 1010,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "ibmplexserif": {
+   "vote": "like",
+   "ms": 975,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "indieflower": {
+   "vote": "like",
+   "ms": 1009,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "inter": {
+   "vote": "like",
+   "ms": 823,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "jacquard24": {
+   "vote": "like",
+   "ms": 904,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "jetbrainsmono": {
+   "vote": "like",
+   "ms": 1415,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "jockeyone": {
+   "vote": "like",
+   "ms": 1079,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "josefinsans": {
+   "vote": "like",
+   "ms": 809,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "jost": {
+   "vote": "like",
+   "ms": 792,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "justmeagaindownhere": {
+   "vote": "like",
+   "ms": 1032,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "kalam": {
+   "vote": "like",
+   "ms": 1006,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "karla": {
+   "vote": "like",
+   "ms": 770,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "kaushanscript": {
+   "vote": "like",
+   "ms": 733,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "kellyslab": {
+   "vote": "like",
+   "ms": 808,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "kronaone": {
+   "vote": "like",
+   "ms": 1067,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "lacquer": {
+   "vote": "like",
+   "ms": 850,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "lato": {
+   "vote": "dislike",
+   "ms": 1454,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "lexend": {
+   "vote": "dislike",
+   "ms": 739,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "librebarcode39": {
+   "vote": "dislike",
+   "ms": 61681,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "librebaskerville": {
+   "vote": "like",
+   "ms": 2114,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "limelight": {
+   "vote": "dislike",
+   "ms": 1379,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "literata": {
+   "vote": "like",
+   "ms": 924,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "liujianmaocao": {
+   "vote": "like",
+   "ms": 1141,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "lobster": {
+   "vote": "like",
+   "ms": 1480,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "lobstertwo": {
+   "vote": "like",
+   "ms": 1079,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "longcang": {
+   "vote": "like",
+   "ms": 1925,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "lora": {
+   "vote": "dislike",
+   "ms": 1639,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "lxgwwenkaitc": {
+   "vote": "like",
+   "ms": 2745,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "manrope": {
+   "vote": "dislike",
+   "ms": 1529,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "martianmono": {
+   "vote": "like",
+   "ms": 2151,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "mashanzheng": {
+   "vote": "like",
+   "ms": 1789,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "merriweather": {
+   "vote": "dislike",
+   "ms": 1565,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "metalmania": {
+   "vote": "like",
+   "ms": 2578,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "monofett": {
+   "vote": "dislike",
+   "ms": 1335,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "monoton": {
+   "vote": "dislike",
+   "ms": 1390,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "mulish": {
+   "vote": "dislike",
+   "ms": 1797,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "nabla": {
+   "vote": "like",
+   "ms": 1469,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "nanumpenscript": {
+   "vote": "like",
+   "ms": 1242,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "newsreader": {
+   "vote": "dislike",
+   "ms": 2877,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "nosifer": {
+   "vote": "like",
+   "ms": 1865,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "notosans": {
+   "vote": "dislike",
+   "ms": 1259,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "notosanssc": {
+   "vote": "dislike",
+   "ms": 1034,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "notoserif": {
+   "vote": "dislike",
+   "ms": 814,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "notoserifsc": {
+   "vote": "dislike",
+   "ms": 981,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "nunito": {
+   "vote": "dislike",
+   "ms": 746,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "nunitosans": {
+   "vote": "dislike",
+   "ms": 787,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "opensans": {
+   "vote": "dislike",
+   "ms": 809,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "orbitron": {
+   "vote": "like",
+   "ms": 1955,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "oswald": {
+   "vote": "like",
+   "ms": 1130,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "outfit": {
+   "vote": "like",
+   "ms": 1150,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "pacifico": {
+   "vote": "like",
+   "ms": 1260,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "patrickhand": {
+   "vote": "like",
+   "ms": 1559,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "paytoneone": {
+   "vote": "like",
+   "ms": 1003,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "petrona": {
+   "vote": "dislike",
+   "ms": 29103,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "pirataone": {
+   "vote": "like",
+   "ms": 1257,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "plaster": {
+   "vote": "like",
+   "ms": 905,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "playfairdisplay": {
+   "vote": "dislike",
+   "ms": 1791,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "plusjakartasans": {
+   "vote": "dislike",
+   "ms": 1199,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "publicsans": {
+   "vote": "dislike",
+   "ms": 1168,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "reeniebeanie": {
+   "vote": "like",
+   "ms": 1654,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "rubik": {
+   "vote": "dislike",
+   "ms": 1249,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "rubikmonoone": {
+   "vote": "like",
+   "ms": 2262,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "russoone": {
+   "vote": "like",
+   "ms": 1025,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "sacramento": {
+   "vote": "like",
+   "ms": 1182,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "shadowsintolight": {
+   "vote": "like",
+   "ms": 1029,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "shrikhand": {
+   "vote": "like",
+   "ms": 908,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "silkscreen": {
+   "vote": "like",
+   "ms": 1023,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "sixcaps": {
+   "vote": "dislike",
+   "ms": 4311,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "sourcesans3": {
+   "vote": "like",
+   "ms": 1415,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "sourceserif4": {
+   "vote": "dislike",
+   "ms": 1888,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "spacegrotesk": {
+   "vote": "dislike",
+   "ms": 899,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "spacemono": {
+   "vote": "like",
+   "ms": 4354,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "specialelite": {
+   "vote": "like",
+   "ms": 1294,
+   "category": "latin",
+   "license": "APACHE2",
+   "repo": "google/fonts"
+  },
+  "spectral": {
+   "vote": "dislike",
+   "ms": 1296,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "staatliches": {
+   "vote": "like",
+   "ms": 1506,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "teko": {
+   "vote": "like",
+   "ms": 1085,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "ultra": {
+   "vote": "like",
+   "ms": 1167,
+   "category": "latin",
+   "license": "APACHE2",
+   "repo": "google/fonts"
+  },
+  "unicaone": {
+   "vote": "dislike",
+   "ms": 1830,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "vampiroone": {
+   "vote": "like",
+   "ms": 1148,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "vidaloka": {
+   "vote": "dislike",
+   "ms": 1191,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "worksans": {
+   "vote": "dislike",
+   "ms": 1341,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "yatraone": {
+   "vote": "like",
+   "ms": 953,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "yesevaone": {
+   "vote": "like",
+   "ms": 953,
+   "category": "latin",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "zcoolkuaile": {
+   "vote": "like",
+   "ms": 1799,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "zcoolqingkehuangyou": {
+   "vote": "like",
+   "ms": 1744,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "zcoolxiaowei": {
+   "vote": "like",
+   "ms": 1289,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  },
+  "zhimangxing": {
+   "vote": "like",
+   "ms": 1062,
+   "category": "cjk",
+   "license": "OFL",
+   "repo": "google/fonts"
+  }
+ }
+}

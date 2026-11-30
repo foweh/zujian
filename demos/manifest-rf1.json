@@ -10,10 +10,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Abril Fatface 字体，粗体设计风格 · #字体设计 #粗体风格 #Abril Fatfac（Abril Fatface 字体，粗体设计风格 · #字体设计 #粗体风格 #Abril Fatfac（Abril Fatface · TypeTogether））",
+   "note": "Abril Fatface 字体，粗体设计风格 · #字体设计 #粗体风格 #Abril Fatfac（Abril Fatface · TypeTogether）",
    "commit": "",
    "preview": "font",
-   "origin": "abrilfatface"
+   "origin": "abrilfatface",
+   "baseNote": "Abril Fatface · TypeTogether"
   },
   {
    "id": "aladin",
@@ -24,10 +25,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Aladin字体，Sudtipos设计，现代感Display字体 · #Aladin字体 #Sudtipos设计 #现代Display字体（Aladin字体，Sudtipos设计，现代感Display字体 · #Aladin字体 #Sudtipos设计 #现代Display字体（Aladin · Sudtipos））",
+   "note": "Aladin字体，Sudtipos设计，现代感Display字体 · #Aladin字体 #Sudtipos设计 #现代Display字体（Aladin · Sudtipos）",
    "commit": "",
    "preview": "font",
-   "origin": "aladin"
+   "origin": "aladin",
+   "baseNote": "Aladin · Sudtipos"
   },
   {
    "id": "alfaslabone",
@@ -38,10 +40,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Alfa Slab One字体，现代简约风格 · #字体设计 #现代风格 #简约设计（Alfa Slab One字体，现代简约风格 · #字体设计 #现代风格 #简约设计（Alfa Slab One · JM Solé））",
+   "note": "Alfa Slab One字体，现代简约风格 · #字体设计 #现代风格 #简约设计（Alfa Slab One · JM Solé）",
    "commit": "",
    "preview": "font",
-   "origin": "alfaslabone"
+   "origin": "alfaslabone",
+   "baseNote": "Alfa Slab One · JM Solé"
   },
   {
    "id": "allura",
@@ -52,10 +55,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体Allura · #手写字体 #字体设计 #Allura（手写风格字体Allura · #手写字体 #字体设计 #Allura（Allura · Robert Leuschke））",
+   "note": "手写风格字体Allura · #手写字体 #字体设计 #Allura（Allura · Robert Leuschke）",
    "commit": "",
    "preview": "font",
-   "origin": "allura"
+   "origin": "allura",
+   "baseNote": "Allura · Robert Leuschke"
   },
   {
    "id": "amaticsc",
@@ -66,10 +70,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体 Amatic SC · #手写字体 #Amatic SC #字体设计（手写风格字体 Amatic SC · #手写字体 #Amatic SC #字体设计（Amatic SC · Vernon Adams, Ben Nathan, Thomas Joc））",
+   "note": "手写风格字体 Amatic SC · #手写字体 #Amatic SC #字体设计（Amatic SC · Vernon Adams, Ben Nathan, Thomas Joc）",
    "commit": "",
    "preview": "font",
-   "origin": "amaticsc"
+   "origin": "amaticsc",
+   "baseNote": "Amatic SC · Vernon Adams, Ben Nathan, Thomas Joc"
   },
   {
    "id": "amethysta",
@@ -80,10 +85,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Amethysta serif字体 · #字体设计 #SERIF风格 #Cyreal设计（Amethysta serif字体 · #字体设计 #SERIF风格 #Cyreal设计（Amethysta · Cyreal））",
+   "note": "Amethysta serif字体 · #字体设计 #SERIF风格 #Cyreal设计（Amethysta · Cyreal）",
    "commit": "",
    "preview": "font",
-   "origin": "amethysta"
+   "origin": "amethysta",
+   "baseNote": "Amethysta · Cyreal"
   },
   {
    "id": "anonymouspro",
@@ -94,10 +100,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "匿名字体，等宽设计风格 · #等宽字体 #匿名字体 #Mark Simonso（匿名字体，等宽设计风格 · #等宽字体 #匿名字体 #Mark Simonso（Anonymous Pro · Mark Simonson））",
+   "note": "匿名字体，等宽设计风格 · #等宽字体 #匿名字体 #Mark Simonso（Anonymous Pro · Mark Simonson）",
    "commit": "",
    "preview": "font",
-   "origin": "anonymouspro"
+   "origin": "anonymouspro",
+   "baseNote": "Anonymous Pro · Mark Simonson"
   },
   {
    "id": "anton",
@@ -108,10 +115,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Anton字体，现代设计风格 · #Anton字体 #现代设计 #Vernon Adams（Anton字体，现代设计风格 · #Anton字体 #现代设计 #Vernon Adams（Anton · Vernon Adams））",
+   "note": "Anton字体，现代设计风格 · #Anton字体 #现代设计 #Vernon Adams（Anton · Vernon Adams）",
    "commit": "",
    "preview": "font",
-   "origin": "anton"
+   "origin": "anton",
+   "baseNote": "Anton · Vernon Adams"
   },
   {
    "id": "antonio",
@@ -122,10 +130,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Antonio字体DISPLAY风格 · #字体设计 #显示字体 #Vernon Adams（Antonio字体DISPLAY风格 · #字体设计 #显示字体 #Vernon Adams（Antonio · Vernon Adams））",
+   "note": "Antonio字体DISPLAY风格 · #字体设计 #显示字体 #Vernon Adams（Antonio · Vernon Adams）",
    "commit": "",
    "preview": "font",
-   "origin": "antonio"
+   "origin": "antonio",
+   "baseNote": "Antonio · Vernon Adams"
   },
   {
    "id": "anybody",
@@ -136,10 +145,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Anybody字体，现代SANS风格 · #字体设计 #现代风格 #SANS_SERIF（Anybody字体，现代SANS风格 · #字体设计 #现代风格 #SANS_SERIF（Anybody · Tyler Finck））",
+   "note": "Anybody字体，现代SANS风格 · #字体设计 #现代风格 #SANS_SERIF（Anybody · Tyler Finck）",
    "commit": "",
    "preview": "font",
-   "origin": "anybody"
+   "origin": "anybody",
+   "baseNote": "Anybody · Tyler Finck"
   },
   {
    "id": "architectsdaughter",
@@ -150,10 +160,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体，设计师Kimberly Geswein设计 · #字体设计 #手写风格 #Kimberly Ges（手写风格字体，设计师Kimberly Geswein设计 · #字体设计 #手写风格 #Kimberly Ges（Architects Daughter · Kimberly Geswein））",
+   "note": "手写风格字体，设计师Kimberly Geswein设计 · #字体设计 #手写风格 #Kimberly Ges（Architects Daughter · Kimberly Geswein）",
    "commit": "",
    "preview": "font",
-   "origin": "architectsdaughter"
+   "origin": "architectsdaughter",
+   "baseNote": "Architects Daughter · Kimberly Geswein"
   },
   {
    "id": "archivo",
@@ -164,10 +175,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "无衬线字体设计风格 · #字体设计 #无衬线字体 #设计风格（无衬线字体设计风格 · #字体设计 #无衬线字体 #设计风格（Archivo · Omnibus-Type））",
+   "note": "无衬线字体设计风格 · #字体设计 #无衬线字体 #设计风格（Archivo · Omnibus-Type）",
    "commit": "",
    "preview": "font",
-   "origin": "archivo"
+   "origin": "archivo",
+   "baseNote": "Archivo · Omnibus-Type"
   },
   {
    "id": "archivoblack",
@@ -178,10 +190,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "无衬线字体设计，现代风格 · #字体设计 #现代风格 #无衬线（无衬线字体设计，现代风格 · #字体设计 #现代风格 #无衬线（Archivo Black · Omnibus-Type））",
+   "note": "无衬线字体设计，现代风格 · #字体设计 #现代风格 #无衬线（Archivo Black · Omnibus-Type）",
    "commit": "",
    "preview": "font",
-   "origin": "archivoblack"
+   "origin": "archivoblack",
+   "baseNote": "Archivo Black · Omnibus-Type"
   },
   {
    "id": "archivonarrow",
@@ -192,10 +205,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "无衬线字体设计风格 · #字体设计 #无衬线字体 #字体风格（无衬线字体设计风格 · #字体设计 #无衬线字体 #字体风格（Archivo Narrow · Omnibus-Type））",
+   "note": "无衬线字体设计风格 · #字体设计 #无衬线字体 #字体风格（Archivo Narrow · Omnibus-Type）",
    "commit": "",
    "preview": "font",
-   "origin": "archivonarrow"
+   "origin": "archivonarrow",
+   "baseNote": "Archivo Narrow · Omnibus-Type"
   },
   {
    "id": "arizonia",
@@ -206,10 +220,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体Arizonia · #手写字体 #Arizonia #Robert Leusc（手写风格字体Arizonia · #手写字体 #Arizonia #Robert Leusc（Arizonia · Robert Leuschke））",
+   "note": "手写风格字体Arizonia · #手写字体 #Arizonia #Robert Leusc（Arizonia · Robert Leuschke）",
    "commit": "",
    "preview": "font",
-   "origin": "arizonia"
+   "origin": "arizonia",
+   "baseNote": "Arizonia · Robert Leuschke"
   },
   {
    "id": "audiowide",
@@ -220,10 +235,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Audiowide字体，现代艺术风格 · #字体设计 #现代艺术 #Audiowide（Audiowide字体，现代艺术风格 · #字体设计 #现代艺术 #Audiowide（Audiowide · Astigmatic））",
+   "note": "Audiowide字体，现代艺术风格 · #字体设计 #现代艺术 #Audiowide（Audiowide · Astigmatic）",
    "commit": "",
    "preview": "font",
-   "origin": "audiowide"
+   "origin": "audiowide",
+   "baseNote": "Audiowide · Astigmatic"
   },
   {
    "id": "badscript",
@@ -234,10 +250,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Bad Script手写字体 · #手写字体 #Bad Script #Gaslight（Bad Script手写字体 · #手写字体 #Bad Script #Gaslight（Bad Script · Gaslight））",
+   "note": "Bad Script手写字体 · #手写字体 #Bad Script #Gaslight（Bad Script · Gaslight）",
    "commit": "",
    "preview": "font",
-   "origin": "badscript"
+   "origin": "badscript",
+   "baseNote": "Bad Script · Gaslight"
   },
   {
    "id": "baloo2",
@@ -248,10 +265,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Baloo 2字体，Ek Type设计，现代感强显示字体 · #Baloo 2字体 #Ek Type设计 #现代显示字体（Baloo 2字体，Ek Type设计，现代感强显示字体 · #Baloo 2字体 #Ek Type设计 #现代显示字体（Baloo 2 · Ek Type））",
+   "note": "Baloo 2字体，Ek Type设计，现代感强显示字体 · #Baloo 2字体 #Ek Type设计 #现代显示字体（Baloo 2 · Ek Type）",
    "commit": "",
    "preview": "font",
-   "origin": "baloo2"
+   "origin": "baloo2",
+   "baseNote": "Baloo 2 · Ek Type"
   },
   {
    "id": "bangers",
@@ -262,10 +280,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Bangers字体，Vernon Adams设计，现代感显示字体 · #Bangers字体 #Vernon Adams #现代感显示字体（Bangers字体，Vernon Adams设计，现代感显示字体 · #Bangers字体 #Vernon Adams #现代感显示字体（Bangers · Vernon Adams））",
+   "note": "Bangers字体，Vernon Adams设计，现代感显示字体 · #Bangers字体 #Vernon Adams #现代感显示字体（Bangers · Vernon Adams）",
    "commit": "",
    "preview": "font",
-   "origin": "bangers"
+   "origin": "bangers",
+   "baseNote": "Bangers · Vernon Adams"
   },
   {
    "id": "barlowcondensed",
@@ -276,10 +295,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "简洁无衬线字体，设计师Jeremy Tribby设计 · #Barlow Conde #SANS_SERIF #Jeremy Tribb（简洁无衬线字体，设计师Jeremy Tribby设计 · #Barlow Conde #SANS_SERIF #Jeremy Tribb（Barlow Condensed · Jeremy Tribby））",
+   "note": "简洁无衬线字体，设计师Jeremy Tribby设计 · #Barlow Conde #SANS_SERIF #Jeremy Tribb（Barlow Condensed · Jeremy Tribby）",
    "commit": "",
    "preview": "font",
-   "origin": "barlowcondensed"
+   "origin": "barlowcondensed",
+   "baseNote": "Barlow Condensed · Jeremy Tribby"
   },
   {
    "id": "bebasneue",
@@ -290,10 +310,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Bebas Neue字体，现代设计风格 · #字体设计 #现代风格 #Bebas Neue（Bebas Neue字体，现代设计风格 · #字体设计 #现代风格 #Bebas Neue（Bebas Neue · Ryoichi Tsunekawa））",
+   "note": "Bebas Neue字体，现代设计风格 · #字体设计 #现代风格 #Bebas Neue（Bebas Neue · Ryoichi Tsunekawa）",
    "commit": "",
    "preview": "font",
-   "origin": "bebasneue"
+   "origin": "bebasneue",
+   "baseNote": "Bebas Neue · Ryoichi Tsunekawa"
   },
   {
    "id": "berkshireswash",
@@ -304,10 +325,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体 Berkshire Swash · #手写字体 #Berkshire Sw #Astigmatic（手写风格字体 Berkshire Swash · #手写字体 #Berkshire Sw #Astigmatic（Berkshire Swash · Astigmatic））",
+   "note": "手写风格字体 Berkshire Swash · #手写字体 #Berkshire Sw #Astigmatic（Berkshire Swash · Astigmatic）",
    "commit": "",
    "preview": "font",
-   "origin": "berkshireswash"
+   "origin": "berkshireswash",
+   "baseNote": "Berkshire Swash · Astigmatic"
   },
   {
    "id": "bevan",
@@ -318,10 +340,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Bevan serif字体设计 · #Bevan字体 #SERIF风格 #Vernon Adams（Bevan serif字体设计 · #Bevan字体 #SERIF风格 #Vernon Adams（Bevan · Vernon Adams））",
+   "note": "Bevan serif字体设计 · #Bevan字体 #SERIF风格 #Vernon Adams（Bevan · Vernon Adams）",
    "commit": "",
    "preview": "font",
-   "origin": "bevan"
+   "origin": "bevan",
+   "baseNote": "Bevan · Vernon Adams"
   },
   {
    "id": "bigshotone",
@@ -332,10 +355,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Bigshot One字体，现代设计风格 · #字体设计 #现代风格 #Gesine Todt（Bigshot One字体，现代设计风格 · #字体设计 #现代风格 #Gesine Todt（Bigshot One · Gesine Todt））",
+   "note": "Bigshot One字体，现代设计风格 · #字体设计 #现代风格 #Gesine Todt（Bigshot One · Gesine Todt）",
    "commit": "",
    "preview": "font",
-   "origin": "bigshotone"
+   "origin": "bigshotone",
+   "baseNote": "Bigshot One · Gesine Todt"
   },
   {
    "id": "bitter",
@@ -346,10 +370,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Bitter衬线字体设计 · #Bitter字体 #衬线字体 #SolMatas设计（Bitter衬线字体设计 · #Bitter字体 #衬线字体 #SolMatas设计（Bitter · Sol Matas））",
+   "note": "Bitter衬线字体设计 · #Bitter字体 #衬线字体 #SolMatas设计（Bitter · Sol Matas）",
    "commit": "",
    "preview": "font",
-   "origin": "bitter"
+   "origin": "bitter",
+   "baseNote": "Bitter · Sol Matas"
   },
   {
    "id": "boogaloo",
@@ -360,10 +385,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Boogaloo字体设计，现代感强 · #Boogaloo字体 #现代设计 #John Vargas （Boogaloo字体设计，现代感强 · #Boogaloo字体 #现代设计 #John Vargas （Boogaloo · John Vargas Beltrán））",
+   "note": "Boogaloo字体设计，现代感强 · #Boogaloo字体 #现代设计 #John Vargas （Boogaloo · John Vargas Beltrán）",
    "commit": "",
    "preview": "font",
-   "origin": "boogaloo"
+   "origin": "boogaloo",
+   "baseNote": "Boogaloo · John Vargas Beltrán"
   },
   {
    "id": "bowlbyone",
@@ -374,10 +400,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Bowlby One字体，现代设计风格 · #字体设计 #现代风格 #Vernon Adams（Bowlby One字体，现代设计风格 · #字体设计 #现代风格 #Vernon Adams（Bowlby One · Vernon Adams））",
+   "note": "Bowlby One字体，现代设计风格 · #字体设计 #现代风格 #Vernon Adams（Bowlby One · Vernon Adams）",
    "commit": "",
    "preview": "font",
-   "origin": "bowlbyone"
+   "origin": "bowlbyone",
+   "baseNote": "Bowlby One · Vernon Adams"
   },
   {
    "id": "bricolagegrotesque",
@@ -388,10 +415,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Bricolage Grotesque 无衬线字体设计 · #字体设计 #无衬线字体 #Mathieu Tria（Bricolage Grotesque 无衬线字体设计 · #字体设计 #无衬线字体 #Mathieu Tria（Bricolage Grotesque · Mathieu Triay））",
+   "note": "Bricolage Grotesque 无衬线字体设计 · #字体设计 #无衬线字体 #Mathieu Tria（Bricolage Grotesque · Mathieu Triay）",
    "commit": "",
    "preview": "font",
-   "origin": "bricolagegrotesque"
+   "origin": "bricolagegrotesque",
+   "baseNote": "Bricolage Grotesque · Mathieu Triay"
   },
   {
    "id": "bubblegumsans",
@@ -402,10 +430,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Bubblegum Sans字体，Sudtipos设计，可爱风格 · #字体设计 #可爱风格 #Sudtipos（Bubblegum Sans字体，Sudtipos设计，可爱风格 · #字体设计 #可爱风格 #Sudtipos（Bubblegum Sans · Sudtipos））",
+   "note": "Bubblegum Sans字体，Sudtipos设计，可爱风格 · #字体设计 #可爱风格 #Sudtipos（Bubblegum Sans · Sudtipos）",
    "commit": "",
    "preview": "font",
-   "origin": "bubblegumsans"
+   "origin": "bubblegumsans",
+   "baseNote": "Bubblegum Sans · Sudtipos"
   },
   {
    "id": "bungee",
@@ -416,10 +445,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Bungee字体，现代设计风格 · #字体设计 #现代风格 #David Jonath（Bungee字体，现代设计风格 · #字体设计 #现代风格 #David Jonath（Bungee · David Jonathan Ross））",
+   "note": "Bungee字体，现代设计风格 · #字体设计 #现代风格 #David Jonath（Bungee · David Jonathan Ross）",
    "commit": "",
    "preview": "font",
-   "origin": "bungee"
+   "origin": "bungee",
+   "baseNote": "Bungee · David Jonathan Ross"
   },
   {
    "id": "bungeeinline",
@@ -430,10 +460,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Bungee Inline字体，现代设计风格 · #字体设计 #现代风格 #David Jonath（Bungee Inline字体，现代设计风格 · #字体设计 #现代风格 #David Jonath（Bungee Inline · David Jonathan Ross））",
+   "note": "Bungee Inline字体，现代设计风格 · #字体设计 #现代风格 #David Jonath（Bungee Inline · David Jonathan Ross）",
    "commit": "",
    "preview": "font",
-   "origin": "bungeeinline"
+   "origin": "bungeeinline",
+   "baseNote": "Bungee Inline · David Jonathan Ross"
   },
   {
    "id": "bungeeoutline",
@@ -444,10 +475,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Bungee Outline字体，现代艺术风格 · #字体设计 #现代艺术 #Bungee Outli（Bungee Outline字体，现代艺术风格 · #字体设计 #现代艺术 #Bungee Outli（Bungee Outline · David Jonathan Ross））",
+   "note": "Bungee Outline字体，现代艺术风格 · #字体设计 #现代艺术 #Bungee Outli（Bungee Outline · David Jonathan Ross）",
    "commit": "",
    "preview": "font",
-   "origin": "bungeeoutline"
+   "origin": "bungeeoutline",
+   "baseNote": "Bungee Outline · David Jonathan Ross"
   },
   {
    "id": "bungeeshade",
@@ -458,10 +490,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Bungee Shade字体，现代艺术风格 · #字体设计 #现代艺术 #Bungee Shade（Bungee Shade字体，现代艺术风格 · #字体设计 #现代艺术 #Bungee Shade（Bungee Shade · David Jonathan Ross））",
+   "note": "Bungee Shade字体，现代艺术风格 · #字体设计 #现代艺术 #Bungee Shade（Bungee Shade · David Jonathan Ross）",
    "commit": "",
    "preview": "font",
-   "origin": "bungeeshade"
+   "origin": "bungeeshade",
+   "baseNote": "Bungee Shade · David Jonathan Ross"
   },
   {
    "id": "cabinsketch",
@@ -472,10 +505,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Cabin Sketch字体，Impallari设计DISPLAY类 · #字体设计 #Cabin Sketch #Impallari（Cabin Sketch字体，Impallari设计DISPLAY类 · #字体设计 #Cabin Sketch #Impallari（Cabin Sketch · Impallari Type））",
+   "note": "Cabin Sketch字体，Impallari设计DISPLAY类 · #字体设计 #Cabin Sketch #Impallari（Cabin Sketch · Impallari Type）",
    "commit": "",
    "preview": "font",
-   "origin": "cabinsketch"
+   "origin": "cabinsketch",
+   "baseNote": "Cabin Sketch · Impallari Type"
   },
   {
    "id": "caesardressing",
@@ -486,10 +520,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Caesar字体设计风格 · #字体设计 #古典风格 #Display字体（Caesar字体设计风格 · #字体设计 #古典风格 #Display字体（Caesar Dressing · Open Window））",
+   "note": "Caesar字体设计风格 · #字体设计 #古典风格 #Display字体（Caesar Dressing · Open Window）",
    "commit": "",
    "preview": "font",
-   "origin": "caesardressing"
+   "origin": "caesardressing",
+   "baseNote": "Caesar Dressing · Open Window"
   },
   {
    "id": "cardo",
@@ -500,10 +535,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Cardo字体，经典衬线风格 · #Cardo字体 #衬线字体 #David Perry设（Cardo字体，经典衬线风格 · #Cardo字体 #衬线字体 #David Perry设（Cardo · David Perry））",
+   "note": "Cardo字体，经典衬线风格 · #Cardo字体 #衬线字体 #David Perry设（Cardo · David Perry）",
    "commit": "",
    "preview": "font",
-   "origin": "cardo"
+   "origin": "cardo",
+   "baseNote": "Cardo · David Perry"
   },
   {
    "id": "carterone",
@@ -514,10 +550,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Carter One字体，Vernon Adams设计，现代感显示字体 · #Carter One字体 #Vernon Adams #现代感显示字体（Carter One字体，Vernon Adams设计，现代感显示字体 · #Carter One字体 #Vernon Adams #现代感显示字体（Carter One · Vernon Adams））",
+   "note": "Carter One字体，Vernon Adams设计，现代感显示字体 · #Carter One字体 #Vernon Adams #现代感显示字体（Carter One · Vernon Adams）",
    "commit": "",
    "preview": "font",
-   "origin": "carterone"
+   "origin": "carterone",
+   "baseNote": "Carter One · Vernon Adams"
   },
   {
    "id": "caveat",
@@ -528,10 +565,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体Caveat · #手写字体 #Caveat #Impallari Ty（手写风格字体Caveat · #手写字体 #Caveat #Impallari Ty（Caveat · Impallari Type））",
+   "note": "手写风格字体Caveat · #手写字体 #Caveat #Impallari Ty（Caveat · Impallari Type）",
    "commit": "",
    "preview": "font",
-   "origin": "caveat"
+   "origin": "caveat",
+   "baseNote": "Caveat · Impallari Type"
   },
   {
    "id": "caveatbrush",
@@ -542,10 +580,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体Caveat Brush · #手写字体 #Caveat Brush #Impallari Ty（手写风格字体Caveat Brush · #手写字体 #Caveat Brush #Impallari Ty（Caveat Brush · Impallari Type））",
+   "note": "手写风格字体Caveat Brush · #手写字体 #Caveat Brush #Impallari Ty（Caveat Brush · Impallari Type）",
    "commit": "",
    "preview": "font",
-   "origin": "caveatbrush"
+   "origin": "caveatbrush",
+   "baseNote": "Caveat Brush · Impallari Type"
   },
   {
    "id": "chango",
@@ -556,10 +595,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Chango字体，现代设计风格 · #Chango字体 #现代设计 #字体设计（Chango字体，现代设计风格 · #Chango字体 #现代设计 #字体设计（Chango · Fontstage））",
+   "note": "Chango字体，现代设计风格 · #Chango字体 #现代设计 #字体设计（Chango · Fontstage）",
    "commit": "",
    "preview": "font",
-   "origin": "chango"
+   "origin": "chango",
+   "baseNote": "Chango · Fontstage"
   },
   {
    "id": "chelaone",
@@ -570,10 +610,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Chela One字体，现代设计风格 · #字体设计 #现代风格 #Chela One（Chela One字体，现代设计风格 · #字体设计 #现代风格 #Chela One（Chela One · Miguel Hernandez））",
+   "note": "Chela One字体，现代设计风格 · #字体设计 #现代风格 #Chela One（Chela One · Miguel Hernandez）",
    "commit": "",
    "preview": "font",
-   "origin": "chelaone"
+   "origin": "chelaone",
+   "baseNote": "Chela One · Miguel Hernandez"
   },
   {
    "id": "cherrybombone",
@@ -584,10 +625,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Cherry Bomb One字体，现代感显示字体 · #字体设计 #现代风格 #Cherry Bomb （Cherry Bomb One字体，现代感显示字体 · #字体设计 #现代风格 #Cherry Bomb （Cherry Bomb One · Satsuyako））",
+   "note": "Cherry Bomb One字体，现代感显示字体 · #字体设计 #现代风格 #Cherry Bomb （Cherry Bomb One · Satsuyako）",
    "commit": "",
    "preview": "font",
-   "origin": "cherrybombone"
+   "origin": "cherrybombone",
+   "baseNote": "Cherry Bomb One · Satsuyako"
   },
   {
    "id": "chicle",
@@ -598,24 +640,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Chicle字体，Sudtipos设计，现代感显示字体 · #Chicle字体 #Sudtipos设计 #现代感（Chicle字体，Sudtipos设计，现代感显示字体 · #Chicle字体 #Sudtipos设计 #现代感（Chicle · Sudtipos））",
+   "note": "Chicle字体，Sudtipos设计，现代感显示字体 · #Chicle字体 #Sudtipos设计 #现代感（Chicle · Sudtipos）",
    "commit": "",
    "preview": "font",
-   "origin": "chicle"
-  },
-  {
-   "id": "chironheihk",
-   "file": "chironheihk.html",
-   "url": "/demos/fonts/chironheihk.html",
-   "repo": "google/fonts",
-   "category": "cjk",
-   "categoryName": "中文字体",
-   "license": "OFL",
-   "licenseClass": "permissive",
-   "note": "Chiron Hei HK 无衬线字体 · #字体设计 #无衬线字体 #Chiron Hei H（Chiron Hei HK 无衬线字体 · #字体设计 #无衬线字体 #Chiron Hei H（Chiron Hei HK · Tamcy））",
-   "commit": "",
-   "preview": "font",
-   "origin": "chironheihk"
+   "origin": "chicle",
+   "baseNote": "Chicle · Sudtipos"
   },
   {
    "id": "cinzel",
@@ -626,10 +655,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Cinzel serif字体设计 · #Cinzel字体 #SERIF风格 #Natanael Gam（Cinzel serif字体设计 · #Cinzel字体 #SERIF风格 #Natanael Gam（Cinzel · Natanael Gama））",
+   "note": "Cinzel serif字体设计 · #Cinzel字体 #SERIF风格 #Natanael Gam（Cinzel · Natanael Gama）",
    "commit": "",
    "preview": "font",
-   "origin": "cinzel"
+   "origin": "cinzel",
+   "baseNote": "Cinzel · Natanael Gama"
   },
   {
    "id": "cinzeldecorative",
@@ -640,10 +670,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Cinzel Decorative字体，装饰风格设计 · #Cinzel Decor #装饰风格 #设计师Natanael （Cinzel Decorative字体，装饰风格设计 · #Cinzel Decor #装饰风格 #设计师Natanael （Cinzel Decorative · Natanael Gama））",
+   "note": "Cinzel Decorative字体，装饰风格设计 · #Cinzel Decor #装饰风格 #设计师Natanael （Cinzel Decorative · Natanael Gama）",
    "commit": "",
    "preview": "font",
-   "origin": "cinzeldecorative"
+   "origin": "cinzeldecorative",
+   "baseNote": "Cinzel Decorative · Natanael Gama"
   },
   {
    "id": "climatecrisis",
@@ -654,10 +685,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "字体设计，气候危机主题，现代风格 · #字体设计 #气候危机 #现代风格（字体设计，气候危机主题，现代风格 · #字体设计 #气候危机 #现代风格（Climate Crisis · Daniel Coull, Eino Korkala））",
+   "note": "字体设计，气候危机主题，现代风格 · #字体设计 #气候危机 #现代风格（Climate Crisis · Daniel Coull, Eino Korkala）",
    "commit": "",
    "preview": "font",
-   "origin": "climatecrisis"
+   "origin": "climatecrisis",
+   "baseNote": "Climate Crisis · Daniel Coull, Eino Korkala"
   },
   {
    "id": "comicneue",
@@ -668,10 +700,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写体字体风格 · #手写体字体 #设计风格（手写体字体风格 · #手写体字体 #设计风格（Comic Neue · Craig Rozynski, Hrant Papazian））",
+   "note": "手写体字体风格 · #手写体字体 #设计风格（Comic Neue · Craig Rozynski, Hrant Papazian）",
    "commit": "",
    "preview": "font",
-   "origin": "comicneue"
+   "origin": "comicneue",
+   "baseNote": "Comic Neue · Craig Rozynski, Hrant Papazian"
   },
   {
    "id": "concertone",
@@ -682,10 +715,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Concert One字体，现代设计风格 · #字体设计 #现代风格 #Concert One（Concert One字体，现代设计风格 · #字体设计 #现代风格 #Concert One（Concert One · Johan Kallas, Mihkel Virkus））",
+   "note": "Concert One字体，现代设计风格 · #字体设计 #现代风格 #Concert One（Concert One · Johan Kallas, Mihkel Virkus）",
    "commit": "",
    "preview": "font",
-   "origin": "concertone"
+   "origin": "concertone",
+   "baseNote": "Concert One · Johan Kallas, Mihkel Virkus"
   },
   {
    "id": "cookie",
@@ -696,10 +730,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体素材 · #手写字体 #设计素材 #字体下载（手写风格字体素材 · #手写字体 #设计素材 #字体下载（Cookie · Ania Kruk））",
+   "note": "手写风格字体素材 · #手写字体 #设计素材 #字体下载（Cookie · Ania Kruk）",
    "commit": "",
    "preview": "font",
-   "origin": "cookie"
+   "origin": "cookie",
+   "baseNote": "Cookie · Ania Kruk"
   },
   {
    "id": "cormorantgaramond",
@@ -710,10 +745,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Cormorant Garamond serif字体 · #字体设计 #Cormorant Ga #基督教恩曼（Cormorant Garamond serif字体 · #字体设计 #Cormorant Ga #基督教恩曼（Cormorant Garamond · Christian Thalmann））",
+   "note": "Cormorant Garamond serif字体 · #字体设计 #Cormorant Ga #基督教恩曼（Cormorant Garamond · Christian Thalmann）",
    "commit": "",
    "preview": "font",
-   "origin": "cormorantgaramond"
+   "origin": "cormorantgaramond",
+   "baseNote": "Cormorant Garamond · Christian Thalmann"
   },
   {
    "id": "courgette",
@@ -724,10 +760,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体 Courgette · #字体设计 #手写风格 #Courgette（手写风格字体 Courgette · #字体设计 #手写风格 #Courgette（Courgette · Karolina Lach））",
+   "note": "手写风格字体 Courgette · #字体设计 #手写风格 #Courgette（Courgette · Karolina Lach）",
    "commit": "",
    "preview": "font",
-   "origin": "courgette"
+   "origin": "courgette",
+   "baseNote": "Courgette · Karolina Lach"
   },
   {
    "id": "cousine",
@@ -738,10 +775,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Cousine等宽字体风格 · #Cousine字体 #等宽字体 #Steve Mattes（Cousine等宽字体风格 · #Cousine字体 #等宽字体 #Steve Mattes（Cousine · Steve Matteson））",
+   "note": "Cousine等宽字体风格 · #Cousine字体 #等宽字体 #Steve Mattes（Cousine · Steve Matteson）",
    "commit": "",
    "preview": "font",
-   "origin": "cousine"
+   "origin": "cousine",
+   "baseNote": "Cousine · Steve Matteson"
   },
   {
    "id": "creepster",
@@ -752,10 +790,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Creepster字体，哥特风格DISPLAY设计 · #哥特字体 #DISPLAY设计 #Sideshow设计（Creepster字体，哥特风格DISPLAY设计 · #哥特字体 #DISPLAY设计 #Sideshow设计（Creepster · Sideshow））",
+   "note": "Creepster字体，哥特风格DISPLAY设计 · #哥特字体 #DISPLAY设计 #Sideshow设计（Creepster · Sideshow）",
    "commit": "",
    "preview": "font",
-   "origin": "creepster"
+   "origin": "creepster",
+   "baseNote": "Creepster · Sideshow"
   },
   {
    "id": "crimsonpro",
@@ -766,10 +805,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Crimson Pro serif 字体 · #Crimson Pro #SERIF #Jacques Le B（Crimson Pro serif 字体 · #Crimson Pro #SERIF #Jacques Le B（Crimson Pro · Jacques Le Bailly））",
+   "note": "Crimson Pro serif 字体 · #Crimson Pro #SERIF #Jacques Le B（Crimson Pro · Jacques Le Bailly）",
    "commit": "",
    "preview": "font",
-   "origin": "crimsonpro"
+   "origin": "crimsonpro",
+   "baseNote": "Crimson Pro · Jacques Le Bailly"
   },
   {
    "id": "crimsontext",
@@ -780,10 +820,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Crimson Text serif字体 · #Crimson Text #SERIF #Sebastian Ko（Crimson Text serif字体 · #Crimson Text #SERIF #Sebastian Ko（Crimson Text · Sebastian Kosch））",
+   "note": "Crimson Text serif字体 · #Crimson Text #SERIF #Sebastian Ko（Crimson Text · Sebastian Kosch）",
    "commit": "",
    "preview": "font",
-   "origin": "crimsontext"
+   "origin": "crimsontext",
+   "baseNote": "Crimson Text · Sebastian Kosch"
   },
   {
    "id": "cutefont",
@@ -794,10 +835,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "可爱字体，卡通风格 · #字体设计 #卡通风格 #TypoDesign L（可爱字体，卡通风格 · #字体设计 #卡通风格 #TypoDesign L（Cute Font · TypoDesign Lab. Inc））",
+   "note": "可爱字体，卡通风格 · #字体设计 #卡通风格 #TypoDesign L（Cute Font · TypoDesign Lab. Inc）",
    "commit": "",
    "preview": "font",
-   "origin": "cutefont"
+   "origin": "cutefont",
+   "baseNote": "Cute Font · TypoDesign Lab. Inc"
   },
   {
    "id": "damion",
@@ -808,10 +850,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Damion手写体风格字体 · #Damion字体 #手写体 #Vernon Adams（Damion手写体风格字体 · #Damion字体 #手写体 #Vernon Adams（Damion · Vernon Adams））",
+   "note": "Damion手写体风格字体 · #Damion字体 #手写体 #Vernon Adams（Damion · Vernon Adams）",
    "commit": "",
    "preview": "font",
-   "origin": "damion"
+   "origin": "damion",
+   "baseNote": "Damion · Vernon Adams"
   },
   {
    "id": "dancingscript",
@@ -822,10 +865,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格艺术字体 · #艺术字体 #手写风格 #Dancing Scri（手写风格艺术字体 · #艺术字体 #手写风格 #Dancing Scri（Dancing Script · Impallari Type））",
+   "note": "手写风格艺术字体 · #艺术字体 #手写风格 #Dancing Scri（Dancing Script · Impallari Type）",
    "commit": "",
    "preview": "font",
-   "origin": "dancingscript"
+   "origin": "dancingscript",
+   "baseNote": "Dancing Script · Impallari Type"
   },
   {
    "id": "devonshire",
@@ -836,10 +880,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Devonshire手写体风格 · #手写体 #字体设计 #Devonshire（Devonshire手写体风格 · #手写体 #字体设计 #Devonshire（Devonshire · Astigmatic））",
+   "note": "Devonshire手写体风格 · #手写体 #字体设计 #Devonshire（Devonshire · Astigmatic）",
    "commit": "",
    "preview": "font",
-   "origin": "devonshire"
+   "origin": "devonshire",
+   "baseNote": "Devonshire · Astigmatic"
   },
   {
    "id": "dmmono",
@@ -850,10 +895,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "DM Mono 简约等宽字体 · #DM Mono #等宽字体 #Colophon Fou（DM Mono 简约等宽字体 · #DM Mono #等宽字体 #Colophon Fou（DM Mono · Colophon Foundry））",
+   "note": "DM Mono 简约等宽字体 · #DM Mono #等宽字体 #Colophon Fou（DM Mono · Colophon Foundry）",
    "commit": "",
    "preview": "font",
-   "origin": "dmmono"
+   "origin": "dmmono",
+   "baseNote": "DM Mono · Colophon Foundry"
   },
   {
    "id": "dmsans",
@@ -864,10 +910,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "DM Sans 无衬线字体设计 · #DM Sans #无衬线 #Colophon Fou（DM Sans 无衬线字体设计 · #DM Sans #无衬线 #Colophon Fou（DM Sans · Colophon Foundry））",
+   "note": "DM Sans 无衬线字体设计 · #DM Sans #无衬线 #Colophon Fou（DM Sans · Colophon Foundry）",
    "commit": "",
    "preview": "font",
-   "origin": "dmsans"
+   "origin": "dmsans",
+   "baseNote": "DM Sans · Colophon Foundry"
   },
   {
    "id": "dmserifdisplay",
@@ -878,10 +925,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "DM Serif Display，经典衬线风格字体 · #衬线字体 #经典设计 #Colophon Fou（DM Serif Display，经典衬线风格字体 · #衬线字体 #经典设计 #Colophon Fou（DM Serif Display · Colophon Foundry））",
+   "note": "DM Serif Display，经典衬线风格字体 · #衬线字体 #经典设计 #Colophon Fou（DM Serif Display · Colophon Foundry）",
    "commit": "",
    "preview": "font",
-   "origin": "dmserifdisplay"
+   "origin": "dmserifdisplay",
+   "baseNote": "DM Serif Display · Colophon Foundry"
   },
   {
    "id": "domine",
@@ -892,10 +940,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Domine serif字体设计 · #字体设计 #SERIF风格 #Impallari Ty（Domine serif字体设计 · #字体设计 #SERIF风格 #Impallari Ty（Domine · Impallari Type））",
+   "note": "Domine serif字体设计 · #字体设计 #SERIF风格 #Impallari Ty（Domine · Impallari Type）",
    "commit": "",
    "preview": "font",
-   "origin": "domine"
+   "origin": "domine",
+   "baseNote": "Domine · Impallari Type"
   },
   {
    "id": "dynalight",
@@ -906,10 +955,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "字体设计，现代感强 · #字体设计 #现代风格 #字体应用（字体设计，现代感强 · #字体设计 #现代风格 #字体应用（Dynalight · Astigmatic））",
+   "note": "字体设计，现代感强 · #字体设计 #现代风格 #字体应用（Dynalight · Astigmatic）",
    "commit": "",
    "preview": "font",
-   "origin": "dynalight"
+   "origin": "dynalight",
+   "baseNote": "Dynalight · Astigmatic"
   },
   {
    "id": "eaglelake",
@@ -920,10 +970,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体 Eagle Lake · #手写字体 #Eagle Lake #Astigmatic（手写风格字体 Eagle Lake · #手写字体 #Eagle Lake #Astigmatic（Eagle Lake · Astigmatic））",
+   "note": "手写风格字体 Eagle Lake · #手写字体 #Eagle Lake #Astigmatic（Eagle Lake · Astigmatic）",
    "commit": "",
    "preview": "font",
-   "origin": "eaglelake"
+   "origin": "eaglelake",
+   "baseNote": "Eagle Lake · Astigmatic"
   },
   {
    "id": "eater",
@@ -934,10 +985,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Eater字体设计风格 · #字体设计 #Eater字体 #Typomondo设计（Eater字体设计风格 · #字体设计 #Eater字体 #Typomondo设计（Eater · Typomondo））",
+   "note": "Eater字体设计风格 · #字体设计 #Eater字体 #Typomondo设计（Eater · Typomondo）",
    "commit": "",
    "preview": "font",
-   "origin": "eater"
+   "origin": "eater",
+   "baseNote": "Eater · Typomondo"
   },
   {
    "id": "ebgaramond",
@@ -948,10 +1000,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "EB Garamond serif字体设计 · #EB Garamond #SERIF #Georg Duffne（EB Garamond serif字体设计 · #EB Garamond #SERIF #Georg Duffne（EB Garamond · Georg Duffner, Octavio Pardo））",
+   "note": "EB Garamond serif字体设计 · #EB Garamond #SERIF #Georg Duffne（EB Garamond · Georg Duffner, Octavio Pardo）",
    "commit": "",
    "preview": "font",
-   "origin": "ebgaramond"
+   "origin": "ebgaramond",
+   "baseNote": "EB Garamond · Georg Duffner, Octavio Pardo"
   },
   {
    "id": "ephesis",
@@ -962,10 +1015,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Ephesis手写字体，现代设计风格 · #Ephesis #手写字体 #现代风格（Ephesis手写字体，现代设计风格 · #Ephesis #手写字体 #现代风格（Ephesis · Robert Leuschke））",
+   "note": "Ephesis手写字体，现代设计风格 · #Ephesis #手写字体 #现代风格（Ephesis · Robert Leuschke）",
    "commit": "",
    "preview": "font",
-   "origin": "ephesis"
+   "origin": "ephesis",
+   "baseNote": "Ephesis · Robert Leuschke"
   },
   {
    "id": "euphoriascript",
@@ -976,10 +1030,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体 Euphoria Script · #字体设计 #手写风格 #Euphoria Scr（手写风格字体 Euphoria Script · #字体设计 #手写风格 #Euphoria Scr（Euphoria Script · Sabrina Mariela Lopez））",
+   "note": "手写风格字体 Euphoria Script · #字体设计 #手写风格 #Euphoria Scr（Euphoria Script · Sabrina Mariela Lopez）",
    "commit": "",
    "preview": "font",
-   "origin": "euphoriascript"
+   "origin": "euphoriascript",
+   "baseNote": "Euphoria Script · Sabrina Mariela Lopez"
   },
   {
    "id": "ewert",
@@ -990,10 +1045,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Ewert字体，现代简约设计 · #Ewert字体 #现代设计 #简约风格（Ewert字体，现代简约设计 · #Ewert字体 #现代设计 #简约风格（Ewert · Johan Kallas, Mihkel Virkus））",
+   "note": "Ewert字体，现代简约设计 · #Ewert字体 #现代设计 #简约风格（Ewert · Johan Kallas, Mihkel Virkus）",
    "commit": "",
    "preview": "font",
-   "origin": "ewert"
+   "origin": "ewert",
+   "baseNote": "Ewert · Johan Kallas, Mihkel Virkus"
   },
   {
    "id": "explora",
@@ -1004,10 +1060,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体 Explora · #手写字体 #Explora #Robert Leusc（手写风格字体 Explora · #手写字体 #Explora #Robert Leusc（Explora · Robert Leuschke））",
+   "note": "手写风格字体 Explora · #手写字体 #Explora #Robert Leusc（Explora · Robert Leuschke）",
    "commit": "",
    "preview": "font",
-   "origin": "explora"
+   "origin": "explora",
+   "baseNote": "Explora · Robert Leuschke"
   },
   {
    "id": "fascinate",
@@ -1018,10 +1075,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Fascinate字体，艺术感显示风格 · #Fascinate字体 #艺术感 #显示风格（Fascinate字体，艺术感显示风格 · #Fascinate字体 #艺术感 #显示风格（Fascinate · Astigmatic））",
+   "note": "Fascinate字体，艺术感显示风格 · #Fascinate字体 #艺术感 #显示风格（Fascinate · Astigmatic）",
    "commit": "",
    "preview": "font",
-   "origin": "fascinate"
+   "origin": "fascinate",
+   "baseNote": "Fascinate · Astigmatic"
   },
   {
    "id": "felipa",
@@ -1032,10 +1090,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Felipa手写体字体 · #手写体字体 #Felipa字体 #Fontstage设计（Felipa手写体字体 · #手写体字体 #Felipa字体 #Fontstage设计（Felipa · Fontstage））",
+   "note": "Felipa手写体字体 · #手写体字体 #Felipa字体 #Fontstage设计（Felipa · Fontstage）",
    "commit": "",
    "preview": "font",
-   "origin": "felipa"
+   "origin": "felipa",
+   "baseNote": "Felipa · Fontstage"
   },
   {
    "id": "figtree",
@@ -1046,10 +1105,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Figtree sans-serif 字体 · #Figtree字体 #SANS_SERIF #ErikKennedy（Figtree sans-serif 字体 · #Figtree字体 #SANS_SERIF #ErikKennedy（Figtree · Erik Kennedy））",
+   "note": "Figtree sans-serif 字体 · #Figtree字体 #SANS_SERIF #ErikKennedy（Figtree · Erik Kennedy）",
    "commit": "",
    "preview": "font",
-   "origin": "figtree"
+   "origin": "figtree",
+   "baseNote": "Figtree · Erik Kennedy"
   },
   {
    "id": "fingerpaint",
@@ -1060,10 +1120,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Finger Paint字体，手绘风格DISPLAY类别 · #Finger Paint #手绘风格 #DISPLAY类别（Finger Paint字体，手绘风格DISPLAY类别 · #Finger Paint #手绘风格 #DISPLAY类别（Finger Paint · Carrois Apostrophe））",
+   "note": "Finger Paint字体，手绘风格DISPLAY类别 · #Finger Paint #手绘风格 #DISPLAY类别（Finger Paint · Carrois Apostrophe）",
    "commit": "",
    "preview": "font",
-   "origin": "fingerpaint"
+   "origin": "fingerpaint",
+   "baseNote": "Finger Paint · Carrois Apostrophe"
   },
   {
    "id": "firacode",
@@ -1074,10 +1135,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Fira Code 字体，等宽风格设计 · #Fira Code #等宽字体 #Mozilla设计（Fira Code 字体，等宽风格设计 · #Fira Code #等宽字体 #Mozilla设计（Fira Code · The Mozilla Foundation, Telefonica S））",
+   "note": "Fira Code 字体，等宽风格设计 · #Fira Code #等宽字体 #Mozilla设计（Fira Code · The Mozilla Foundation, Telefonica S）",
    "commit": "",
    "preview": "font",
-   "origin": "firacode"
+   "origin": "firacode",
+   "baseNote": "Fira Code · The Mozilla Foundation, Telefonica S"
   },
   {
    "id": "fjallaone",
@@ -1088,10 +1150,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Fjalla One sans-serif字体 · #Fjalla One #SANS_SERIF #Sorkin Type（Fjalla One sans-serif字体 · #Fjalla One #SANS_SERIF #Sorkin Type（Fjalla One · Sorkin Type, Irina Smirnova））",
+   "note": "Fjalla One sans-serif字体 · #Fjalla One #SANS_SERIF #Sorkin Type（Fjalla One · Sorkin Type, Irina Smirnova）",
    "commit": "",
    "preview": "font",
-   "origin": "fjallaone"
+   "origin": "fjallaone",
+   "baseNote": "Fjalla One · Sorkin Type, Irina Smirnova"
   },
   {
    "id": "flamenco",
@@ -1102,10 +1165,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Flamenco字体，拉丁风格DISPLAY设计 · #Flamenco字体 #拉丁风格 #DISPLAY设计（Flamenco字体，拉丁风格DISPLAY设计 · #Flamenco字体 #拉丁风格 #DISPLAY设计（Flamenco · LatinoType））",
+   "note": "Flamenco字体，拉丁风格DISPLAY设计 · #Flamenco字体 #拉丁风格 #DISPLAY设计（Flamenco · LatinoType）",
    "commit": "",
    "preview": "font",
-   "origin": "flamenco"
+   "origin": "flamenco",
+   "baseNote": "Flamenco · LatinoType"
   },
   {
    "id": "fragmentmono",
@@ -1116,10 +1180,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Fragment Mono 无衬线字体设计 · #字体设计 #无衬线字体 #Fragment Mon（Fragment Mono 无衬线字体设计 · #字体设计 #无衬线字体 #Fragment Mon（Fragment Mono · Wei Huang, URW Design Studio））",
+   "note": "Fragment Mono 无衬线字体设计 · #字体设计 #无衬线字体 #Fragment Mon（Fragment Mono · Wei Huang, URW Design Studio）",
    "commit": "",
    "preview": "font",
-   "origin": "fragmentmono"
+   "origin": "fragmentmono",
+   "baseNote": "Fragment Mono · Wei Huang, URW Design Studio"
   },
   {
    "id": "fraunces",
@@ -1130,10 +1195,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Fraunces serif字体 · #Fraunces字体 #SERIF #Undercase Ty（Fraunces serif字体 · #Fraunces字体 #SERIF #Undercase Ty（Fraunces · Undercase Type, Phaedra Charles, Fla））",
+   "note": "Fraunces serif字体 · #Fraunces字体 #SERIF #Undercase Ty（Fraunces · Undercase Type, Phaedra Charles, Fla）",
    "commit": "",
    "preview": "font",
-   "origin": "fraunces"
+   "origin": "fraunces",
+   "baseNote": "Fraunces · Undercase Type, Phaedra Charles, Fla"
   },
   {
    "id": "freckleface",
@@ -1144,10 +1210,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Freckle Face字体，复古艺术风格 · #复古字体 #艺术字体 #Freckle Face（Freckle Face字体，复古艺术风格 · #复古字体 #艺术字体 #Freckle Face（Freckle Face · Astigmatic））",
+   "note": "Freckle Face字体，复古艺术风格 · #复古字体 #艺术字体 #Freckle Face（Freckle Face · Astigmatic）",
    "commit": "",
    "preview": "font",
-   "origin": "freckleface"
+   "origin": "freckleface",
+   "baseNote": "Freckle Face · Astigmatic"
   },
   {
    "id": "frederickathegreat",
@@ -1158,10 +1225,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Fredericka the Great字体，Tart Workshop设计，艺 · #字体设计 #艺术字体 #Tart Worksho（Fredericka the Great字体，Tart Workshop设计，艺 · #字体设计 #艺术字体 #Tart Worksho（Fredericka the Great · Tart Workshop））",
+   "note": "Fredericka the Great字体，Tart Workshop设计，艺 · #字体设计 #艺术字体 #Tart Worksho（Fredericka the Great · Tart Workshop）",
    "commit": "",
    "preview": "font",
-   "origin": "frederickathegreat"
+   "origin": "frederickathegreat",
+   "baseNote": "Fredericka the Great · Tart Workshop"
   },
   {
    "id": "frijole",
@@ -1172,10 +1240,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Frijole字体，Sideshow设计，现代感Display字体 · #Frijole字体 #Sideshow设计 #现代Display字体（Frijole字体，Sideshow设计，现代感Display字体 · #Frijole字体 #Sideshow设计 #现代Display字体（Frijole · Sideshow））",
+   "note": "Frijole字体，Sideshow设计，现代感Display字体 · #Frijole字体 #Sideshow设计 #现代Display字体（Frijole · Sideshow）",
    "commit": "",
    "preview": "font",
-   "origin": "frijole"
+   "origin": "frijole",
+   "baseNote": "Frijole · Sideshow"
   },
   {
    "id": "fugazone",
@@ -1186,10 +1255,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Fugaz One字体，现代简约风格 · #字体设计 #现代风格 #简约设计（Fugaz One字体，现代简约风格 · #字体设计 #现代风格 #简约设计（Fugaz One · LatinoType））",
+   "note": "Fugaz One字体，现代简约风格 · #字体设计 #现代风格 #简约设计（Fugaz One · LatinoType）",
    "commit": "",
    "preview": "font",
-   "origin": "fugazone"
+   "origin": "fugazone",
+   "baseNote": "Fugaz One · LatinoType"
   },
   {
    "id": "gabriela",
@@ -1200,10 +1270,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Gabriela serif字体设计 · #字体设计 #SERIF风格 #Eduardo Tunn（Gabriela serif字体设计 · #字体设计 #SERIF风格 #Eduardo Tunn（Gabriela · Eduardo Tunni））",
+   "note": "Gabriela serif字体设计 · #字体设计 #SERIF风格 #Eduardo Tunn（Gabriela · Eduardo Tunni）",
    "commit": "",
    "preview": "font",
-   "origin": "gabriela"
+   "origin": "gabriela",
+   "baseNote": "Gabriela · Eduardo Tunni"
   },
   {
    "id": "gaegu",
@@ -1214,10 +1285,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Gaegu手写字体，清新韩风 · #字体设计 #韩文手写 #Gaegu字体（Gaegu手写字体，清新韩风 · #字体设计 #韩文手写 #Gaegu字体（Gaegu · JIKJI SOFT））",
+   "note": "Gaegu手写字体，清新韩风 · #字体设计 #韩文手写 #Gaegu字体（Gaegu · JIKJI SOFT）",
    "commit": "",
    "preview": "font",
-   "origin": "gaegu"
+   "origin": "gaegu",
+   "baseNote": "Gaegu · JIKJI SOFT"
   },
   {
    "id": "galada",
@@ -1228,10 +1300,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Galada字体，黑体设计风格 · #字体设计 #黑体风格 #Galada字体（Galada字体，黑体设计风格 · #字体设计 #黑体风格 #Galada字体（Galada · Black Foundry））",
+   "note": "Galada字体，黑体设计风格 · #字体设计 #黑体风格 #Galada字体（Galada · Black Foundry）",
    "commit": "",
    "preview": "font",
-   "origin": "galada"
+   "origin": "galada",
+   "baseNote": "Galada · Black Foundry"
   },
   {
    "id": "galindo",
@@ -1242,10 +1315,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Galindo字体，艺术感展示风格 · #Galindo字体 #艺术感 #展示风格（Galindo字体，艺术感展示风格 · #Galindo字体 #艺术感 #展示风格（Galindo · Astigmatic））",
+   "note": "Galindo字体，艺术感展示风格 · #Galindo字体 #艺术感 #展示风格（Galindo · Astigmatic）",
    "commit": "",
    "preview": "font",
-   "origin": "galindo"
+   "origin": "galindo",
+   "baseNote": "Galindo · Astigmatic"
   },
   {
    "id": "geistmono",
@@ -1256,10 +1330,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Geist Mono 简约等宽字体 · #等宽字体 #设计感强 #现代风格（Geist Mono 简约等宽字体 · #等宽字体 #设计感强 #现代风格（Geist Mono · Andrés Briganti, Mateo Zaragoza, Gui））",
+   "note": "Geist Mono 简约等宽字体 · #等宽字体 #设计感强 #现代风格（Geist Mono · Andrés Briganti, Mateo Zaragoza, Gui）",
    "commit": "",
    "preview": "font",
-   "origin": "geistmono"
+   "origin": "geistmono",
+   "baseNote": "Geist Mono · Andrés Briganti, Mateo Zaragoza, Gui"
   },
   {
    "id": "gelasio",
@@ -1270,10 +1345,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Gelasio serif字体设计 · #字体设计 #SERIF风格 #Eben Sorkin设（Gelasio serif字体设计 · #字体设计 #SERIF风格 #Eben Sorkin设（Gelasio · Eben Sorkin））",
+   "note": "Gelasio serif字体设计 · #字体设计 #SERIF风格 #Eben Sorkin设（Gelasio · Eben Sorkin）",
    "commit": "",
    "preview": "font",
-   "origin": "gelasio"
+   "origin": "gelasio",
+   "baseNote": "Gelasio · Eben Sorkin"
   },
   {
    "id": "geostar",
@@ -1284,10 +1360,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Geostar字体，现代设计风格 · #Geostar字体 #现代设计 #Joe Prince（Geostar字体，现代设计风格 · #Geostar字体 #现代设计 #Joe Prince（Geostar · Joe Prince））",
+   "note": "Geostar字体，现代设计风格 · #Geostar字体 #现代设计 #Joe Prince（Geostar · Joe Prince）",
    "commit": "",
    "preview": "font",
-   "origin": "geostar"
+   "origin": "geostar",
+   "baseNote": "Geostar · Joe Prince"
   },
   {
    "id": "geostarfill",
@@ -1298,10 +1375,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Geostar Fill字体设计，现代感强 · #字体设计 #现代风格 #Joe Prince（Geostar Fill字体设计，现代感强 · #字体设计 #现代风格 #Joe Prince（Geostar Fill · Joe Prince））",
+   "note": "Geostar Fill字体设计，现代感强 · #字体设计 #现代风格 #Joe Prince（Geostar Fill · Joe Prince）",
    "commit": "",
    "preview": "font",
-   "origin": "geostarfill"
+   "origin": "geostarfill",
+   "baseNote": "Geostar Fill · Joe Prince"
   },
   {
    "id": "germaniaone",
@@ -1312,10 +1390,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "德国风格粗体字 · #字体设计 #粗体字 #德国风格（德国风格粗体字 · #字体设计 #粗体字 #德国风格（Germania One · John Vargas Beltrán））",
+   "note": "德国风格粗体字 · #字体设计 #粗体字 #德国风格（Germania One · John Vargas Beltrán）",
    "commit": "",
    "preview": "font",
-   "origin": "germaniaone"
+   "origin": "germaniaone",
+   "baseNote": "Germania One · John Vargas Beltrán"
   },
   {
    "id": "girassol",
@@ -1326,10 +1405,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Girassol字体，Liam Spradlin设计，现代感显示字体 · #Girassol字体 #现代感设计 #Liam Spradli（Girassol字体，Liam Spradlin设计，现代感显示字体 · #Girassol字体 #现代感设计 #Liam Spradli（Girassol · Liam Spradlin））",
+   "note": "Girassol字体，Liam Spradlin设计，现代感显示字体 · #Girassol字体 #现代感设计 #Liam Spradli（Girassol · Liam Spradlin）",
    "commit": "",
    "preview": "font",
-   "origin": "girassol"
+   "origin": "girassol",
+   "baseNote": "Girassol · Liam Spradlin"
   },
   {
    "id": "gloriahallelujah",
@@ -1340,10 +1420,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Gloria Hallelujah手写字体 · #手写字体 #Gloria Halle #Kimberly Ges（Gloria Hallelujah手写字体 · #手写字体 #Gloria Halle #Kimberly Ges（Gloria Hallelujah · Kimberly Geswein））",
+   "note": "Gloria Hallelujah手写字体 · #手写字体 #Gloria Halle #Kimberly Ges（Gloria Hallelujah · Kimberly Geswein）",
    "commit": "",
    "preview": "font",
-   "origin": "gloriahallelujah"
+   "origin": "gloriahallelujah",
+   "baseNote": "Gloria Hallelujah · Kimberly Geswein"
   },
   {
    "id": "gluten",
@@ -1354,10 +1435,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Gluten字体，现代设计风格 · #字体设计 #现代风格 #Gluten（Gluten字体，现代设计风格 · #字体设计 #现代风格 #Gluten（Gluten · Tyler Finck, ETC））",
+   "note": "Gluten字体，现代设计风格 · #字体设计 #现代风格 #Gluten（Gluten · Tyler Finck, ETC）",
    "commit": "",
    "preview": "font",
-   "origin": "gluten"
+   "origin": "gluten",
+   "baseNote": "Gluten · Tyler Finck, ETC"
   },
   {
    "id": "goblinone",
@@ -1368,10 +1450,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Goblin One字体，现代简约风格 · #字体设计 #现代风格 #Goblin One（Goblin One字体，现代简约风格 · #字体设计 #现代风格 #Goblin One（Goblin One · Riccardo De Franceschi））",
+   "note": "Goblin One字体，现代简约风格 · #字体设计 #现代风格 #Goblin One（Goblin One · Riccardo De Franceschi）",
    "commit": "",
    "preview": "font",
-   "origin": "goblinone"
+   "origin": "goblinone",
+   "baseNote": "Goblin One · Riccardo De Franceschi"
   },
   {
    "id": "gochihand",
@@ -1382,10 +1465,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体 Gochi Hand · #手写字体 #设计感强 #HT Fonts设计（手写风格字体 Gochi Hand · #手写字体 #设计感强 #HT Fonts设计（Gochi Hand · HT Fonts））",
+   "note": "手写风格字体 Gochi Hand · #手写字体 #设计感强 #HT Fonts设计（Gochi Hand · HT Fonts）",
    "commit": "",
    "preview": "font",
-   "origin": "gochihand"
+   "origin": "gochihand",
+   "baseNote": "Gochi Hand · HT Fonts"
   },
   {
    "id": "gorditas",
@@ -1396,10 +1480,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Gorditas字体，Gustavo Dipre设计，展示类字体 · #Gorditas字体 #Gustavo Dipr #展示字体（Gorditas字体，Gustavo Dipre设计，展示类字体 · #Gorditas字体 #Gustavo Dipr #展示字体（Gorditas · Gustavo Dipre））",
+   "note": "Gorditas字体，Gustavo Dipre设计，展示类字体 · #Gorditas字体 #Gustavo Dipr #展示字体（Gorditas · Gustavo Dipre）",
    "commit": "",
    "preview": "font",
-   "origin": "gorditas"
+   "origin": "gorditas",
+   "baseNote": "Gorditas · Gustavo Dipre"
   },
   {
    "id": "graduate",
@@ -1410,10 +1495,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Graduate字体，优雅衬线风格 · #衬线字体 #Graduate字体 #Eduardo Tunn（Graduate字体，优雅衬线风格 · #衬线字体 #Graduate字体 #Eduardo Tunn（Graduate · Eduardo Tunni））",
+   "note": "Graduate字体，优雅衬线风格 · #衬线字体 #Graduate字体 #Eduardo Tunn（Graduate · Eduardo Tunni）",
    "commit": "",
    "preview": "font",
-   "origin": "graduate"
+   "origin": "graduate",
+   "baseNote": "Graduate · Eduardo Tunni"
   },
   {
    "id": "grandstander",
@@ -1424,10 +1510,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Grandstander字体，粗犷设计风格 · #Grandstander #粗犷风格 #字体设计（Grandstander字体，粗犷设计风格 · #Grandstander #粗犷风格 #字体设计（Grandstander · Tyler Finck, ETC））",
+   "note": "Grandstander字体，粗犷设计风格 · #Grandstander #粗犷风格 #字体设计（Grandstander · Tyler Finck, ETC）",
    "commit": "",
    "preview": "font",
-   "origin": "grandstander"
+   "origin": "grandstander",
+   "baseNote": "Grandstander · Tyler Finck, ETC"
   },
   {
    "id": "grapenuts",
@@ -1438,10 +1525,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Grape Nuts手写体风格字体 · #手写体 #字体设计 #Grape Nuts（Grape Nuts手写体风格字体 · #手写体 #字体设计 #Grape Nuts（Grape Nuts · Robert Leuschke））",
+   "note": "Grape Nuts手写体风格字体 · #手写体 #字体设计 #Grape Nuts（Grape Nuts · Robert Leuschke）",
    "commit": "",
    "preview": "font",
-   "origin": "grapenuts"
+   "origin": "grapenuts",
+   "baseNote": "Grape Nuts · Robert Leuschke"
   },
   {
    "id": "gravitasone",
@@ -1452,10 +1540,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Gravitas One字体，现代设计风格 · #字体设计 #现代风格 #Gravitas One（Gravitas One字体，现代设计风格 · #字体设计 #现代风格 #Gravitas One（Gravitas One · Riccardo De Franceschi））",
+   "note": "Gravitas One字体，现代设计风格 · #字体设计 #现代风格 #Gravitas One（Gravitas One · Riccardo De Franceschi）",
    "commit": "",
    "preview": "font",
-   "origin": "gravitasone"
+   "origin": "gravitasone",
+   "baseNote": "Gravitas One · Riccardo De Franceschi"
   },
   {
    "id": "greatvibes",
@@ -1466,10 +1555,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体Great Vibes · #字体设计 #手写风格 #Great Vibes（手写风格字体Great Vibes · #字体设计 #手写风格 #Great Vibes（Great Vibes · Robert Leuschke））",
+   "note": "手写风格字体Great Vibes · #字体设计 #手写风格 #Great Vibes（Great Vibes · Robert Leuschke）",
    "commit": "",
    "preview": "font",
-   "origin": "greatvibes"
+   "origin": "greatvibes",
+   "baseNote": "Great Vibes · Robert Leuschke"
   },
   {
    "id": "hennypenny",
@@ -1480,10 +1570,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "HennyPenny字体，Brownfox设计，现代感Display字体 · #HennyPenny字体 #Brownfox设计 #现代Display字体（HennyPenny字体，Brownfox设计，现代感Display字体 · #HennyPenny字体 #Brownfox设计 #现代Display字体（Henny Penny · Brownfox））",
+   "note": "HennyPenny字体，Brownfox设计，现代感Display字体 · #HennyPenny字体 #Brownfox设计 #现代Display字体（Henny Penny · Brownfox）",
    "commit": "",
    "preview": "font",
-   "origin": "hennypenny"
+   "origin": "hennypenny",
+   "baseNote": "Henny Penny · Brownfox"
   },
   {
    "id": "homemadeapple",
@@ -1494,10 +1585,11 @@
    "categoryName": "拉丁字体",
    "license": "APACHE2",
    "licenseClass": "permissive",
-   "note": "手写苹果字体风格 · #手写字体 #苹果风格 #Font Diner设计（手写苹果字体风格 · #手写字体 #苹果风格 #Font Diner设计（Homemade Apple · Font Diner））",
+   "note": "手写苹果字体风格 · #手写字体 #苹果风格 #Font Diner设计（Homemade Apple · Font Diner）",
    "commit": "",
    "preview": "font",
-   "origin": "homemadeapple"
+   "origin": "homemadeapple",
+   "baseNote": "Homemade Apple · Font Diner"
   },
   {
    "id": "honk",
@@ -1508,24 +1600,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Honk字体，现代设计风格 · #字体设计 #现代风格 #Ek Type（Honk字体，现代设计风格 · #字体设计 #现代风格 #Ek Type（Honk · Ek Type））",
+   "note": "Honk字体，现代设计风格 · #字体设计 #现代风格 #Ek Type（Honk · Ek Type）",
    "commit": "",
    "preview": "font",
-   "origin": "honk"
-  },
-  {
-   "id": "huninn",
-   "file": "huninn.html",
-   "url": "/demos/fonts/huninn.html",
-   "repo": "google/fonts",
-   "category": "cjk",
-   "categoryName": "中文字体",
-   "license": "OFL",
-   "licenseClass": "permissive",
-   "note": "Huninn sans-serif字体 · #Huninn字体 #SANS_SERIF #设计师justfont（Huninn sans-serif字体 · #Huninn字体 #SANS_SERIF #设计师justfont（Huninn · justfont））",
-   "commit": "",
-   "preview": "font",
-   "origin": "huninn"
+   "origin": "honk",
+   "baseNote": "Honk · Ek Type"
   },
   {
    "id": "ibmplexmono",
@@ -1536,10 +1615,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "IBM Plex Mono 字体，简洁现代风格 · #IBM Plex #字体设计 #现代字体（IBM Plex Mono 字体，简洁现代风格 · #IBM Plex #字体设计 #现代字体（IBM Plex Mono · Mike Abbink, Bold Monday））",
+   "note": "IBM Plex Mono 字体，简洁现代风格 · #IBM Plex #字体设计 #现代字体（IBM Plex Mono · Mike Abbink, Bold Monday）",
    "commit": "",
    "preview": "font",
-   "origin": "ibmplexmono"
+   "origin": "ibmplexmono",
+   "baseNote": "IBM Plex Mono · Mike Abbink, Bold Monday"
   },
   {
    "id": "ibmplexsans",
@@ -1550,10 +1630,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "IBM Plex Sans Sans Serif 字体 · #IBM Plex San #Sans Serif #Mike Abbink（IBM Plex Sans Sans Serif 字体 · #IBM Plex San #Sans Serif #Mike Abbink（IBM Plex Sans · Mike Abbink, Bold Monday））",
+   "note": "IBM Plex Sans Sans Serif 字体 · #IBM Plex San #Sans Serif #Mike Abbink（IBM Plex Sans · Mike Abbink, Bold Monday）",
    "commit": "",
    "preview": "font",
-   "origin": "ibmplexsans"
+   "origin": "ibmplexsans",
+   "baseNote": "IBM Plex Sans · Mike Abbink, Bold Monday"
   },
   {
    "id": "ibmplexserif",
@@ -1564,10 +1645,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "IBM Plex Serif 正楷字体 · #IBM Plex Ser #正楷 #Mike Abbink（IBM Plex Serif 正楷字体 · #IBM Plex Ser #正楷 #Mike Abbink（IBM Plex Serif · Mike Abbink, Bold Monday））",
+   "note": "IBM Plex Serif 正楷字体 · #IBM Plex Ser #正楷 #Mike Abbink（IBM Plex Serif · Mike Abbink, Bold Monday）",
    "commit": "",
    "preview": "font",
-   "origin": "ibmplexserif"
+   "origin": "ibmplexserif",
+   "baseNote": "IBM Plex Serif · Mike Abbink, Bold Monday"
   },
   {
    "id": "indieflower",
@@ -1578,10 +1660,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Indie Flower手写风格字体 · #Indie Flower #手写字体 #Kimberly Ges（Indie Flower手写风格字体 · #Indie Flower #手写字体 #Kimberly Ges（Indie Flower · Kimberly Geswein））",
+   "note": "Indie Flower手写风格字体 · #Indie Flower #手写字体 #Kimberly Ges（Indie Flower · Kimberly Geswein）",
    "commit": "",
    "preview": "font",
-   "origin": "indieflower"
+   "origin": "indieflower",
+   "baseNote": "Indie Flower · Kimberly Geswein"
   },
   {
    "id": "inter",
@@ -1592,10 +1675,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Inter sans-serif字体设计 · #字体设计 #SANS_SERIF #Rasmus Ander（Inter sans-serif字体设计 · #字体设计 #SANS_SERIF #Rasmus Ander（Inter · Rasmus Andersson））",
+   "note": "Inter sans-serif字体设计 · #字体设计 #SANS_SERIF #Rasmus Ander（Inter · Rasmus Andersson）",
    "commit": "",
    "preview": "font",
-   "origin": "inter"
+   "origin": "inter",
+   "baseNote": "Inter · Rasmus Andersson"
   },
   {
    "id": "jacquard24",
@@ -1606,10 +1690,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Jacquard字体设计，现代风格 · #字体设计 #现代风格 #字体艺术（Jacquard字体设计，现代风格 · #字体设计 #现代风格 #字体艺术（Jacquard 24 · Sarah Cadigan-Fried））",
+   "note": "Jacquard字体设计，现代风格 · #字体设计 #现代风格 #字体艺术（Jacquard 24 · Sarah Cadigan-Fried）",
    "commit": "",
    "preview": "font",
-   "origin": "jacquard24"
+   "origin": "jacquard24",
+   "baseNote": "Jacquard 24 · Sarah Cadigan-Fried"
   },
   {
    "id": "jetbrainsmono",
@@ -1620,10 +1705,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "JetBrains Mono 字体，MONOSPACE 类别，JetBrains · #字体设计 #JetBrains #MONOSPACE（JetBrains Mono 字体，MONOSPACE 类别，JetBrains · #字体设计 #JetBrains #MONOSPACE（JetBrains Mono · JetBrains, Philipp Nurullin, Konstan））",
+   "note": "JetBrains Mono 字体，MONOSPACE 类别，JetBrains · #字体设计 #JetBrains #MONOSPACE（JetBrains Mono · JetBrains, Philipp Nurullin, Konstan）",
    "commit": "",
    "preview": "font",
-   "origin": "jetbrainsmono"
+   "origin": "jetbrainsmono",
+   "baseNote": "JetBrains Mono · JetBrains, Philipp Nurullin, Konstan"
   },
   {
    "id": "jockeyone",
@@ -1634,10 +1720,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Jockey One sans-serif字体 · #字体设计 #无衬线字体 #TypeTogether（Jockey One sans-serif字体 · #字体设计 #无衬线字体 #TypeTogether（Jockey One · TypeTogether））",
+   "note": "Jockey One sans-serif字体 · #字体设计 #无衬线字体 #TypeTogether（Jockey One · TypeTogether）",
    "commit": "",
    "preview": "font",
-   "origin": "jockeyone"
+   "origin": "jockeyone",
+   "baseNote": "Jockey One · TypeTogether"
   },
   {
    "id": "josefinsans",
@@ -1648,10 +1735,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Josefin Sans Sans Serif 字体 · #字体设计 #SANS_SERIF #Santiago Oro（Josefin Sans Sans Serif 字体 · #字体设计 #SANS_SERIF #Santiago Oro（Josefin Sans · Santiago Orozco））",
+   "note": "Josefin Sans Sans Serif 字体 · #字体设计 #SANS_SERIF #Santiago Oro（Josefin Sans · Santiago Orozco）",
    "commit": "",
    "preview": "font",
-   "origin": "josefinsans"
+   "origin": "josefinsans",
+   "baseNote": "Josefin Sans · Santiago Orozco"
   },
   {
    "id": "jost",
@@ -1662,10 +1750,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Jost sans-serif字体设计 · #字体设计 #无衬线字体 #Owen Earl（Jost sans-serif字体设计 · #字体设计 #无衬线字体 #Owen Earl（Jost · Owen Earl））",
+   "note": "Jost sans-serif字体设计 · #字体设计 #无衬线字体 #Owen Earl（Jost · Owen Earl）",
    "commit": "",
    "preview": "font",
-   "origin": "jost"
+   "origin": "jost",
+   "baseNote": "Jost · Owen Earl"
   },
   {
    "id": "justmeagaindownhere",
@@ -1676,10 +1765,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体设计 · #手写字体 #字体设计 #Kimberly Ges（手写风格字体设计 · #手写字体 #字体设计 #Kimberly Ges（Just Me Again Down Here · Kimberly Geswein））",
+   "note": "手写风格字体设计 · #手写字体 #字体设计 #Kimberly Ges（Just Me Again Down Here · Kimberly Geswein）",
    "commit": "",
    "preview": "font",
-   "origin": "justmeagaindownhere"
+   "origin": "justmeagaindownhere",
+   "baseNote": "Just Me Again Down Here · Kimberly Geswein"
   },
   {
    "id": "kalam",
@@ -1690,10 +1780,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写体字体 Kalam ｜印度设计风格 · #手写体字体 #印度设计 #字体设计（手写体字体 Kalam ｜印度设计风格 · #手写体字体 #印度设计 #字体设计（Kalam · Indian Type Foundry））",
+   "note": "手写体字体 Kalam ｜印度设计风格 · #手写体字体 #印度设计 #字体设计（Kalam · Indian Type Foundry）",
    "commit": "",
    "preview": "font",
-   "origin": "kalam"
+   "origin": "kalam",
+   "baseNote": "Kalam · Indian Type Foundry"
   },
   {
    "id": "karla",
@@ -1704,10 +1795,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Karla无衬线字体设计 · #Karla字体 #无衬线字体 #Jonny Pinhor（Karla无衬线字体设计 · #Karla字体 #无衬线字体 #Jonny Pinhor（Karla · Jonny Pinhorn））",
+   "note": "Karla无衬线字体设计 · #Karla字体 #无衬线字体 #Jonny Pinhor（Karla · Jonny Pinhorn）",
    "commit": "",
    "preview": "font",
-   "origin": "karla"
+   "origin": "karla",
+   "baseNote": "Karla · Jonny Pinhorn"
   },
   {
    "id": "kaushanscript",
@@ -1718,10 +1810,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体 Kaushan Script · #手写字体 #字体设计 #Impallari Ty（手写风格字体 Kaushan Script · #手写字体 #字体设计 #Impallari Ty（Kaushan Script · Impallari Type））",
+   "note": "手写风格字体 Kaushan Script · #手写字体 #字体设计 #Impallari Ty（Kaushan Script · Impallari Type）",
    "commit": "",
    "preview": "font",
-   "origin": "kaushanscript"
+   "origin": "kaushanscript",
+   "baseNote": "Kaushan Script · Impallari Type"
   },
   {
    "id": "kellyslab",
@@ -1732,10 +1825,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Kelly Slab字体，现代设计风格 · #字体设计 #现代风格 #Kelly Slab（Kelly Slab字体，现代设计风格 · #字体设计 #现代风格 #Kelly Slab（Kelly Slab · Denis Masharov））",
+   "note": "Kelly Slab字体，现代设计风格 · #字体设计 #现代风格 #Kelly Slab（Kelly Slab · Denis Masharov）",
    "commit": "",
    "preview": "font",
-   "origin": "kellyslab"
+   "origin": "kellyslab",
+   "baseNote": "Kelly Slab · Denis Masharov"
   },
   {
    "id": "kronaone",
@@ -1746,10 +1840,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Krona One sans-serif字体 · #Krona One #SANS_SERIF #Yvonne Schüt（Krona One sans-serif字体 · #Krona One #SANS_SERIF #Yvonne Schüt（Krona One · Yvonne Schüttler））",
+   "note": "Krona One sans-serif字体 · #Krona One #SANS_SERIF #Yvonne Schüt（Krona One · Yvonne Schüttler）",
    "commit": "",
    "preview": "font",
-   "origin": "kronaone"
+   "origin": "kronaone",
+   "baseNote": "Krona One · Yvonne Schüttler"
   },
   {
    "id": "lacquer",
@@ -1760,10 +1855,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Lacquer字体，现代设计风格 · #字体设计 #现代风格 #Lacquer（Lacquer字体，现代设计风格 · #字体设计 #现代风格 #Lacquer（Lacquer · Niki Polyocan, Eli Block））",
+   "note": "Lacquer字体，现代设计风格 · #字体设计 #现代风格 #Lacquer（Lacquer · Niki Polyocan, Eli Block）",
    "commit": "",
    "preview": "font",
-   "origin": "lacquer"
+   "origin": "lacquer",
+   "baseNote": "Lacquer · Niki Polyocan, Eli Block"
   },
   {
    "id": "lato",
@@ -1774,10 +1870,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Lato sans-serif字体设计 · #字体设计 #Lato #SANS_SERIF（Lato sans-serif字体设计 · #字体设计 #Lato #SANS_SERIF（Lato · Łukasz Dziedzic））",
+   "note": "Lato sans-serif字体设计 · #字体设计 #Lato #SANS_SERIF（Lato · Łukasz Dziedzic）",
    "commit": "",
    "preview": "font",
-   "origin": "lato"
+   "origin": "lato",
+   "baseNote": "Lato · Łukasz Dziedzic"
   },
   {
    "id": "lexend",
@@ -1788,10 +1885,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Lexend sans-serif字体设计 · #字体设计 #SANS_SERIF #Lexend（Lexend sans-serif字体设计 · #字体设计 #SANS_SERIF #Lexend（Lexend · Bonnie Shaver-Troup, Thomas Jockin, ））",
+   "note": "Lexend sans-serif字体设计 · #字体设计 #SANS_SERIF #Lexend（Lexend · Bonnie Shaver-Troup, Thomas Jockin, ）",
    "commit": "",
    "preview": "font",
-   "origin": "lexend"
+   "origin": "lexend",
+   "baseNote": "Lexend · Bonnie Shaver-Troup, Thomas Jockin, "
   },
   {
    "id": "librebarcode39",
@@ -1802,10 +1900,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Libre Barcode 39字体，现代简约风格 · #字体设计 #条形码字体 #简约风格（Libre Barcode 39字体，现代简约风格 · #字体设计 #条形码字体 #简约风格（Libre Barcode 39 · Lasse Fister））",
+   "note": "Libre Barcode 39字体，现代简约风格 · #字体设计 #条形码字体 #简约风格（Libre Barcode 39 · Lasse Fister）",
    "commit": "",
    "preview": "font",
-   "origin": "librebarcode39"
+   "origin": "librebarcode39",
+   "baseNote": "Libre Barcode 39 · Lasse Fister"
   },
   {
    "id": "librebaskerville",
@@ -1816,10 +1915,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Libre Baskerville serif字体 · #字体 #SERIF #Impallari Ty（Libre Baskerville serif字体 · #字体 #SERIF #Impallari Ty（Libre Baskerville · Impallari Type））",
+   "note": "Libre Baskerville serif字体 · #字体 #SERIF #Impallari Ty（Libre Baskerville · Impallari Type）",
    "commit": "",
    "preview": "font",
-   "origin": "librebaskerville"
+   "origin": "librebaskerville",
+   "baseNote": "Libre Baskerville · Impallari Type"
   },
   {
    "id": "limelight",
@@ -1830,10 +1930,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Limelight字体，现代设计风格 · #字体设计 #现代风格 #Limelight（Limelight字体，现代设计风格 · #字体设计 #现代风格 #Limelight（Limelight · Nicole Fally, Sorkin Type））",
+   "note": "Limelight字体，现代设计风格 · #字体设计 #现代风格 #Limelight（Limelight · Nicole Fally, Sorkin Type）",
    "commit": "",
    "preview": "font",
-   "origin": "limelight"
+   "origin": "limelight",
+   "baseNote": "Limelight · Nicole Fally, Sorkin Type"
   },
   {
    "id": "literata",
@@ -1844,24 +1945,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Literata serif字体 · #SERIF字体 #TypeTogether（Literata serif字体 · #SERIF字体 #TypeTogether（Literata · TypeTogether））",
+   "note": "Literata serif字体 · #SERIF字体 #TypeTogether（Literata · TypeTogether）",
    "commit": "",
    "preview": "font",
-   "origin": "literata"
-  },
-  {
-   "id": "liujianmaocao",
-   "file": "liujianmaocao.html",
-   "url": "/demos/fonts/liujianmaocao.html",
-   "repo": "google/fonts",
-   "category": "cjk",
-   "categoryName": "中文字体",
-   "license": "OFL",
-   "licenseClass": "permissive",
-   "note": "手写体书法风格字体 · #书法字体 #手写体 #Liu Jian Mao（手写体书法风格字体 · #书法字体 #手写体 #Liu Jian Mao（Liu Jian Mao Cao · Liu Zhengjiang, Kimberly Geswein, Zh））",
-   "commit": "",
-   "preview": "font",
-   "origin": "liujianmaocao"
+   "origin": "literata",
+   "baseNote": "Literata · TypeTogether"
   },
   {
    "id": "lobster",
@@ -1872,10 +1960,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Lobster字体，Impallari设计DISPLAY风格 · #字体设计 #Lobster字体 #Impallari（Lobster字体，Impallari设计DISPLAY风格 · #字体设计 #Lobster字体 #Impallari（Lobster · Impallari Type））",
+   "note": "Lobster字体，Impallari设计DISPLAY风格 · #字体设计 #Lobster字体 #Impallari（Lobster · Impallari Type）",
    "commit": "",
    "preview": "font",
-   "origin": "lobster"
+   "origin": "lobster",
+   "baseNote": "Lobster · Impallari Type"
   },
   {
    "id": "lobstertwo",
@@ -1886,24 +1975,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Lobster Two字体，艺术感展示类设计 · #字体设计 #艺术感 #展示字体（Lobster Two字体，艺术感展示类设计 · #字体设计 #艺术感 #展示字体（Lobster Two · Impallari Type））",
+   "note": "Lobster Two字体，艺术感展示类设计 · #字体设计 #艺术感 #展示字体（Lobster Two · Impallari Type）",
    "commit": "",
    "preview": "font",
-   "origin": "lobstertwo"
-  },
-  {
-   "id": "longcang",
-   "file": "longcang.html",
-   "url": "/demos/fonts/longcang.html",
-   "repo": "google/fonts",
-   "category": "cjk",
-   "categoryName": "中文字体",
-   "license": "OFL",
-   "licenseClass": "permissive",
-   "note": "书法风格手写字体 · #书法字体 #手写字体 #陈晓敏设计（书法风格手写字体 · #书法字体 #手写字体 #陈晓敏设计（Long Cang · Chen Xiaomin））",
-   "commit": "",
-   "preview": "font",
-   "origin": "longcang"
+   "origin": "lobstertwo",
+   "baseNote": "Lobster Two · Impallari Type"
   },
   {
    "id": "lora",
@@ -1914,24 +1990,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Lora字体，Cyreal设计，经典衬线风格 · #Lora字体 #Cyreal设计 #衬线风格（Lora字体，Cyreal设计，经典衬线风格 · #Lora字体 #Cyreal设计 #衬线风格（Lora · Cyreal））",
+   "note": "Lora字体，Cyreal设计，经典衬线风格 · #Lora字体 #Cyreal设计 #衬线风格（Lora · Cyreal）",
    "commit": "",
    "preview": "font",
-   "origin": "lora"
-  },
-  {
-   "id": "lxgwwenkaitc",
-   "file": "lxgwwenkaitc.html",
-   "url": "/demos/fonts/lxgwwenkaitc.html",
-   "repo": "google/fonts",
-   "category": "cjk",
-   "categoryName": "中文字体",
-   "license": "OFL",
-   "licenseClass": "permissive",
-   "note": "手写风格字体设计 · #字体设计 #手写风格 #LXGW WenKai （手写风格字体设计 · #字体设计 #手写风格 #LXGW WenKai （LXGW WenKai TC · LXGW））",
-   "commit": "",
-   "preview": "font",
-   "origin": "lxgwwenkaitc"
+   "origin": "lora",
+   "baseNote": "Lora · Cyreal"
   },
   {
    "id": "manrope",
@@ -1942,10 +2005,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Manrope Sans Serif 字体 · #字体设计 #无衬线字体 #Mikhail Shar（Manrope Sans Serif 字体 · #字体设计 #无衬线字体 #Mikhail Shar（Manrope · Mikhail Sharanda））",
+   "note": "Manrope Sans Serif 字体 · #字体设计 #无衬线字体 #Mikhail Shar（Manrope · Mikhail Sharanda）",
    "commit": "",
    "preview": "font",
-   "origin": "manrope"
+   "origin": "manrope",
+   "baseNote": "Manrope · Mikhail Sharanda"
   },
   {
    "id": "martianmono",
@@ -1956,24 +2020,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Martian Mono 无衬线字体设计 · #字体设计 #SANS_SERIF #Martian Mono（Martian Mono 无衬线字体设计 · #字体设计 #SANS_SERIF #Martian Mono（Martian Mono · Roman Shamin, Evil Martians））",
+   "note": "Martian Mono 无衬线字体设计 · #字体设计 #SANS_SERIF #Martian Mono（Martian Mono · Roman Shamin, Evil Martians）",
    "commit": "",
    "preview": "font",
-   "origin": "martianmono"
-  },
-  {
-   "id": "mashanzheng",
-   "file": "mashanzheng.html",
-   "url": "/demos/fonts/mashanzheng.html",
-   "repo": "google/fonts",
-   "category": "cjk",
-   "categoryName": "中文字体",
-   "license": "OFL",
-   "licenseClass": "permissive",
-   "note": "手写体书法风格字体 · #书法字体 #手写体 #字体设计（手写体书法风格字体 · #书法字体 #手写体 #字体设计（Ma Shan Zheng · Ma ShanZheng））",
-   "commit": "",
-   "preview": "font",
-   "origin": "mashanzheng"
+   "origin": "martianmono",
+   "baseNote": "Martian Mono · Roman Shamin, Evil Martians"
   },
   {
    "id": "merriweather",
@@ -1984,10 +2035,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Merriweather serif字体 · #字体设计 #衬线体 #Sorkin设计（Merriweather serif字体 · #字体设计 #衬线体 #Sorkin设计（Merriweather · Sorkin Type））",
+   "note": "Merriweather serif字体 · #字体设计 #衬线体 #Sorkin设计（Merriweather · Sorkin Type）",
    "commit": "",
    "preview": "font",
-   "origin": "merriweather"
+   "origin": "merriweather",
+   "baseNote": "Merriweather · Sorkin Type"
   },
   {
    "id": "metalmania",
@@ -1998,10 +2050,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Metal Mania字体，工业风格设计 · #字体设计 #工业风格 #Metal Mania（Metal Mania字体，工业风格设计 · #字体设计 #工业风格 #Metal Mania（Metal Mania · Open Window））",
+   "note": "Metal Mania字体，工业风格设计 · #字体设计 #工业风格 #Metal Mania（Metal Mania · Open Window）",
    "commit": "",
    "preview": "font",
-   "origin": "metalmania"
+   "origin": "metalmania",
+   "baseNote": "Metal Mania · Open Window"
   },
   {
    "id": "monofett",
@@ -2012,10 +2065,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Monofett字体，Vernon Adams设计，等宽风格 · #Monofett字体 #Vernon Adams #等宽字体（Monofett字体，Vernon Adams设计，等宽风格 · #Monofett字体 #Vernon Adams #等宽字体（Monofett · Vernon Adams））",
+   "note": "Monofett字体，Vernon Adams设计，等宽风格 · #Monofett字体 #Vernon Adams #等宽字体（Monofett · Vernon Adams）",
    "commit": "",
    "preview": "font",
-   "origin": "monofett"
+   "origin": "monofett",
+   "baseNote": "Monofett · Vernon Adams"
   },
   {
    "id": "monoton",
@@ -2026,10 +2080,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Monoton字体，现代设计风格 · #字体设计 #现代风格 #Vernon Adams（Monoton字体，现代设计风格 · #字体设计 #现代风格 #Vernon Adams（Monoton · Vernon Adams））",
+   "note": "Monoton字体，现代设计风格 · #字体设计 #现代风格 #Vernon Adams（Monoton · Vernon Adams）",
    "commit": "",
    "preview": "font",
-   "origin": "monoton"
+   "origin": "monoton",
+   "baseNote": "Monoton · Vernon Adams"
   },
   {
    "id": "mulish",
@@ -2040,10 +2095,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Mulish Sans Serif 字体设计 · #字体设计 #Mulish #SANS_SERIF（Mulish Sans Serif 字体设计 · #字体设计 #Mulish #SANS_SERIF（Mulish · Vernon Adams, Cyreal, Jacques Le Bai））",
+   "note": "Mulish Sans Serif 字体设计 · #字体设计 #Mulish #SANS_SERIF（Mulish · Vernon Adams, Cyreal, Jacques Le Bai）",
    "commit": "",
    "preview": "font",
-   "origin": "mulish"
+   "origin": "mulish",
+   "baseNote": "Mulish · Vernon Adams, Cyreal, Jacques Le Bai"
   },
   {
    "id": "nabla",
@@ -2054,10 +2110,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Nabla字体，现代设计风格 · #Nabla字体 #现代设计 #字体设计（Nabla字体，现代设计风格 · #Nabla字体 #现代设计 #字体设计（Nabla · Arthur Reinders Folmer, Just van Ros））",
+   "note": "Nabla字体，现代设计风格 · #Nabla字体 #现代设计 #字体设计（Nabla · Arthur Reinders Folmer, Just van Ros）",
    "commit": "",
    "preview": "font",
-   "origin": "nabla"
+   "origin": "nabla",
+   "baseNote": "Nabla · Arthur Reinders Folmer, Just van Ros"
   },
   {
    "id": "nanumpenscript",
@@ -2068,10 +2125,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写字体风格，韩文书写 · #字体设计 #韩文手写 #Nanum Pen Sc（手写字体风格，韩文书写 · #字体设计 #韩文手写 #Nanum Pen Sc（Nanum Pen Script · Sandoll Communication））",
+   "note": "手写字体风格，韩文书写 · #字体设计 #韩文手写 #Nanum Pen Sc（Nanum Pen Script · Sandoll Communication）",
    "commit": "",
    "preview": "font",
-   "origin": "nanumpenscript"
+   "origin": "nanumpenscript",
+   "baseNote": "Nanum Pen Script · Sandoll Communication"
   },
   {
    "id": "newsreader",
@@ -2082,10 +2140,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "新闻阅读字体，经典衬线风格 · #衬线字体 #新闻字体 #经典设计（新闻阅读字体，经典衬线风格 · #衬线字体 #新闻字体 #经典设计（Newsreader · Production Type））",
+   "note": "新闻阅读字体，经典衬线风格 · #衬线字体 #新闻字体 #经典设计（Newsreader · Production Type）",
    "commit": "",
    "preview": "font",
-   "origin": "newsreader"
+   "origin": "newsreader",
+   "baseNote": "Newsreader · Production Type"
   },
   {
    "id": "nosifer",
@@ -2096,10 +2155,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Nosifer字体，现代设计风格 · #Nosifer字体 #现代设计 #Typomondo设计（Nosifer字体，现代设计风格 · #Nosifer字体 #现代设计 #Typomondo设计（Nosifer · Typomondo））",
+   "note": "Nosifer字体，现代设计风格 · #Nosifer字体 #现代设计 #Typomondo设计（Nosifer · Typomondo）",
    "commit": "",
    "preview": "font",
-   "origin": "nosifer"
+   "origin": "nosifer",
+   "baseNote": "Nosifer · Typomondo"
   },
   {
    "id": "notosans",
@@ -2110,24 +2170,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Noto Sans 无衬线字体设计 · #Google字体 #无衬线字体 #Noto Sans（Noto Sans 无衬线字体设计 · #Google字体 #无衬线字体 #Noto Sans（Noto Sans · Google））",
+   "note": "Noto Sans 无衬线字体设计 · #Google字体 #无衬线字体 #Noto Sans（Noto Sans · Google）",
    "commit": "",
    "preview": "font",
-   "origin": "notosans"
-  },
-  {
-   "id": "notosanssc",
-   "file": "notosanssc.html",
-   "url": "/demos/fonts/notosanssc.html",
-   "repo": "google/fonts",
-   "category": "cjk",
-   "categoryName": "中文字体",
-   "license": "OFL",
-   "licenseClass": "permissive",
-   "note": "Noto Sans SC 无衬线字体 · #Google字体 #中文无衬线（Noto Sans SC 无衬线字体 · #Google字体 #中文无衬线（Noto Sans SC · Google））",
-   "commit": "",
-   "preview": "font",
-   "origin": "notosanssc"
+   "origin": "notosans",
+   "baseNote": "Noto Sans · Google"
   },
   {
    "id": "notoserif",
@@ -2138,24 +2185,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Noto Serif字体，Google设计，经典衬线风格 · #Noto Serif字体 #Google设计 #衬线风格（Noto Serif字体，Google设计，经典衬线风格 · #Noto Serif字体 #Google设计 #衬线风格（Noto Serif · Google））",
+   "note": "Noto Serif字体，Google设计，经典衬线风格 · #Noto Serif字体 #Google设计 #衬线风格（Noto Serif · Google）",
    "commit": "",
    "preview": "font",
-   "origin": "notoserif"
-  },
-  {
-   "id": "notoserifsc",
-   "file": "notoserifsc.html",
-   "url": "/demos/fonts/notoserifsc.html",
-   "repo": "google/fonts",
-   "category": "cjk",
-   "categoryName": "中文字体",
-   "license": "OFL",
-   "licenseClass": "permissive",
-   "note": "Noto Serif SC 中文衬线字体 · #衬线字体 #Google设计 #中文本（Noto Serif SC 中文衬线字体 · #衬线字体 #Google设计 #中文本（Noto Serif SC · Google））",
-   "commit": "",
-   "preview": "font",
-   "origin": "notoserifsc"
+   "origin": "notoserif",
+   "baseNote": "Noto Serif · Google"
   },
   {
    "id": "nunito",
@@ -2166,10 +2200,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Nunito sans-serif字体 · #Nunito #SANS_SERIF #Vernon Adams（Nunito sans-serif字体 · #Nunito #SANS_SERIF #Vernon Adams（Nunito · Vernon Adams, Cyreal, Jacques Le Bai））",
+   "note": "Nunito sans-serif字体 · #Nunito #SANS_SERIF #Vernon Adams（Nunito · Vernon Adams, Cyreal, Jacques Le Bai）",
    "commit": "",
    "preview": "font",
-   "origin": "nunito"
+   "origin": "nunito",
+   "baseNote": "Nunito · Vernon Adams, Cyreal, Jacques Le Bai"
   },
   {
    "id": "nunitosans",
@@ -2180,10 +2215,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Nunito Sans Sans Serif 字体 · #Nunito Sans #Sans Serif #Vernon Adams（Nunito Sans Sans Serif 字体 · #Nunito Sans #Sans Serif #Vernon Adams（Nunito Sans · Vernon Adams, Jacques Le Bailly, Man））",
+   "note": "Nunito Sans Sans Serif 字体 · #Nunito Sans #Sans Serif #Vernon Adams（Nunito Sans · Vernon Adams, Jacques Le Bailly, Man）",
    "commit": "",
    "preview": "font",
-   "origin": "nunitosans"
+   "origin": "nunitosans",
+   "baseNote": "Nunito Sans · Vernon Adams, Jacques Le Bailly, Man"
   },
   {
    "id": "opensans",
@@ -2194,10 +2230,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Open Sans 无衬线字体设计 · #Open Sans #无衬线 #Steve Mattes（Open Sans 无衬线字体设计 · #Open Sans #无衬线 #Steve Mattes（Open Sans · Steve Matteson））",
+   "note": "Open Sans 无衬线字体设计 · #Open Sans #无衬线 #Steve Mattes（Open Sans · Steve Matteson）",
    "commit": "",
    "preview": "font",
-   "origin": "opensans"
+   "origin": "opensans",
+   "baseNote": "Open Sans · Steve Matteson"
   },
   {
    "id": "orbitron",
@@ -2208,10 +2245,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Orbitron sans-serif字体 · #Orbitron字体 #SANS_SERIF #Matt McInern（Orbitron sans-serif字体 · #Orbitron字体 #SANS_SERIF #Matt McInern（Orbitron · Matt McInerney））",
+   "note": "Orbitron sans-serif字体 · #Orbitron字体 #SANS_SERIF #Matt McInern（Orbitron · Matt McInerney）",
    "commit": "",
    "preview": "font",
-   "origin": "orbitron"
+   "origin": "orbitron",
+   "baseNote": "Orbitron · Matt McInerney"
   },
   {
    "id": "oswald",
@@ -2222,10 +2260,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Oswald sans-serif字体设计 · #Oswald字体 #无衬线字体 #设计师Vernon Ad（Oswald sans-serif字体设计 · #Oswald字体 #无衬线字体 #设计师Vernon Ad（Oswald · Vernon Adams, Kalapi Gajjar, Cyreal））",
+   "note": "Oswald sans-serif字体设计 · #Oswald字体 #无衬线字体 #设计师Vernon Ad（Oswald · Vernon Adams, Kalapi Gajjar, Cyreal）",
    "commit": "",
    "preview": "font",
-   "origin": "oswald"
+   "origin": "oswald",
+   "baseNote": "Oswald · Vernon Adams, Kalapi Gajjar, Cyreal"
   },
   {
    "id": "outfit",
@@ -2236,10 +2275,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Outfit Sans Serif 字体 · #Outfit字体 #无衬线 #Smartsheet设计（Outfit Sans Serif 字体 · #Outfit字体 #无衬线 #Smartsheet设计（Outfit · Smartsheet Inc, Rodrigo Fuenzalida））",
+   "note": "Outfit Sans Serif 字体 · #Outfit字体 #无衬线 #Smartsheet设计（Outfit · Smartsheet Inc, Rodrigo Fuenzalida）",
    "commit": "",
    "preview": "font",
-   "origin": "outfit"
+   "origin": "outfit",
+   "baseNote": "Outfit · Smartsheet Inc, Rodrigo Fuenzalida"
   },
   {
    "id": "pacifico",
@@ -2250,10 +2290,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写体字体Pacifico · #手写体字体 #Pacifico #字体设计（手写体字体Pacifico · #手写体字体 #Pacifico #字体设计（Pacifico · Vernon Adams, Jacques Le Bailly, Bot））",
+   "note": "手写体字体Pacifico · #手写体字体 #Pacifico #字体设计（Pacifico · Vernon Adams, Jacques Le Bailly, Bot）",
    "commit": "",
    "preview": "font",
-   "origin": "pacifico"
+   "origin": "pacifico",
+   "baseNote": "Pacifico · Vernon Adams, Jacques Le Bailly, Bot"
   },
   {
    "id": "patrickhand",
@@ -2264,10 +2305,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体 Patrick Hand · #手写字体 #设计感强 #Patrick Wage（手写风格字体 Patrick Hand · #手写字体 #设计感强 #Patrick Wage（Patrick Hand · Patrick Wagesreiter））",
+   "note": "手写风格字体 Patrick Hand · #手写字体 #设计感强 #Patrick Wage（Patrick Hand · Patrick Wagesreiter）",
    "commit": "",
    "preview": "font",
-   "origin": "patrickhand"
+   "origin": "patrickhand",
+   "baseNote": "Patrick Hand · Patrick Wagesreiter"
   },
   {
    "id": "paytoneone",
@@ -2278,10 +2320,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Paytone One sans-serif字体 · #字体设计 #无衬线字体 #Vernon Adams（Paytone One sans-serif字体 · #字体设计 #无衬线字体 #Vernon Adams（Paytone One · Vernon Adams））",
+   "note": "Paytone One sans-serif字体 · #字体设计 #无衬线字体 #Vernon Adams（Paytone One · Vernon Adams）",
    "commit": "",
    "preview": "font",
-   "origin": "paytoneone"
+   "origin": "paytoneone",
+   "baseNote": "Paytone One · Vernon Adams"
   },
   {
    "id": "petrona",
@@ -2292,10 +2335,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Petrona serif字体设计 · #字体设计 #SERIF风格 #Ringo R. See（Petrona serif字体设计 · #字体设计 #SERIF风格 #Ringo R. See（Petrona · Ringo R. Seeber））",
+   "note": "Petrona serif字体设计 · #字体设计 #SERIF风格 #Ringo R. See（Petrona · Ringo R. Seeber）",
    "commit": "",
    "preview": "font",
-   "origin": "petrona"
+   "origin": "petrona",
+   "baseNote": "Petrona · Ringo R. Seeber"
   },
   {
    "id": "pirataone",
@@ -2306,10 +2350,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Pirata One字体，粗犷设计风格 · #字体设计 #粗犷风格 #Pirata One（Pirata One字体，粗犷设计风格 · #字体设计 #粗犷风格 #Pirata One（Pirata One · Rodrigo Fuenzalida, Nicolas Massi））",
+   "note": "Pirata One字体，粗犷设计风格 · #字体设计 #粗犷风格 #Pirata One（Pirata One · Rodrigo Fuenzalida, Nicolas Massi）",
    "commit": "",
    "preview": "font",
-   "origin": "pirataone"
+   "origin": "pirataone",
+   "baseNote": "Pirata One · Rodrigo Fuenzalida, Nicolas Massi"
   },
   {
    "id": "plaster",
@@ -2320,10 +2365,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "字体设计，现代风格 · #字体设计 #现代风格 #字体（字体设计，现代风格 · #字体设计 #现代风格 #字体（Plaster · Sorkin Type））",
+   "note": "字体设计，现代风格 · #字体设计 #现代风格 #字体（Plaster · Sorkin Type）",
    "commit": "",
    "preview": "font",
-   "origin": "plaster"
+   "origin": "plaster",
+   "baseNote": "Plaster · Sorkin Type"
   },
   {
    "id": "playfairdisplay",
@@ -2334,10 +2380,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Playfair Display serif字体 · #Playfair Dis #SERIF #Claus Eggers（Playfair Display serif字体 · #Playfair Dis #SERIF #Claus Eggers（Playfair Display · Claus Eggers Sørensen））",
+   "note": "Playfair Display serif字体 · #Playfair Dis #SERIF #Claus Eggers（Playfair Display · Claus Eggers Sørensen）",
    "commit": "",
    "preview": "font",
-   "origin": "playfairdisplay"
+   "origin": "playfairdisplay",
+   "baseNote": "Playfair Display · Claus Eggers Sørensen"
   },
   {
    "id": "plusjakartasans",
@@ -2348,10 +2395,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Plus Jakarta Sans Sans Serif 字体 · #字体设计 #Tokotype #SANS_SERIF（Plus Jakarta Sans Sans Serif 字体 · #字体设计 #Tokotype #SANS_SERIF（Plus Jakarta Sans · Tokotype））",
+   "note": "Plus Jakarta Sans Sans Serif 字体 · #字体设计 #Tokotype #SANS_SERIF（Plus Jakarta Sans · Tokotype）",
    "commit": "",
    "preview": "font",
-   "origin": "plusjakartasans"
+   "origin": "plusjakartasans",
+   "baseNote": "Plus Jakarta Sans · Tokotype"
   },
   {
    "id": "publicsans",
@@ -2362,10 +2410,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Public Sans sans-serif 字体 · #Public Sans #SANS_SERIF #USWDS（Public Sans sans-serif 字体 · #Public Sans #SANS_SERIF #USWDS（Public Sans · USWDS, Dan Williams, Pablo Impallari））",
+   "note": "Public Sans sans-serif 字体 · #Public Sans #SANS_SERIF #USWDS（Public Sans · USWDS, Dan Williams, Pablo Impallari）",
    "commit": "",
    "preview": "font",
-   "origin": "publicsans"
+   "origin": "publicsans",
+   "baseNote": "Public Sans · USWDS, Dan Williams, Pablo Impallari"
   },
   {
    "id": "reeniebeanie",
@@ -2376,10 +2425,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写风格字体 Reenie Beanie · #字体设计 #手写风格 #Reenie Beani（手写风格字体 Reenie Beanie · #字体设计 #手写风格 #Reenie Beani（Reenie Beanie · James Grieshaber））",
+   "note": "手写风格字体 Reenie Beanie · #字体设计 #手写风格 #Reenie Beani（Reenie Beanie · James Grieshaber）",
    "commit": "",
    "preview": "font",
-   "origin": "reeniebeanie"
+   "origin": "reeniebeanie",
+   "baseNote": "Reenie Beanie · James Grieshaber"
   },
   {
    "id": "rubik",
@@ -2390,10 +2440,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Rubik sans-serif字体，现代简约风格 · #Rubik字体 #SANS_SERIF #现代简约（Rubik sans-serif字体，现代简约风格 · #Rubik字体 #SANS_SERIF #现代简约（Rubik · Hubert and Fischer, Meir Sadan, Cyre））",
+   "note": "Rubik sans-serif字体，现代简约风格 · #Rubik字体 #SANS_SERIF #现代简约（Rubik · Hubert and Fischer, Meir Sadan, Cyre）",
    "commit": "",
    "preview": "font",
-   "origin": "rubik"
+   "origin": "rubik",
+   "baseNote": "Rubik · Hubert and Fischer, Meir Sadan, Cyre"
   },
   {
    "id": "rubikmonoone",
@@ -2404,10 +2455,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Rubik Mono One sans-serif font · #Rubik Mono O #sans-serif #Hubert and F（Rubik Mono One sans-serif font · #Rubik Mono O #sans-serif #Hubert and F（Rubik Mono One · Hubert and Fischer））",
+   "note": "Rubik Mono One sans-serif font · #Rubik Mono O #sans-serif #Hubert and F（Rubik Mono One · Hubert and Fischer）",
    "commit": "",
    "preview": "font",
-   "origin": "rubikmonoone"
+   "origin": "rubikmonoone",
+   "baseNote": "Rubik Mono One · Hubert and Fischer"
   },
   {
    "id": "russoone",
@@ -2418,10 +2470,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Russo One sans-serif字体设计 · #字体设计 #Russo One #SANS_SERIF（Russo One sans-serif字体设计 · #字体设计 #Russo One #SANS_SERIF（Russo One · Jovanny Lemonad））",
+   "note": "Russo One sans-serif字体设计 · #字体设计 #Russo One #SANS_SERIF（Russo One · Jovanny Lemonad）",
    "commit": "",
    "preview": "font",
-   "origin": "russoone"
+   "origin": "russoone",
+   "baseNote": "Russo One · Jovanny Lemonad"
   },
   {
    "id": "sacramento",
@@ -2432,10 +2485,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Sacramento手写体风格字体 · #手写体字体 #Sacramento字体 #Astigmatic设计（Sacramento手写体风格字体 · #手写体字体 #Sacramento字体 #Astigmatic设计（Sacramento · Astigmatic））",
+   "note": "Sacramento手写体风格字体 · #手写体字体 #Sacramento字体 #Astigmatic设计（Sacramento · Astigmatic）",
    "commit": "",
    "preview": "font",
-   "origin": "sacramento"
+   "origin": "sacramento",
+   "baseNote": "Sacramento · Astigmatic"
   },
   {
    "id": "shadowsintolight",
@@ -2446,10 +2500,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "手写艺术字体 Shadows Into Light · #手写字体 #艺术字体 #设计感（手写艺术字体 Shadows Into Light · #手写字体 #艺术字体 #设计感（Shadows Into Light · Kimberly Geswein））",
+   "note": "手写艺术字体 Shadows Into Light · #手写字体 #艺术字体 #设计感（Shadows Into Light · Kimberly Geswein）",
    "commit": "",
    "preview": "font",
-   "origin": "shadowsintolight"
+   "origin": "shadowsintolight",
+   "baseNote": "Shadows Into Light · Kimberly Geswein"
   },
   {
    "id": "shrikhand",
@@ -2460,10 +2515,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Shrikhand字体，现代艺术风格 · #字体设计 #现代艺术 #字体风格（Shrikhand字体，现代艺术风格 · #字体设计 #现代艺术 #字体风格（Shrikhand · Jonny Pinhorn））",
+   "note": "Shrikhand字体，现代艺术风格 · #字体设计 #现代艺术 #字体风格（Shrikhand · Jonny Pinhorn）",
    "commit": "",
    "preview": "font",
-   "origin": "shrikhand"
+   "origin": "shrikhand",
+   "baseNote": "Shrikhand · Jonny Pinhorn"
   },
   {
    "id": "silkscreen",
@@ -2474,10 +2530,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Silkscreen字体设计，现代感强 · #字体设计 #现代风格 #Silkscreen字体（Silkscreen字体设计，现代感强 · #字体设计 #现代风格 #Silkscreen字体（Silkscreen · Jason Kottke））",
+   "note": "Silkscreen字体设计，现代感强 · #字体设计 #现代风格 #Silkscreen字体（Silkscreen · Jason Kottke）",
    "commit": "",
    "preview": "font",
-   "origin": "silkscreen"
+   "origin": "silkscreen",
+   "baseNote": "Silkscreen · Jason Kottke"
   },
   {
    "id": "sixcaps",
@@ -2488,10 +2545,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "六角无衬线字体，现代风格 · #六角字体 #现代设计 #Vernon Adams（六角无衬线字体，现代风格 · #六角字体 #现代设计 #Vernon Adams（Six Caps · Vernon Adams））",
+   "note": "六角无衬线字体，现代风格 · #六角字体 #现代设计 #Vernon Adams（Six Caps · Vernon Adams）",
    "commit": "",
    "preview": "font",
-   "origin": "sixcaps"
+   "origin": "sixcaps",
+   "baseNote": "Six Caps · Vernon Adams"
   },
   {
    "id": "sourcesans3",
@@ -2502,10 +2560,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "简洁现代无衬线字体 · #字体设计 #现代风格 #无衬线（简洁现代无衬线字体 · #字体设计 #现代风格 #无衬线（Source Sans 3 · Paul D. Hunt））",
+   "note": "简洁现代无衬线字体 · #字体设计 #现代风格 #无衬线（Source Sans 3 · Paul D. Hunt）",
    "commit": "",
    "preview": "font",
-   "origin": "sourcesans3"
+   "origin": "sourcesans3",
+   "baseNote": "Source Sans 3 · Paul D. Hunt"
   },
   {
    "id": "sourceserif4",
@@ -2516,10 +2575,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "源衬字体，经典衬线风格 · #衬线字体 #经典设计 #Frank Grießh（源衬字体，经典衬线风格 · #衬线字体 #经典设计 #Frank Grießh（Source Serif 4 · Frank Grießhammer））",
+   "note": "源衬字体，经典衬线风格 · #衬线字体 #经典设计 #Frank Grießh（Source Serif 4 · Frank Grießhammer）",
    "commit": "",
    "preview": "font",
-   "origin": "sourceserif4"
+   "origin": "sourceserif4",
+   "baseNote": "Source Serif 4 · Frank Grießhammer"
   },
   {
    "id": "spacegrotesk",
@@ -2530,10 +2590,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Space Grotesk Sans Serif 字体 · #字体设计 #无衬线字体 #Florian Kars（Space Grotesk Sans Serif 字体 · #字体设计 #无衬线字体 #Florian Kars（Space Grotesk · Florian Karsten））",
+   "note": "Space Grotesk Sans Serif 字体 · #字体设计 #无衬线字体 #Florian Kars（Space Grotesk · Florian Karsten）",
    "commit": "",
    "preview": "font",
-   "origin": "spacegrotesk"
+   "origin": "spacegrotesk",
+   "baseNote": "Space Grotesk · Florian Karsten"
   },
   {
    "id": "spacemono",
@@ -2544,10 +2605,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Space Mono 简约等宽字体 · #等宽字体 #设计感强 #Colophon Fou（Space Mono 简约等宽字体 · #等宽字体 #设计感强 #Colophon Fou（Space Mono · Colophon Foundry））",
+   "note": "Space Mono 简约等宽字体 · #等宽字体 #设计感强 #Colophon Fou（Space Mono · Colophon Foundry）",
    "commit": "",
    "preview": "font",
-   "origin": "spacemono"
+   "origin": "spacemono",
+   "baseNote": "Space Mono · Colophon Foundry"
   },
   {
    "id": "specialelite",
@@ -2558,10 +2620,11 @@
    "categoryName": "拉丁字体",
    "license": "APACHE2",
    "licenseClass": "permissive",
-   "note": "Special Elite字体，现代设计风格 · #字体设计 #现代风格 #字体应用（Special Elite字体，现代设计风格 · #字体设计 #现代风格 #字体应用（Special Elite · Astigmatic））",
+   "note": "Special Elite字体，现代设计风格 · #字体设计 #现代风格 #字体应用（Special Elite · Astigmatic）",
    "commit": "",
    "preview": "font",
-   "origin": "specialelite"
+   "origin": "specialelite",
+   "baseNote": "Special Elite · Astigmatic"
   },
   {
    "id": "spectral",
@@ -2572,10 +2635,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Spectral serif字体设计 · #Spectral字体 #SERIF风格 #Production T（Spectral serif字体设计 · #Spectral字体 #SERIF风格 #Production T（Spectral · Production Type））",
+   "note": "Spectral serif字体设计 · #Spectral字体 #SERIF风格 #Production T（Spectral · Production Type）",
    "commit": "",
    "preview": "font",
-   "origin": "spectral"
+   "origin": "spectral",
+   "baseNote": "Spectral · Production Type"
   },
   {
    "id": "staatliches",
@@ -2586,10 +2650,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Staatliches字体，现代设计风格 · #字体设计 #现代风格 #Staatliches（Staatliches字体，现代设计风格 · #字体设计 #现代风格 #Staatliches（Staatliches · Brian LaRossa, Erica Carras））",
+   "note": "Staatliches字体，现代设计风格 · #字体设计 #现代风格 #Staatliches（Staatliches · Brian LaRossa, Erica Carras）",
    "commit": "",
    "preview": "font",
-   "origin": "staatliches"
+   "origin": "staatliches",
+   "baseNote": "Staatliches · Brian LaRossa, Erica Carras"
   },
   {
    "id": "teko",
@@ -2600,10 +2665,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Teko sans-serif字体设计 · #字体设计 #SANS_SERIF #印度设计（Teko sans-serif字体设计 · #字体设计 #SANS_SERIF #印度设计（Teko · Indian Type Foundry））",
+   "note": "Teko sans-serif字体设计 · #字体设计 #SANS_SERIF #印度设计（Teko · Indian Type Foundry）",
    "commit": "",
    "preview": "font",
-   "origin": "teko"
+   "origin": "teko",
+   "baseNote": "Teko · Indian Type Foundry"
   },
   {
    "id": "ultra",
@@ -2614,10 +2680,11 @@
    "categoryName": "拉丁字体",
    "license": "APACHE2",
    "licenseClass": "permissive",
-   "note": "Ultra serif字体设计 · #Ultra字体 #SERIF风格 #Astigmatic设计（Ultra serif字体设计 · #Ultra字体 #SERIF风格 #Astigmatic设计（Ultra · Astigmatic））",
+   "note": "Ultra serif字体设计 · #Ultra字体 #SERIF风格 #Astigmatic设计（Ultra · Astigmatic）",
    "commit": "",
    "preview": "font",
-   "origin": "ultra"
+   "origin": "ultra",
+   "baseNote": "Ultra · Astigmatic"
   },
   {
    "id": "unicaone",
@@ -2628,10 +2695,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Unica One字体，现代简约风格 · #字体设计 #现代风格 #简约设计（Unica One字体，现代简约风格 · #字体设计 #现代风格 #简约设计（Unica One · Eduardo Tunni））",
+   "note": "Unica One字体，现代简约风格 · #字体设计 #现代风格 #简约设计（Unica One · Eduardo Tunni）",
    "commit": "",
    "preview": "font",
-   "origin": "unicaone"
+   "origin": "unicaone",
+   "baseNote": "Unica One · Eduardo Tunni"
   },
   {
    "id": "vampiroone",
@@ -2642,10 +2710,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Vampiro One字体，哥特风格显示字体 · #字体设计 #哥特风格 #Riccardo De （Vampiro One字体，哥特风格显示字体 · #字体设计 #哥特风格 #Riccardo De （Vampiro One · Riccardo De Franceschi））",
+   "note": "Vampiro One字体，哥特风格显示字体 · #字体设计 #哥特风格 #Riccardo De （Vampiro One · Riccardo De Franceschi）",
    "commit": "",
    "preview": "font",
-   "origin": "vampiroone"
+   "origin": "vampiroone",
+   "baseNote": "Vampiro One · Riccardo De Franceschi"
   },
   {
    "id": "vidaloka",
@@ -2656,10 +2725,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Vidaloka字体，优雅衬线风格 · #衬线字体 #Cyreal设计 #Vidaloka（Vidaloka字体，优雅衬线风格 · #衬线字体 #Cyreal设计 #Vidaloka（Vidaloka · Cyreal））",
+   "note": "Vidaloka字体，优雅衬线风格 · #衬线字体 #Cyreal设计 #Vidaloka（Vidaloka · Cyreal）",
    "commit": "",
    "preview": "font",
-   "origin": "vidaloka"
+   "origin": "vidaloka",
+   "baseNote": "Vidaloka · Cyreal"
   },
   {
    "id": "worksans",
@@ -2670,10 +2740,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Work Sans 无衬线字体设计 · #字体设计 #无衬线字体 #Wei Huang（Work Sans 无衬线字体设计 · #字体设计 #无衬线字体 #Wei Huang（Work Sans · Wei Huang））",
+   "note": "Work Sans 无衬线字体设计 · #字体设计 #无衬线字体 #Wei Huang（Work Sans · Wei Huang）",
    "commit": "",
    "preview": "font",
-   "origin": "worksans"
+   "origin": "worksans",
+   "baseNote": "Work Sans · Wei Huang"
   },
   {
    "id": "yatraone",
@@ -2684,10 +2755,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Yatra One字体，现代简约风格 · #字体设计 #现代风格 #Catherine Le（Yatra One字体，现代简约风格 · #字体设计 #现代风格 #Catherine Le（Yatra One · Catherine Leigh Schmidt））",
+   "note": "Yatra One字体，现代简约风格 · #字体设计 #现代风格 #Catherine Le（Yatra One · Catherine Leigh Schmidt）",
    "commit": "",
    "preview": "font",
-   "origin": "yatraone"
+   "origin": "yatraone",
+   "baseNote": "Yatra One · Catherine Leigh Schmidt"
   },
   {
    "id": "yesevaone",
@@ -2698,66 +2770,11 @@
    "categoryName": "拉丁字体",
    "license": "OFL",
    "licenseClass": "permissive",
-   "note": "Yeseva One字体，现代设计风格 · #字体设计 #现代风格 #Yeseva One（Yeseva One字体，现代设计风格 · #字体设计 #现代风格 #Yeseva One（Yeseva One · Jovanny Lemonad））",
+   "note": "Yeseva One字体，现代设计风格 · #字体设计 #现代风格 #Yeseva One（Yeseva One · Jovanny Lemonad）",
    "commit": "",
    "preview": "font",
-   "origin": "yesevaone"
-  },
-  {
-   "id": "zcoolkuaile",
-   "file": "zcoolkuaile.html",
-   "url": "/demos/fonts/zcoolkuaile.html",
-   "repo": "google/fonts",
-   "category": "cjk",
-   "categoryName": "中文字体",
-   "license": "OFL",
-   "licenseClass": "permissive",
-   "note": "ZCOOL KuaiLe sans-serif字体 · #ZCOOL KuaiLe #SANS_SERIF #刘冰, 杨康, 吴少杰（ZCOOL KuaiLe sans-serif字体 · #ZCOOL KuaiLe #SANS_SERIF #刘冰, 杨康, 吴少杰（ZCOOL KuaiLe · Liu Bingke, Yang Kang, Wu Shaojie））",
-   "commit": "",
-   "preview": "font",
-   "origin": "zcoolkuaile"
-  },
-  {
-   "id": "zcoolqingkehuangyou",
-   "file": "zcoolqingkehuangyou.html",
-   "url": "/demos/fonts/zcoolqingkehuangyou.html",
-   "repo": "google/fonts",
-   "category": "cjk",
-   "categoryName": "中文字体",
-   "license": "OFL",
-   "licenseClass": "permissive",
-   "note": "ZCOOL QingKe HuangYou 无衬线字体 · #字体设计 #无衬线字体 #ZCOOL（ZCOOL QingKe HuangYou 无衬线字体 · #字体设计 #无衬线字体 #ZCOOL（ZCOOL QingKe HuangYou · Zheng Qingke））",
-   "commit": "",
-   "preview": "font",
-   "origin": "zcoolqingkehuangyou"
-  },
-  {
-   "id": "zcoolxiaowei",
-   "file": "zcoolxiaowei.html",
-   "url": "/demos/fonts/zcoolxiaowei.html",
-   "repo": "google/fonts",
-   "category": "cjk",
-   "categoryName": "中文字体",
-   "license": "OFL",
-   "licenseClass": "permissive",
-   "note": "ZCOOL XiaoWei 无衬线字体 · #字体设计 #无衬线字体 #ZCOOL XiaoWe（ZCOOL XiaoWei 无衬线字体 · #字体设计 #无衬线字体 #ZCOOL XiaoWe（ZCOOL XiaoWei · Li Dawei））",
-   "commit": "",
-   "preview": "font",
-   "origin": "zcoolxiaowei"
-  },
-  {
-   "id": "zhimangxing",
-   "file": "zhimangxing.html",
-   "url": "/demos/fonts/zhimangxing.html",
-   "repo": "google/fonts",
-   "category": "cjk",
-   "categoryName": "中文字体",
-   "license": "OFL",
-   "licenseClass": "permissive",
-   "note": "汉字手写风格字体 · #手写字体 #汉字字体 #设计风格（汉字手写风格字体 · #手写字体 #汉字字体 #设计风格（Zhi Mang Xing · Wei Zhimang））",
-   "commit": "",
-   "preview": "font",
-   "origin": "zhimangxing"
+   "origin": "yesevaone",
+   "baseNote": "Yeseva One · Jovanny Lemonad"
   }
  ]
 }

@@ -13,7 +13,8 @@
    "note": "Bpmf Huninn SANS_SERIF 字体 · #Bpmf Huninn #SANS_SERIF #But Ko（Bpmf Huninn · But Ko, justfont）",
    "commit": "",
    "preview": "font",
-   "origin": "bpmfhuninn"
+   "origin": "bpmfhuninn",
+   "baseNote": "Bpmf Huninn · But Ko, justfont"
   },
   {
    "id": "bpmfiansui",
@@ -27,7 +28,8 @@
    "note": "Bpmf Iansui手写字体 · #手写字体 #Bpmf Iansui #But Ko（Bpmf Iansui · But Ko）",
    "commit": "",
    "preview": "font",
-   "origin": "bpmfiansui"
+   "origin": "bpmfiansui",
+   "baseNote": "Bpmf Iansui · But Ko"
   },
   {
    "id": "bpmfzihikaistd",
@@ -41,7 +43,8 @@
    "note": "Bpmf Zihi Kai Std SANS_SERIF 字体 · #Bpmf Zihi Ka #SANS_SERIF #But Ko（Bpmf Zihi Kai Std · But Ko）",
    "commit": "",
    "preview": "font",
-   "origin": "bpmfzihikaistd"
+   "origin": "bpmfzihikaistd",
+   "baseNote": "Bpmf Zihi Kai Std · But Ko"
   },
   {
    "id": "chirongoroundtc",
@@ -55,7 +58,8 @@
    "note": "Chiron GoRound TC 无衬线字体 · #字体设计 #SANS_SERIF #Tamcy设计（Chiron GoRound TC · Tamcy）",
    "commit": "",
    "preview": "font",
-   "origin": "chirongoroundtc"
+   "origin": "chirongoroundtc",
+   "baseNote": "Chiron GoRound TC · Tamcy"
   },
   {
    "id": "chironheihk",
@@ -69,7 +73,8 @@
    "note": "Chiron Hei HK 无衬线字体 · #字体设计 #无衬线字体 #Chiron Hei H（Chiron Hei HK · Tamcy）",
    "commit": "",
    "preview": "font",
-   "origin": "chironheihk"
+   "origin": "chironheihk",
+   "baseNote": "Chiron Hei HK · Tamcy"
   },
   {
    "id": "chironsunghk",
@@ -83,7 +88,8 @@
    "note": "Chiron Sung HK serif字体 · #Chiron Sung  #SERIF #Tamcy（Chiron Sung HK · Tamcy）",
    "commit": "",
    "preview": "font",
-   "origin": "chironsunghk"
+   "origin": "chironsunghk",
+   "baseNote": "Chiron Sung HK · Tamcy"
   },
   {
    "id": "glow-sans",
@@ -97,7 +103,8 @@
    "note": "未来风格SANS_SERIF字体 · #字体设计 #SANS_SERIF #未来风格（未来荧黑 · Welai）",
    "commit": "",
    "preview": "font",
-   "origin": "glow-sans"
+   "origin": "glow-sans",
+   "baseNote": "未来荧黑 · Welai"
   },
   {
    "id": "huninn",
@@ -111,7 +118,8 @@
    "note": "Huninn sans-serif字体 · #Huninn字体 #SANS_SERIF #设计师justfont（Huninn · justfont）",
    "commit": "",
    "preview": "font",
-   "origin": "huninn"
+   "origin": "huninn",
+   "baseNote": "Huninn · justfont"
   },
   {
    "id": "i-ming",
@@ -125,7 +133,8 @@
    "note": "明体字体，经典SERIF风格 · #明体字体 #SERIF风格 #Ichiten Font（一点明体 · Ichiten Font）",
    "commit": "",
    "preview": "font",
-   "origin": "i-ming"
+   "origin": "i-ming",
+   "baseNote": "一点明体 · Ichiten Font"
   },
   {
    "id": "iansui",
@@ -139,7 +148,8 @@
    "note": "手写风格字体 Iansui · #手写字体 #设计风格 #But Ko设计（Iansui · But Ko）",
    "commit": "",
    "preview": "font",
-   "origin": "iansui"
+   "origin": "iansui",
+   "baseNote": "Iansui · But Ko"
   },
   {
    "id": "liujianmaocao",
@@ -153,7 +163,8 @@
    "note": "手写体书法风格字体 · #书法字体 #手写体 #Liu Jian Mao（Liu Jian Mao Cao · Liu Zhengjiang, Kimberly Geswein, Zh）",
    "commit": "",
    "preview": "font",
-   "origin": "liujianmaocao"
+   "origin": "liujianmaocao",
+   "baseNote": "Liu Jian Mao Cao · Liu Zhengjiang, Kimberly Geswein, Zh"
   },
   {
    "id": "longcang",
@@ -167,7 +178,8 @@
    "note": "书法风格手写字体 · #书法字体 #手写字体 #陈晓敏设计（Long Cang · Chen Xiaomin）",
    "commit": "",
    "preview": "font",
-   "origin": "longcang"
+   "origin": "longcang",
+   "baseNote": "Long Cang · Chen Xiaomin"
   },
   {
    "id": "lxgwmarkergothic",
@@ -181,7 +193,8 @@
    "note": "LXGW Marker Gothic SANS_SERIF 字体 · #字体设计 #LXGW #SANS_SERIF（LXGW Marker Gothic · LXGW）",
    "commit": "",
    "preview": "font",
-   "origin": "lxgwmarkergothic"
+   "origin": "lxgwmarkergothic",
+   "baseNote": "LXGW Marker Gothic · LXGW"
   },
   {
    "id": "lxgwneoxihei",
@@ -195,7 +208,8 @@
    "note": "霞鹜新晰黑字体，现代SANS风格 · #字体设计 #现代风格 #SANS_SERIF（霞鹜新晰黑 · LXGW）",
    "commit": "",
    "preview": "font",
-   "origin": "lxgwneoxihei"
+   "origin": "lxgwneoxihei",
+   "baseNote": "霞鹜新晰黑 · LXGW"
   },
   {
    "id": "lxgwwenkai",
@@ -209,7 +223,8 @@
    "note": "霞鹜文楷书法字体 · #书法字体 #手写字体 #LXGW设计（霞鹜文楷 · LXGW）",
    "commit": "",
    "preview": "font",
-   "origin": "lxgwwenkai"
+   "origin": "lxgwwenkai",
+   "baseNote": "霞鹜文楷 · LXGW"
   },
   {
    "id": "lxgwwenkaimonotc",
@@ -223,7 +238,8 @@
    "note": "LXGW文楷等宽字体，现代简约风格 · #字体设计 #等宽字体 #现代风格（LXGW WenKai Mono TC · LXGW）",
    "commit": "",
    "preview": "font",
-   "origin": "lxgwwenkaimonotc"
+   "origin": "lxgwwenkaimonotc",
+   "baseNote": "LXGW WenKai Mono TC · LXGW"
   },
   {
    "id": "lxgwwenkaitc",
@@ -237,7 +253,8 @@
    "note": "手写风格字体设计 · #字体设计 #手写风格 #LXGW WenKai （LXGW WenKai TC · LXGW）",
    "commit": "",
    "preview": "font",
-   "origin": "lxgwwenkaitc"
+   "origin": "lxgwwenkaitc",
+   "baseNote": "LXGW WenKai TC · LXGW"
   },
   {
    "id": "mashanzheng",
@@ -251,7 +268,8 @@
    "note": "手写体书法风格字体 · #书法字体 #手写体 #字体设计（Ma Shan Zheng · Ma ShanZheng）",
    "commit": "",
    "preview": "font",
-   "origin": "mashanzheng"
+   "origin": "mashanzheng",
+   "baseNote": "Ma Shan Zheng · Ma ShanZheng"
   },
   {
    "id": "notosanshk",
@@ -265,7 +283,8 @@
    "note": "Noto Sans HK 无衬线字体 · #Google字体 #HK风格 #无衬线（Noto Sans HK · Google）",
    "commit": "",
    "preview": "font",
-   "origin": "notosanshk"
+   "origin": "notosanshk",
+   "baseNote": "Noto Sans HK · Google"
   },
   {
    "id": "notosanssc",
@@ -279,7 +298,8 @@
    "note": "Noto Sans SC 无衬线字体 · #Google字体 #中文无衬线（Noto Sans SC · Google）",
    "commit": "",
    "preview": "font",
-   "origin": "notosanssc"
+   "origin": "notosanssc",
+   "baseNote": "Noto Sans SC · Google"
   },
   {
    "id": "notosanstc",
@@ -293,7 +313,8 @@
    "note": "Noto Sans TC SANS_SERIF 字体 · #字体设计 #Google字体（Noto Sans TC · Google）",
    "commit": "",
    "preview": "font",
-   "origin": "notosanstc"
+   "origin": "notosanstc",
+   "baseNote": "Noto Sans TC · Google"
   },
   {
    "id": "notoserifhk",
@@ -307,7 +328,8 @@
    "note": "HK风格衬线字体 · #Noto Serif H #衬线字体 #Google设计（Noto Serif HK · Google）",
    "commit": "",
    "preview": "font",
-   "origin": "notoserifhk"
+   "origin": "notoserifhk",
+   "baseNote": "Noto Serif HK · Google"
   },
   {
    "id": "notoserifsc",
@@ -321,7 +343,8 @@
    "note": "Noto Serif SC 中文衬线字体 · #衬线字体 #Google设计 #中文本（Noto Serif SC · Google）",
    "commit": "",
    "preview": "font",
-   "origin": "notoserifsc"
+   "origin": "notoserifsc",
+   "baseNote": "Noto Serif SC · Google"
   },
   {
    "id": "notoseriftc",
@@ -335,7 +358,8 @@
    "note": "Noto Serif TC 字体，台文SERIF风格 · #Noto Serif T #台文字体 #SERIF字体（Noto Serif TC · Google）",
    "commit": "",
    "preview": "font",
-   "origin": "notoseriftc"
+   "origin": "notoseriftc",
+   "baseNote": "Noto Serif TC · Google"
   },
   {
    "id": "smiley-sans",
@@ -349,7 +373,8 @@
    "note": "得意黑SANS_SERIF字体设计 · #字体设计 #SANS_SERIF #得意黑（得意黑 · Atelier Anchor）",
    "commit": "",
    "preview": "font",
-   "origin": "smiley-sans"
+   "origin": "smiley-sans",
+   "baseNote": "得意黑 · Atelier Anchor"
   },
   {
    "id": "zcoolkuaile",
@@ -363,7 +388,8 @@
    "note": "ZCOOL KuaiLe sans-serif字体 · #ZCOOL KuaiLe #SANS_SERIF #刘冰, 杨康, 吴少杰（ZCOOL KuaiLe · Liu Bingke, Yang Kang, Wu Shaojie）",
    "commit": "",
    "preview": "font",
-   "origin": "zcoolkuaile"
+   "origin": "zcoolkuaile",
+   "baseNote": "ZCOOL KuaiLe · Liu Bingke, Yang Kang, Wu Shaojie"
   },
   {
    "id": "zcoolqingkehuangyou",
@@ -377,7 +403,8 @@
    "note": "ZCOOL QingKe HuangYou 无衬线字体 · #字体设计 #无衬线字体 #ZCOOL（ZCOOL QingKe HuangYou · Zheng Qingke）",
    "commit": "",
    "preview": "font",
-   "origin": "zcoolqingkehuangyou"
+   "origin": "zcoolqingkehuangyou",
+   "baseNote": "ZCOOL QingKe HuangYou · Zheng Qingke"
   },
   {
    "id": "zcoolxiaowei",
@@ -391,7 +418,8 @@
    "note": "ZCOOL XiaoWei 无衬线字体 · #字体设计 #无衬线字体 #ZCOOL XiaoWe（ZCOOL XiaoWei · Li Dawei）",
    "commit": "",
    "preview": "font",
-   "origin": "zcoolxiaowei"
+   "origin": "zcoolxiaowei",
+   "baseNote": "ZCOOL XiaoWei · Li Dawei"
   },
   {
    "id": "zhimangxing",
@@ -405,7 +433,8 @@
    "note": "汉字手写风格字体 · #手写字体 #汉字字体 #设计风格（Zhi Mang Xing · Wei Zhimang）",
    "commit": "",
    "preview": "font",
-   "origin": "zhimangxing"
+   "origin": "zhimangxing",
+   "baseNote": "Zhi Mang Xing · Wei Zhimang"
   },
   {
    "id": "zpix",
@@ -419,7 +448,8 @@
    "note": "像素字体，复古风格 · #字体设计 #复古 #像素字体（最像素 Zpix · SolidZORO）",
    "commit": "",
    "preview": "font",
-   "origin": "zpix"
+   "origin": "zpix",
+   "baseNote": "最像素 Zpix · SolidZORO"
   }
  ]
 }

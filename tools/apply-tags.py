@@ -33,14 +33,21 @@ def main():
         hit = 0
         for it in man.get('files', []):
             rec = tags.get(it['id'])
+            if not rec and '-' in it['id']:
+                # 配色交叉轮的 id 是 `<字体>-<配色>`，标注按字体存，去掉后缀再找一次
+                rec = tags.get(it['id'].rsplit('-', 1)[0])
             if not rec:
                 continue
             bits = [rec['desc']]
             if rec.get('tags'):
                 bits.append(' '.join('#' + t for t in rec['tags']))
-            # 保留原 note 里的"类别/许可"信息，只把 GLM 的描述放前面
-            base = it.get('note', '')
-            it['note'] = ('%s（%s）' % (' · '.join(bits[:2]), base)) if base else ' · '.join(bits[:2])
+            gl = ' · '.join(bits[:2])
+            # 幂等：第一次跑时把原始 note 存进 baseNote，之后永远从 baseNote 重建，
+            # 否则每跑一次就套一层括号（上一版就这么把说明套成"说明（说明（…））"的）。
+            if 'baseNote' not in it:
+                it['baseNote'] = it.get('note', '')
+            base = it['baseNote']
+            it['note'] = ('%s（%s）' % (gl, base)) if base else gl
             hit += 1
         total += len(man.get('files', []))
         if hit:
