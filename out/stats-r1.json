@@ -1,0 +1,336 @@
+{
+ "round": "1",
+ "generated_at": "2026-11-30T21:45:42",
+ "total": 35,
+ "voted": 34,
+ "like": [
+  "7css",
+  "bamboo",
+  "bulma",
+  "css-buttons",
+  "css-loaders",
+  "hamburgers",
+  "hover-css",
+  "loaders-css",
+  "magic-css",
+  "new-css",
+  "nprogress",
+  "open-props",
+  "pico",
+  "sakura",
+  "simple-css",
+  "skeleton",
+  "spectre",
+  "spinkit",
+  "tachyons",
+  "three-dots",
+  "uikit",
+  "uiverse-galaxy",
+  "water-css"
+ ],
+ "dislike": [
+  "98-css",
+  "chota",
+  "concrete-css",
+  "holiday-css",
+  "latex-css",
+  "marx",
+  "milligram",
+  "mvp-css",
+  "tacit",
+  "terminal-css",
+  "xp-css"
+ ],
+ "skip": [],
+ "unvoted": [
+  "loadingio"
+ ],
+ "net": 35.294117647058826,
+ "fast_votes": [],
+ "by_category": {
+  "css-base": {
+   "like": 12,
+   "dislike": 8,
+   "skip": 0,
+   "total": 20
+  },
+  "retro-skin": {
+   "like": 1,
+   "dislike": 3,
+   "skip": 0,
+   "total": 4
+  },
+  "button": {
+   "like": 5,
+   "dislike": 0,
+   "skip": 0,
+   "total": 5
+  },
+  "loading": {
+   "like": 5,
+   "dislike": 0,
+   "skip": 0,
+   "total": 6
+  }
+ },
+ "by_license": {
+  "MIT": {
+   "like": 22,
+   "dislike": 11,
+   "skip": 0,
+   "total": 33
+  },
+  "custom-noncommercial": {
+   "like": 1,
+   "dislike": 0,
+   "skip": 0,
+   "total": 1
+  },
+  "CC0-1.0": {
+   "like": 0,
+   "dislike": 0,
+   "skip": 0,
+   "total": 1
+  }
+ },
+ "items": {
+  "water-css": {
+   "vote": "like",
+   "ms": 6055,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "kognise/water.css"
+  },
+  "pico": {
+   "vote": "like",
+   "ms": 3190,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "picocss/pico"
+  },
+  "chota": {
+   "vote": "dislike",
+   "ms": 4630,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "jenil/chota"
+  },
+  "sakura": {
+   "vote": "like",
+   "ms": 1660,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "oxalorg/sakura"
+  },
+  "new-css": {
+   "vote": "like",
+   "ms": 1435,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "xz/new.css"
+  },
+  "simple-css": {
+   "vote": "like",
+   "ms": 1237,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "kevquirk/simple.css"
+  },
+  "marx": {
+   "vote": "dislike",
+   "ms": 1917,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "mblode/marx"
+  },
+  "latex-css": {
+   "vote": "dislike",
+   "ms": 2262,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "vincentdoerig/latex-css"
+  },
+  "holiday-css": {
+   "vote": "dislike",
+   "ms": 1937,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "EvgenyOrekhov/holiday.css"
+  },
+  "concrete-css": {
+   "vote": "dislike",
+   "ms": 1059,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "louismerlin/concrete.css"
+  },
+  "tacit": {
+   "vote": "dislike",
+   "ms": 2392,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "yegor256/tacit"
+  },
+  "bamboo": {
+   "vote": "like",
+   "ms": 1424,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "rilwis/bamboo"
+  },
+  "milligram": {
+   "vote": "dislike",
+   "ms": 1847,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "milligram/milligram"
+  },
+  "skeleton": {
+   "vote": "like",
+   "ms": 2451,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "dhg/Skeleton"
+  },
+  "spectre": {
+   "vote": "like",
+   "ms": 956,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "picturepan2/spectre"
+  },
+  "bulma": {
+   "vote": "like",
+   "ms": 881,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "jgthms/bulma"
+  },
+  "uikit": {
+   "vote": "like",
+   "ms": 1553,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "uikit/uikit"
+  },
+  "tachyons": {
+   "vote": "like",
+   "ms": 1543,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "tachyons-css/tachyons"
+  },
+  "open-props": {
+   "vote": "like",
+   "ms": 3301,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "argyleink/open-props"
+  },
+  "mvp-css": {
+   "vote": "dislike",
+   "ms": 2044,
+   "category": "css-base",
+   "license": "MIT",
+   "repo": "andybrewer/mvp"
+  },
+  "98-css": {
+   "vote": "dislike",
+   "ms": 1961,
+   "category": "retro-skin",
+   "license": "MIT",
+   "repo": "jdan/98.css"
+  },
+  "xp-css": {
+   "vote": "dislike",
+   "ms": 2104,
+   "category": "retro-skin",
+   "license": "MIT",
+   "repo": "botoxparty/XP.css"
+  },
+  "7css": {
+   "vote": "like",
+   "ms": 1759,
+   "category": "retro-skin",
+   "license": "MIT",
+   "repo": "khang-nd/7.css"
+  },
+  "terminal-css": {
+   "vote": "dislike",
+   "ms": 1398,
+   "category": "retro-skin",
+   "license": "MIT",
+   "repo": "Gioni06/terminal.css"
+  },
+  "css-buttons": {
+   "vote": "like",
+   "ms": 1468,
+   "category": "button",
+   "license": "MIT",
+   "repo": "eludadev/css-buttons"
+  },
+  "hover-css": {
+   "vote": "like",
+   "ms": 12928,
+   "category": "button",
+   "license": "custom-noncommercial",
+   "repo": "IanLunn/Hover"
+  },
+  "magic-css": {
+   "vote": "like",
+   "ms": 7382,
+   "category": "button",
+   "license": "MIT",
+   "repo": "miniMAC/magic"
+  },
+  "uiverse-galaxy": {
+   "vote": "like",
+   "ms": 4705,
+   "category": "button",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "hamburgers": {
+   "vote": "like",
+   "ms": 5175,
+   "category": "button",
+   "license": "MIT",
+   "repo": "jonsuh/hamburgers"
+  },
+  "loaders-css": {
+   "vote": "like",
+   "ms": 2232,
+   "category": "loading",
+   "license": "MIT",
+   "repo": "ConnorAtherton/loaders.css"
+  },
+  "spinkit": {
+   "vote": "like",
+   "ms": 2388,
+   "category": "loading",
+   "license": "MIT",
+   "repo": "tobiasahlin/SpinKit"
+  },
+  "three-dots": {
+   "vote": "like",
+   "ms": 2820,
+   "category": "loading",
+   "license": "MIT",
+   "repo": "nzbin/three-dots"
+  },
+  "css-loaders": {
+   "vote": "like",
+   "ms": 17666,
+   "category": "loading",
+   "license": "MIT",
+   "repo": "lukehaas/css-loaders"
+  },
+  "nprogress": {
+   "vote": "like",
+   "ms": 7712,
+   "category": "loading",
+   "license": "MIT",
+   "repo": "rstacruz/nprogress"
+  }
+ }
+}

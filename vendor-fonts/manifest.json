@@ -31,7 +31,3127 @@
    "size": 90988,
    "license_dir": "ofl",
    "fetched_at": "2026-11-30T21:18:45"
+  },
+  "archivo": {
+   "family": "archivo",
+   "status": "ok",
+   "name": "Archivo",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Omnibus-Type",
+   "script": "latin",
+   "files": [
+    "Archivo[wdth,wght].ttf"
+   ],
+   "size": 658596,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:26"
+  },
+  "abrilfatface": {
+   "family": "abrilfatface",
+   "status": "ok",
+   "name": "Abril Fatface",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "TypeTogether",
+   "script": "latin",
+   "files": [
+    "AbrilFatface-Regular.ttf"
+   ],
+   "size": 67364,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:20"
+  },
+  "alfaslabone": {
+   "family": "alfaslabone",
+   "status": "ok",
+   "name": "Alfa Slab One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "JM Solé",
+   "script": "latin",
+   "files": [
+    "AlfaSlabOne-Regular.ttf"
+   ],
+   "size": 97376,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:20"
+  },
+  "audiowide": {
+   "family": "audiowide",
+   "status": "ok",
+   "name": "Audiowide",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Astigmatic",
+   "script": "latin",
+   "files": [
+    "Audiowide-Regular.ttf"
+   ],
+   "size": 69916,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:19"
+  },
+  "bangers": {
+   "family": "bangers",
+   "status": "ok",
+   "name": "Bangers",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Vernon Adams",
+   "script": "latin",
+   "files": [
+    "Bangers-Regular.ttf"
+   ],
+   "size": 93148,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:26"
+  },
+  "bebasneue": {
+   "family": "bebasneue",
+   "status": "ok",
+   "name": "Bebas Neue",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Ryoichi Tsunekawa",
+   "script": "latin",
+   "files": [
+    "BebasNeue-Regular.ttf"
+   ],
+   "size": 61400,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:24"
+  },
+  "bevan": {
+   "family": "bevan",
+   "status": "ok",
+   "name": "Bevan",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Vernon Adams",
+   "script": "latin",
+   "files": [
+    "Bevan-Regular.ttf"
+   ],
+   "size": 118004,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:20"
+  },
+  "bigshotone": {
+   "family": "bigshotone",
+   "status": "ok",
+   "name": "Bigshot One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Gesine Todt",
+   "script": "latin",
+   "files": [
+    "BigshotOne-Regular.ttf"
+   ],
+   "size": 44836,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:18"
+  },
+  "bowlbyone": {
+   "family": "bowlbyone",
+   "status": "ok",
+   "name": "Bowlby One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Vernon Adams",
+   "script": "latin",
+   "files": [
+    "BowlbyOne-Regular.ttf"
+   ],
+   "size": 59856,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:19"
+  },
+  "bungee": {
+   "family": "bungee",
+   "status": "ok",
+   "name": "Bungee",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "David Jonathan Ross",
+   "script": "latin",
+   "files": [
+    "Bungee-Regular.ttf"
+   ],
+   "size": 118996,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:23"
+  },
+  "bungeeinline": {
+   "family": "bungeeinline",
+   "status": "ok",
+   "name": "Bungee Inline",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "David Jonathan Ross",
+   "script": "latin",
+   "files": [
+    "BungeeInline-Regular.ttf"
+   ],
+   "size": 152376,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:27"
+  },
+  "bungeeshade": {
+   "family": "bungeeshade",
+   "status": "ok",
+   "name": "Bungee Shade",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "David Jonathan Ross",
+   "script": "latin",
+   "files": [
+    "BungeeShade-Regular.ttf"
+   ],
+   "size": 304936,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:26"
+  },
+  "bungeeoutline": {
+   "family": "bungeeoutline",
+   "status": "ok",
+   "name": "Bungee Outline",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "David Jonathan Ross",
+   "script": "latin",
+   "files": [
+    "BungeeOutline-Regular.ttf"
+   ],
+   "size": 202152,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:24"
+  },
+  "cabinsketch": {
+   "family": "cabinsketch",
+   "status": "ok",
+   "name": "Cabin Sketch",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Impallari Type",
+   "script": "latin",
+   "files": [
+    "CabinSketch-Regular.ttf"
+   ],
+   "size": 156232,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:29"
+  },
+  "caveatbrush": {
+   "family": "caveatbrush",
+   "status": "ok",
+   "name": "Caveat Brush",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Impallari Type",
+   "script": "latin",
+   "files": [
+    "CaveatBrush-Regular.ttf"
+   ],
+   "size": 295568,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:28"
+  },
+  "chicle": {
+   "family": "chicle",
+   "status": "ok",
+   "name": "Chicle",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Sudtipos",
+   "script": "latin",
+   "files": [
+    "Chicle-Regular.ttf"
+   ],
+   "size": 41032,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:30"
+  },
+  "cinzel": {
+   "family": "cinzel",
+   "status": "ok",
+   "name": "Cinzel",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Natanael Gama",
+   "script": "latin",
+   "files": [
+    "Cinzel[wght].ttf"
+   ],
+   "size": 125468,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:31"
+  },
+  "cinzeldecorative": {
+   "family": "cinzeldecorative",
+   "status": "ok",
+   "name": "Cinzel Decorative",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Natanael Gama",
+   "script": "latin",
+   "files": [
+    "CinzelDecorative-Regular.ttf"
+   ],
+   "size": 60408,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:30"
+  },
+  "climatecrisis": {
+   "family": "climatecrisis",
+   "status": "ok",
+   "name": "Climate Crisis",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Daniel Coull, Eino Korkala",
+   "script": "latin",
+   "files": [
+    "ClimateCrisis[YEAR].ttf"
+   ],
+   "size": 3601356,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:43"
+  },
+  "concertone": {
+   "family": "concertone",
+   "status": "ok",
+   "name": "Concert One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Johan Kallas, Mihkel Virkus",
+   "script": "latin",
+   "files": [
+    "ConcertOne-Regular.ttf"
+   ],
+   "size": 71028,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:31"
+  },
+  "creepster": {
+   "family": "creepster",
+   "status": "ok",
+   "name": "Creepster",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Sideshow",
+   "script": "latin",
+   "files": [
+    "Creepster-Regular.ttf"
+   ],
+   "size": 62724,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:30"
+  },
+  "dmserifdisplay": {
+   "family": "dmserifdisplay",
+   "status": "ok",
+   "name": "DM Serif Display",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Colophon Foundry",
+   "script": "latin",
+   "files": [
+    "DMSerifDisplay-Regular.ttf"
+   ],
+   "size": 76580,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:36"
+  },
+  "ewert": {
+   "family": "ewert",
+   "status": "ok",
+   "name": "Ewert",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Johan Kallas, Mihkel Virkus",
+   "script": "latin",
+   "files": [
+    "Ewert-Regular.ttf"
+   ],
+   "size": 70752,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:33"
+  },
+  "fascinate": {
+   "family": "fascinate",
+   "status": "ok",
+   "name": "Fascinate",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Astigmatic",
+   "script": "latin",
+   "files": [
+    "Fascinate-Regular.ttf"
+   ],
+   "size": 51900,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:33"
+  },
+  "fjallaone": {
+   "family": "fjallaone",
+   "status": "ok",
+   "name": "Fjalla One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Sorkin Type, Irina Smirnova",
+   "script": "latin",
+   "files": [
+    "FjallaOne-Regular.ttf"
+   ],
+   "size": 209052,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:33"
+  },
+  "frederickathegreat": {
+   "family": "frederickathegreat",
+   "status": "ok",
+   "name": "Fredericka the Great",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Tart Workshop",
+   "script": "latin",
+   "files": [
+    "FrederickatheGreat-Regular.ttf"
+   ],
+   "size": 486016,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:38"
+  },
+  "freckleface": {
+   "family": "freckleface",
+   "status": "ok",
+   "name": "Freckle Face",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Astigmatic",
+   "script": "latin",
+   "files": [
+    "FreckleFace-Regular.ttf"
+   ],
+   "size": 121088,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:36"
+  },
+  "fugazone": {
+   "family": "fugazone",
+   "status": "ok",
+   "name": "Fugaz One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "LatinoType",
+   "script": "latin",
+   "files": [
+    "FugazOne-Regular.ttf"
+   ],
+   "size": 27868,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:40"
+  },
+  "graduate": {
+   "family": "graduate",
+   "status": "ok",
+   "name": "Graduate",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Eduardo Tunni",
+   "script": "latin",
+   "files": [
+    "Graduate-Regular.ttf"
+   ],
+   "size": 59296,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:37"
+  },
+  "greatvibes": {
+   "family": "greatvibes",
+   "status": "ok",
+   "name": "Great Vibes",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Robert Leuschke",
+   "script": "latin",
+   "files": [
+    "GreatVibes-Regular.ttf"
+   ],
+   "size": 457588,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:38"
+  },
+  "hennypenny": {
+   "family": "hennypenny",
+   "status": "ok",
+   "name": "Henny Penny",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Brownfox",
+   "script": "latin",
+   "files": [
+    "HennyPenny-Regular.ttf"
+   ],
+   "size": 92596,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:40"
+  },
+  "jockeyone": {
+   "family": "jockeyone",
+   "status": "ok",
+   "name": "Jockey One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "TypeTogether",
+   "script": "latin",
+   "files": [
+    "JockeyOne-Regular.ttf"
+   ],
+   "size": 48608,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:39"
+  },
+  "kaushanscript": {
+   "family": "kaushanscript",
+   "status": "ok",
+   "name": "Kaushan Script",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Impallari Type",
+   "script": "latin",
+   "files": [
+    "KaushanScript-Regular.ttf"
+   ],
+   "size": 210672,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:40"
+  },
+  "kellyslab": {
+   "family": "kellyslab",
+   "status": "ok",
+   "name": "Kelly Slab",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Denis Masharov",
+   "script": "latin",
+   "files": [
+    "KellySlab-Regular.ttf"
+   ],
+   "size": 77816,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:45"
+  },
+  "kronaone": {
+   "family": "kronaone",
+   "status": "ok",
+   "name": "Krona One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Yvonne Schüttler",
+   "script": "latin",
+   "files": [
+    "KronaOne-Regular.ttf"
+   ],
+   "size": 35168,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:39"
+  },
+  "lacquer": {
+   "family": "lacquer",
+   "status": "ok",
+   "name": "Lacquer",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Niki Polyocan, Eli Block",
+   "script": "latin",
+   "files": [
+    "Lacquer-Regular.ttf"
+   ],
+   "size": 294060,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:44"
+  },
+  "limelight": {
+   "family": "limelight",
+   "status": "ok",
+   "name": "Limelight",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Nicole Fally, Sorkin Type",
+   "script": "latin",
+   "files": [
+    "Limelight-Regular.ttf"
+   ],
+   "size": 132292,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:42"
+  },
+  "lobster": {
+   "family": "lobster",
+   "status": "ok",
+   "name": "Lobster",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Impallari Type",
+   "script": "latin",
+   "files": [
+    "Lobster-Regular.ttf"
+   ],
+   "size": 406076,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:47"
+  },
+  "lobstertwo": {
+   "family": "lobstertwo",
+   "status": "ok",
+   "name": "Lobster Two",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Impallari Type",
+   "script": "latin",
+   "files": [
+    "LobsterTwo-Regular.ttf"
+   ],
+   "size": 254332,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:44"
+  },
+  "metalmania": {
+   "family": "metalmania",
+   "status": "ok",
+   "name": "Metal Mania",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Open Window",
+   "script": "latin",
+   "files": [
+    "MetalMania-Regular.ttf"
+   ],
+   "size": 254568,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:51"
+  },
+  "monoton": {
+   "family": "monoton",
+   "status": "ok",
+   "name": "Monoton",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Vernon Adams",
+   "script": "latin",
+   "files": [
+    "Monoton-Regular.ttf"
+   ],
+   "size": 51604,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:46"
+  },
+  "nosifer": {
+   "family": "nosifer",
+   "status": "ok",
+   "name": "Nosifer",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Typomondo",
+   "script": "latin",
+   "files": [
+    "Nosifer-Regular.ttf"
+   ],
+   "size": 43272,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:44"
+  },
+  "orbitron": {
+   "family": "orbitron",
+   "status": "ok",
+   "name": "Orbitron",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Matt McInerney",
+   "script": "latin",
+   "files": [
+    "Orbitron[wght].ttf"
+   ],
+   "size": 38576,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:46"
+  },
+  "pacifico": {
+   "family": "pacifico",
+   "status": "ok",
+   "name": "Pacifico",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Vernon Adams, Jacques Le Bailly, Botjo Nikoltchev, Ani Petrova",
+   "script": "latin",
+   "files": [
+    "Pacifico-Regular.ttf"
+   ],
+   "size": 329380,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:49"
+  },
+  "paytoneone": {
+   "family": "paytoneone",
+   "status": "ok",
+   "name": "Paytone One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Vernon Adams",
+   "script": "latin",
+   "files": [
+    "PaytoneOne-Regular.ttf"
+   ],
+   "size": 114648,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:48"
+  },
+  "pirataone": {
+   "family": "pirataone",
+   "status": "ok",
+   "name": "Pirata One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Rodrigo Fuenzalida, Nicolas Massi",
+   "script": "latin",
+   "files": [
+    "PirataOne-Regular.ttf"
+   ],
+   "size": 56316,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:51"
+  },
+  "plaster": {
+   "family": "plaster",
+   "status": "ok",
+   "name": "Plaster",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Sorkin Type",
+   "script": "latin",
+   "files": [
+    "Plaster-Regular.ttf"
+   ],
+   "size": 32852,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:51"
+  },
+  "russoone": {
+   "family": "russoone",
+   "status": "ok",
+   "name": "Russo One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Jovanny Lemonad",
+   "script": "latin",
+   "files": [
+    "RussoOne-Regular.ttf"
+   ],
+   "size": 39124,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:53"
+  },
+  "sacramento": {
+   "family": "sacramento",
+   "status": "ok",
+   "name": "Sacramento",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Astigmatic",
+   "script": "latin",
+   "files": [
+    "Sacramento-Regular.ttf"
+   ],
+   "size": 79696,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:49"
+  },
+  "shrikhand": {
+   "family": "shrikhand",
+   "status": "ok",
+   "name": "Shrikhand",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Jonny Pinhorn",
+   "script": "latin",
+   "files": [
+    "Shrikhand-Regular.ttf"
+   ],
+   "size": 220804,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:53"
+  },
+  "silkscreen": {
+   "family": "silkscreen",
+   "status": "ok",
+   "name": "Silkscreen",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Jason Kottke",
+   "script": "latin",
+   "files": [
+    "Silkscreen-Regular.ttf"
+   ],
+   "size": 32220,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:50"
+  },
+  "sixcaps": {
+   "family": "sixcaps",
+   "status": "ok",
+   "name": "Six Caps",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Vernon Adams",
+   "script": "latin",
+   "files": [
+    "SixCaps.ttf"
+   ],
+   "size": 46388,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:52"
+  },
+  "specialelite": {
+   "family": "specialelite",
+   "status": "ok",
+   "name": "Special Elite",
+   "license": "APACHE2",
+   "license_file": "LICENSE.txt",
+   "category": "DISPLAY",
+   "designer": "Astigmatic",
+   "script": "latin",
+   "files": [
+    "SpecialElite-Regular.ttf"
+   ],
+   "size": 166180,
+   "license_dir": "apache",
+   "fetched_at": "2026-11-30T21:35:12"
+  },
+  "staatliches": {
+   "family": "staatliches",
+   "status": "ok",
+   "name": "Staatliches",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Brian LaRossa, Erica Carras",
+   "script": "latin",
+   "files": [
+    "Staatliches-Regular.ttf"
+   ],
+   "size": 63316,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:53"
+  },
+  "teko": {
+   "family": "teko",
+   "status": "ok",
+   "name": "Teko",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Indian Type Foundry",
+   "script": "latin",
+   "files": [
+    "Teko[wght].ttf"
+   ],
+   "size": 292108,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:55"
+  },
+  "ultra": {
+   "family": "ultra",
+   "status": "ok",
+   "name": "Ultra",
+   "license": "APACHE2",
+   "license_file": "LICENSE.txt",
+   "category": "SERIF",
+   "designer": "Astigmatic",
+   "script": "latin",
+   "files": [
+    "Ultra-Regular.ttf"
+   ],
+   "size": 52472,
+   "license_dir": "apache",
+   "fetched_at": "2026-11-30T21:35:09"
+  },
+  "unicaone": {
+   "family": "unicaone",
+   "status": "ok",
+   "name": "Unica One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Eduardo Tunni",
+   "script": "latin",
+   "files": [
+    "UnicaOne-Regular.ttf"
+   ],
+   "size": 71872,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:56"
+  },
+  "vampiroone": {
+   "family": "vampiroone",
+   "status": "ok",
+   "name": "Vampiro One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Riccardo De Franceschi",
+   "script": "latin",
+   "files": [
+    "VampiroOne-Regular.ttf"
+   ],
+   "size": 27920,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:57"
+  },
+  "vidaloka": {
+   "family": "vidaloka",
+   "status": "ok",
+   "name": "Vidaloka",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Cyreal",
+   "script": "latin",
+   "files": [
+    "Vidaloka-Regular.ttf"
+   ],
+   "size": 135540,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:57"
+  },
+  "yesevaone": {
+   "family": "yesevaone",
+   "status": "ok",
+   "name": "Yeseva One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Jovanny Lemonad",
+   "script": "latin",
+   "files": [
+    "YesevaOne-Regular.ttf"
+   ],
+   "size": 108016,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:56"
+  },
+  "yatraone": {
+   "family": "yatraone",
+   "status": "ok",
+   "name": "Yatra One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Catherine Leigh Schmidt",
+   "script": "latin",
+   "files": [
+    "YatraOne-Regular.ttf"
+   ],
+   "size": 276324,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:59"
+  },
+  "aladin": {
+   "family": "aladin",
+   "status": "ok",
+   "name": "Aladin",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Sudtipos",
+   "script": "latin",
+   "files": [
+    "Aladin-Regular.ttf"
+   ],
+   "size": 42180,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:34:58"
+  },
+  "allura": {
+   "family": "allura",
+   "status": "ok",
+   "name": "Allura",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Robert Leuschke",
+   "script": "latin",
+   "files": [
+    "Allura-Regular.ttf"
+   ],
+   "size": 246632,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:02"
+  },
+  "amaticsc": {
+   "family": "amaticsc",
+   "status": "ok",
+   "name": "Amatic SC",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Vernon Adams, Ben Nathan, Thomas Jockin",
+   "script": "latin",
+   "files": [
+    "AmaticSC-Regular.ttf"
+   ],
+   "size": 151624,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:02"
+  },
+  "amethysta": {
+   "family": "amethysta",
+   "status": "ok",
+   "name": "Amethysta",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Cyreal",
+   "script": "latin",
+   "files": [
+    "Amethysta-Regular.ttf"
+   ],
+   "size": 66348,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:02"
+  },
+  "architectsdaughter": {
+   "family": "architectsdaughter",
+   "status": "ok",
+   "name": "Architects Daughter",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Kimberly Geswein",
+   "script": "latin",
+   "files": [
+    "ArchitectsDaughter-Regular.ttf"
+   ],
+   "size": 43352,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:02"
+  },
+  "arizonia": {
+   "family": "arizonia",
+   "status": "ok",
+   "name": "Arizonia",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Robert Leuschke",
+   "script": "latin",
+   "files": [
+    "Arizonia-Regular.ttf"
+   ],
+   "size": 126276,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:01"
+  },
+  "badscript": {
+   "family": "badscript",
+   "status": "ok",
+   "name": "Bad Script",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Gaslight",
+   "script": "latin",
+   "files": [
+    "BadScript-Regular.ttf"
+   ],
+   "size": 184216,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:02"
+  },
+  "baloo2": {
+   "family": "baloo2",
+   "status": "ok",
+   "name": "Baloo 2",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Ek Type",
+   "script": "latin",
+   "files": [
+    "Baloo2[wght].ttf"
+   ],
+   "size": 683200,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:05"
+  },
+  "berkshireswash": {
+   "family": "berkshireswash",
+   "status": "ok",
+   "name": "Berkshire Swash",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Astigmatic",
+   "script": "latin",
+   "files": [
+    "BerkshireSwash-Regular.ttf"
+   ],
+   "size": 58400,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:04"
+  },
+  "boogaloo": {
+   "family": "boogaloo",
+   "status": "ok",
+   "name": "Boogaloo",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "John Vargas Beltrán",
+   "script": "latin",
+   "files": [
+    "Boogaloo-Regular.ttf"
+   ],
+   "size": 33960,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:04"
+  },
+  "bubblegumsans": {
+   "family": "bubblegumsans",
+   "status": "ok",
+   "name": "Bubblegum Sans",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Sudtipos",
+   "script": "latin",
+   "files": [
+    "BubblegumSans-Regular.ttf"
+   ],
+   "size": 38844,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:06"
+  },
+  "caesardressing": {
+   "family": "caesardressing",
+   "status": "ok",
+   "name": "Caesar Dressing",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Open Window",
+   "script": "latin",
+   "files": [
+    "CaesarDressing-Regular.ttf"
+   ],
+   "size": 89628,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:09"
+  },
+  "carterone": {
+   "family": "carterone",
+   "status": "ok",
+   "name": "Carter One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Vernon Adams",
+   "script": "latin",
+   "files": [
+    "CarterOne.ttf"
+   ],
+   "size": 66532,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:11"
+  },
+  "chango": {
+   "family": "chango",
+   "status": "ok",
+   "name": "Chango",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Fontstage",
+   "script": "latin",
+   "files": [
+    "Chango-Regular.ttf"
+   ],
+   "size": 40732,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:06"
+  },
+  "chelaone": {
+   "family": "chelaone",
+   "status": "ok",
+   "name": "Chela One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Miguel Hernandez",
+   "script": "latin",
+   "files": [
+    "ChelaOne-Regular.ttf"
+   ],
+   "size": 35744,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:07"
+  },
+  "cherrybombone": {
+   "family": "cherrybombone",
+   "status": "ok",
+   "name": "Cherry Bomb One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Satsuyako",
+   "script": "latin",
+   "files": [
+    "CherryBombOne-Regular.ttf"
+   ],
+   "size": 214940,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:13"
+  },
+  "comicneue": {
+   "family": "comicneue",
+   "status": "ok",
+   "name": "Comic Neue",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Craig Rozynski, Hrant Papazian",
+   "script": "latin",
+   "files": [
+    "ComicNeue-Regular.ttf"
+   ],
+   "size": 57248,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:09"
+  },
+  "cookie": {
+   "family": "cookie",
+   "status": "ok",
+   "name": "Cookie",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Ania Kruk",
+   "script": "latin",
+   "files": [
+    "Cookie-Regular.ttf"
+   ],
+   "size": 43800,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:11"
+  },
+  "courgette": {
+   "family": "courgette",
+   "status": "ok",
+   "name": "Courgette",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Karolina Lach",
+   "script": "latin",
+   "files": [
+    "Courgette-Regular.ttf"
+   ],
+   "size": 122072,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:12"
+  },
+  "cutefont": {
+   "family": "cutefont",
+   "status": "ok",
+   "name": "Cute Font",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "TypoDesign Lab. Inc",
+   "script": "latin",
+   "files": [
+    "CuteFont-Regular.ttf"
+   ],
+   "size": 1027936,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:14"
+  },
+  "damion": {
+   "family": "damion",
+   "status": "ok",
+   "name": "Damion",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Vernon Adams",
+   "script": "latin",
+   "files": [
+    "Damion-Regular.ttf"
+   ],
+   "size": 75756,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:13"
+  },
+  "dancingscript": {
+   "family": "dancingscript",
+   "status": "ok",
+   "name": "Dancing Script",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Impallari Type",
+   "script": "latin",
+   "files": [
+    "DancingScript[wght].ttf"
+   ],
+   "size": 133636,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:14"
+  },
+  "devonshire": {
+   "family": "devonshire",
+   "status": "ok",
+   "name": "Devonshire",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Astigmatic",
+   "script": "latin",
+   "files": [
+    "Devonshire-Regular.ttf"
+   ],
+   "size": 67240,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:12"
+  },
+  "dynalight": {
+   "family": "dynalight",
+   "status": "ok",
+   "name": "Dynalight",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Astigmatic",
+   "script": "latin",
+   "files": [
+    "Dynalight-Regular.ttf"
+   ],
+   "size": 53148,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:15"
+  },
+  "eaglelake": {
+   "family": "eaglelake",
+   "status": "ok",
+   "name": "Eagle Lake",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Astigmatic",
+   "script": "latin",
+   "files": [
+    "EagleLake-Regular.ttf"
+   ],
+   "size": 78000,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:17"
+  },
+  "eater": {
+   "family": "eater",
+   "status": "ok",
+   "name": "Eater",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Typomondo",
+   "script": "latin",
+   "files": [
+    "Eater-Regular.ttf"
+   ],
+   "size": 83928,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:19"
+  },
+  "ephesis": {
+   "family": "ephesis",
+   "status": "ok",
+   "name": "Ephesis",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Robert Leuschke",
+   "script": "latin",
+   "files": [
+    "Ephesis-Regular.ttf"
+   ],
+   "size": 142188,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:19"
+  },
+  "euphoriascript": {
+   "family": "euphoriascript",
+   "status": "ok",
+   "name": "Euphoria Script",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Sabrina Mariela Lopez",
+   "script": "latin",
+   "files": [
+    "EuphoriaScript-Regular.ttf"
+   ],
+   "size": 38424,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:15"
+  },
+  "explora": {
+   "family": "explora",
+   "status": "ok",
+   "name": "Explora",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Robert Leuschke",
+   "script": "latin",
+   "files": [
+    "Explora-Regular.ttf"
+   ],
+   "size": 164680,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:17"
+  },
+  "felipa": {
+   "family": "felipa",
+   "status": "ok",
+   "name": "Felipa",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Fontstage",
+   "script": "latin",
+   "files": [
+    "Felipa-Regular.ttf"
+   ],
+   "size": 40000,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:20"
+  },
+  "fingerpaint": {
+   "family": "fingerpaint",
+   "status": "ok",
+   "name": "Finger Paint",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Carrois Apostrophe",
+   "script": "latin",
+   "files": [
+    "FingerPaint-Regular.ttf"
+   ],
+   "size": 107440,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:17"
+  },
+  "flamenco": {
+   "family": "flamenco",
+   "status": "ok",
+   "name": "Flamenco",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "LatinoType",
+   "script": "latin",
+   "files": [
+    "Flamenco-Regular.ttf"
+   ],
+   "size": 36576,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:17"
+  },
+  "frijole": {
+   "family": "frijole",
+   "status": "ok",
+   "name": "Frijole",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Sideshow",
+   "script": "latin",
+   "files": [
+    "Frijole-Regular.ttf"
+   ],
+   "size": 227860,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:22"
+  },
+  "gabriela": {
+   "family": "gabriela",
+   "status": "ok",
+   "name": "Gabriela",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Eduardo Tunni",
+   "script": "latin",
+   "files": [
+    "Gabriela-Regular.ttf"
+   ],
+   "size": 70984,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:19"
+  },
+  "galada": {
+   "family": "galada",
+   "status": "ok",
+   "name": "Galada",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Black Foundry",
+   "script": "latin",
+   "files": [
+    "Galada-Regular.ttf"
+   ],
+   "size": 187776,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:21"
+  },
+  "galindo": {
+   "family": "galindo",
+   "status": "ok",
+   "name": "Galindo",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Astigmatic",
+   "script": "latin",
+   "files": [
+    "Galindo-Regular.ttf"
+   ],
+   "size": 58104,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:21"
+  },
+  "geostar": {
+   "family": "geostar",
+   "status": "ok",
+   "name": "Geostar",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Joe Prince",
+   "script": "latin",
+   "files": [
+    "Geostar-Regular.ttf"
+   ],
+   "size": 41288,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:23"
+  },
+  "geostarfill": {
+   "family": "geostarfill",
+   "status": "ok",
+   "name": "Geostar Fill",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Joe Prince",
+   "script": "latin",
+   "files": [
+    "GeostarFill-Regular.ttf"
+   ],
+   "size": 38824,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:27"
+  },
+  "germaniaone": {
+   "family": "germaniaone",
+   "status": "ok",
+   "name": "Germania One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "John Vargas Beltrán",
+   "script": "latin",
+   "files": [
+    "GermaniaOne-Regular.ttf"
+   ],
+   "size": 33240,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:23"
+  },
+  "girassol": {
+   "family": "girassol",
+   "status": "ok",
+   "name": "Girassol",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Liam Spradlin",
+   "script": "latin",
+   "files": [
+    "Girassol-Regular.ttf"
+   ],
+   "size": 37644,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:28"
+  },
+  "gloriahallelujah": {
+   "family": "gloriahallelujah",
+   "status": "ok",
+   "name": "Gloria Hallelujah",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Kimberly Geswein",
+   "script": "latin",
+   "files": [
+    "GloriaHallelujah.ttf"
+   ],
+   "size": 59812,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:26"
+  },
+  "goblinone": {
+   "family": "goblinone",
+   "status": "ok",
+   "name": "Goblin One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Riccardo De Franceschi",
+   "script": "latin",
+   "files": [
+    "GoblinOne.ttf"
+   ],
+   "size": 36736,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:26"
+  },
+  "gorditas": {
+   "family": "gorditas",
+   "status": "ok",
+   "name": "Gorditas",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Gustavo Dipre",
+   "script": "latin",
+   "files": [
+    "Gorditas-Regular.ttf"
+   ],
+   "size": 110336,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:29"
+  },
+  "grandstander": {
+   "family": "grandstander",
+   "status": "ok",
+   "name": "Grandstander",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Tyler Finck, ETC",
+   "script": "latin",
+   "files": [
+    "Grandstander[wght].ttf"
+   ],
+   "size": 183056,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:29"
+  },
+  "grapenuts": {
+   "family": "grapenuts",
+   "status": "ok",
+   "name": "Grape Nuts",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Robert Leuschke",
+   "script": "latin",
+   "files": [
+    "GrapeNuts-Regular.ttf"
+   ],
+   "size": 122812,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:27"
+  },
+  "gravitasone": {
+   "family": "gravitasone",
+   "status": "ok",
+   "name": "Gravitas One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Riccardo De Franceschi",
+   "script": "latin",
+   "files": [
+    "GravitasOne.ttf"
+   ],
+   "size": 41448,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:26"
+  },
+  "inter": {
+   "family": "inter",
+   "status": "ok",
+   "name": "Inter",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Rasmus Andersson",
+   "script": "latin",
+   "files": [
+    "Inter[opsz,wght].ttf"
+   ],
+   "size": 876576,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:29"
+  },
+  "lato": {
+   "family": "lato",
+   "status": "ok",
+   "name": "Lato",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Łukasz Dziedzic",
+   "script": "latin",
+   "files": [
+    "Lato-Regular.ttf"
+   ],
+   "size": 656568,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:31"
+  },
+  "karla": {
+   "family": "karla",
+   "status": "ok",
+   "name": "Karla",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Jonny Pinhorn",
+   "script": "latin",
+   "files": [
+    "Karla[wght].ttf"
+   ],
+   "size": 94016,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:33"
+  },
+  "dmsans": {
+   "family": "dmsans",
+   "status": "ok",
+   "name": "DM Sans",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Colophon Foundry",
+   "script": "latin",
+   "files": [
+    "DMSans[opsz,wght].ttf"
+   ],
+   "size": 240164,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:32"
+  },
+  "manrope": {
+   "family": "manrope",
+   "status": "ok",
+   "name": "Manrope",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Mikhail Sharanda",
+   "script": "latin",
+   "files": [
+    "Manrope[wght].ttf"
+   ],
+   "size": 164700,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:31"
+  },
+  "figtree": {
+   "family": "figtree",
+   "status": "ok",
+   "name": "Figtree",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Erik Kennedy",
+   "script": "latin",
+   "files": [
+    "Figtree[wght].ttf"
+   ],
+   "size": 62712,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:31"
+  },
+  "opensans": {
+   "family": "opensans",
+   "status": "ok",
+   "name": "Open Sans",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Steve Matteson",
+   "script": "latin",
+   "files": [
+    "OpenSans[wdth,wght].ttf"
+   ],
+   "size": 532636,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:37"
+  },
+  "notosans": {
+   "family": "notosans",
+   "status": "ok",
+   "name": "Noto Sans",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Google",
+   "script": "latin",
+   "files": [
+    "NotoSans[wdth,wght].ttf"
+   ],
+   "size": 2049096,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:41"
+  },
+  "ibmplexsans": {
+   "family": "ibmplexsans",
+   "status": "ok",
+   "name": "IBM Plex Sans",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Mike Abbink, Bold Monday",
+   "script": "latin",
+   "files": [
+    "IBMPlexSans[wdth,wght].ttf"
+   ],
+   "size": 537244,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:35"
+  },
+  "worksans": {
+   "family": "worksans",
+   "status": "ok",
+   "name": "Work Sans",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Wei Huang",
+   "script": "latin",
+   "files": [
+    "WorkSans[wght].ttf"
+   ],
+   "size": 361072,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:38"
+  },
+  "publicsans": {
+   "family": "publicsans",
+   "status": "ok",
+   "name": "Public Sans",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "USWDS, Dan Williams, Pablo Impallari, Rodrigo Fuenzalida",
+   "script": "latin",
+   "files": [
+    "PublicSans[wght].ttf"
+   ],
+   "size": 103316,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:34"
+  },
+  "sourcesans3": {
+   "family": "sourcesans3",
+   "status": "ok",
+   "name": "Source Sans 3",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Paul D. Hunt",
+   "script": "latin",
+   "files": [
+    "SourceSans3[wght].ttf"
+   ],
+   "size": 646340,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:42"
+  },
+  "plusjakartasans": {
+   "family": "plusjakartasans",
+   "status": "ok",
+   "name": "Plus Jakarta Sans",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Tokotype",
+   "script": "latin",
+   "files": [
+    "PlusJakartaSans[wght].ttf"
+   ],
+   "size": 176288,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:37"
+  },
+  "outfit": {
+   "family": "outfit",
+   "status": "ok",
+   "name": "Outfit",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Smartsheet Inc, Rodrigo Fuenzalida",
+   "script": "latin",
+   "files": [
+    "Outfit[wght].ttf"
+   ],
+   "size": 110884,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:35"
+  },
+  "rubik": {
+   "family": "rubik",
+   "status": "ok",
+   "name": "Rubik",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Hubert and Fischer, Meir Sadan, Cyreal, Daniel Grumer, Omaima Dajani",
+   "script": "latin",
+   "files": [
+    "Rubik[wght].ttf"
+   ],
+   "size": 359804,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:40"
+  },
+  "nunito": {
+   "family": "nunito",
+   "status": "ok",
+   "name": "Nunito",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Vernon Adams, Cyreal, Jacques Le Bailly",
+   "script": "latin",
+   "files": [
+    "Nunito[wght].ttf"
+   ],
+   "size": 276932,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:39"
+  },
+  "nunitosans": {
+   "family": "nunitosans",
+   "status": "ok",
+   "name": "Nunito Sans",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Vernon Adams, Jacques Le Bailly, Manvel Shmavonyan, Alexei Vanyashin",
+   "script": "latin",
+   "files": [
+    "NunitoSans[YTLC,opsz,wdth,wght].ttf"
+   ],
+   "size": 571240,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:41"
+  },
+  "mulish": {
+   "family": "mulish",
+   "status": "ok",
+   "name": "Mulish",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Vernon Adams, Cyreal, Jacques Le Bailly",
+   "script": "latin",
+   "files": [
+    "Mulish[wght].ttf"
+   ],
+   "size": 211988,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:40"
+  },
+  "jost": {
+   "family": "jost",
+   "status": "ok",
+   "name": "Jost",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Owen Earl",
+   "script": "latin",
+   "files": [
+    "Jost[wght].ttf"
+   ],
+   "size": 134996,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:39"
+  },
+  "josefinsans": {
+   "family": "josefinsans",
+   "status": "ok",
+   "name": "Josefin Sans",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Santiago Orozco",
+   "script": "latin",
+   "files": [
+    "JosefinSans[wght].ttf"
+   ],
+   "size": 118588,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:44"
+  },
+  "lexend": {
+   "family": "lexend",
+   "status": "ok",
+   "name": "Lexend",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Bonnie Shaver-Troup, Thomas Jockin, Santiago Orozco, Héctor Gómez, Superunion",
+   "script": "latin",
+   "files": [
+    "Lexend[wght].ttf"
+   ],
+   "size": 175756,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:42"
+  },
+  "lora": {
+   "family": "lora",
+   "status": "ok",
+   "name": "Lora",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Cyreal",
+   "script": "latin",
+   "files": [
+    "Lora[wght].ttf"
+   ],
+   "size": 212196,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:45"
+  },
+  "merriweather": {
+   "family": "merriweather",
+   "status": "ok",
+   "name": "Merriweather",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Sorkin Type",
+   "script": "latin",
+   "files": [
+    "Merriweather[opsz,wdth,wght].ttf"
+   ],
+   "size": 4628080,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:00"
+  },
+  "playfairdisplay": {
+   "family": "playfairdisplay",
+   "status": "ok",
+   "name": "Playfair Display",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Claus Eggers Sørensen",
+   "script": "latin",
+   "files": [
+    "PlayfairDisplay[wght].ttf"
+   ],
+   "size": 300724,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:47"
+  },
+  "cormorantgaramond": {
+   "family": "cormorantgaramond",
+   "status": "ok",
+   "name": "Cormorant Garamond",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Christian Thalmann",
+   "script": "latin",
+   "files": [
+    "CormorantGaramond[wght].ttf"
+   ],
+   "size": 1195560,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:49"
+  },
+  "ebgaramond": {
+   "family": "ebgaramond",
+   "status": "ok",
+   "name": "EB Garamond",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Georg Duffner, Octavio Pardo",
+   "script": "latin",
+   "files": [
+    "EBGaramond[wght].ttf"
+   ],
+   "size": 851176,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:48"
+  },
+  "crimsonpro": {
+   "family": "crimsonpro",
+   "status": "ok",
+   "name": "Crimson Pro",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Jacques Le Bailly",
+   "script": "latin",
+   "files": [
+    "CrimsonPro[wght].ttf"
+   ],
+   "size": 246324,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:50"
+  },
+  "crimsontext": {
+   "family": "crimsontext",
+   "status": "ok",
+   "name": "Crimson Text",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Sebastian Kosch",
+   "script": "latin",
+   "files": [
+    "CrimsonText-Regular.ttf"
+   ],
+   "size": 107200,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:47"
+  },
+  "newsreader": {
+   "family": "newsreader",
+   "status": "ok",
+   "name": "Newsreader",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Production Type",
+   "script": "latin",
+   "files": [
+    "Newsreader[opsz,wght].ttf"
+   ],
+   "size": 451664,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:50"
+  },
+  "literata": {
+   "family": "literata",
+   "status": "ok",
+   "name": "Literata",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "TypeTogether",
+   "script": "latin",
+   "files": [
+    "Literata[opsz,wght].ttf"
+   ],
+   "size": 955132,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:52"
+  },
+  "bitter": {
+   "family": "bitter",
+   "status": "ok",
+   "name": "Bitter",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Sol Matas",
+   "script": "latin",
+   "files": [
+    "Bitter[wght].ttf"
+   ],
+   "size": 328636,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:52"
+  },
+  "domine": {
+   "family": "domine",
+   "status": "ok",
+   "name": "Domine",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Impallari Type",
+   "script": "latin",
+   "files": [
+    "Domine[wght].ttf"
+   ],
+   "size": 101904,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:54"
+  },
+  "ibmplexserif": {
+   "family": "ibmplexserif",
+   "status": "ok",
+   "name": "IBM Plex Serif",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Mike Abbink, Bold Monday",
+   "script": "latin",
+   "files": [
+    "IBMPlexSerif-Regular.ttf"
+   ],
+   "size": 163068,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:53"
+  },
+  "notoserif": {
+   "family": "notoserif",
+   "status": "ok",
+   "name": "Noto Serif",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Google",
+   "script": "latin",
+   "files": [
+    "NotoSerif[wdth,wght].ttf"
+   ],
+   "size": 1887192,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:00"
+  },
+  "cardo": {
+   "family": "cardo",
+   "status": "ok",
+   "name": "Cardo",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "David Perry",
+   "script": "latin",
+   "files": [
+    "Cardo-Regular.ttf"
+   ],
+   "size": 400468,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:54"
+  },
+  "librebaskerville": {
+   "family": "librebaskerville",
+   "status": "ok",
+   "name": "Libre Baskerville",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Impallari Type",
+   "script": "latin",
+   "files": [
+    "LibreBaskerville[wght].ttf"
+   ],
+   "size": 171900,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:58"
+  },
+  "petrona": {
+   "family": "petrona",
+   "status": "ok",
+   "name": "Petrona",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Ringo R. Seeber",
+   "script": "latin",
+   "files": [
+    "Petrona[wght].ttf"
+   ],
+   "size": 218572,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:54"
+  },
+  "gelasio": {
+   "family": "gelasio",
+   "status": "ok",
+   "name": "Gelasio",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Eben Sorkin",
+   "script": "latin",
+   "files": [
+    "Gelasio[wght].ttf"
+   ],
+   "size": 168556,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:58"
+  },
+  "sourceserif4": {
+   "family": "sourceserif4",
+   "status": "ok",
+   "name": "Source Serif 4",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Frank Grießhammer",
+   "script": "latin",
+   "files": [
+    "SourceSerif4[opsz,wght].ttf"
+   ],
+   "size": 1209508,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:06"
+  },
+  "spectral": {
+   "family": "spectral",
+   "status": "ok",
+   "name": "Spectral",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Production Type",
+   "script": "latin",
+   "files": [
+    "Spectral-Regular.ttf"
+   ],
+   "size": 261088,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:58"
+  },
+  "fraunces": {
+   "family": "fraunces",
+   "status": "ok",
+   "name": "Fraunces",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Undercase Type, Phaedra Charles, Flavia Zimbardi",
+   "script": "latin",
+   "files": [
+    "Fraunces[SOFT,WONK,opsz,wght].ttf"
+   ],
+   "size": 360440,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:02"
+  },
+  "jetbrainsmono": {
+   "family": "jetbrainsmono",
+   "status": "ok",
+   "name": "JetBrains Mono",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "MONOSPACE",
+   "designer": "JetBrains, Philipp Nurullin, Konstantin Bulenkov",
+   "script": "latin",
+   "files": [
+    "JetBrainsMono[wght].ttf"
+   ],
+   "size": 187208,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:02"
+  },
+  "firacode": {
+   "family": "firacode",
+   "status": "ok",
+   "name": "Fira Code",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "MONOSPACE",
+   "designer": "The Mozilla Foundation, Telefonica S.A., Nikita Prokopov",
+   "script": "latin",
+   "files": [
+    "FiraCode[wght].ttf"
+   ],
+   "size": 260364,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:01"
+  },
+  "ibmplexmono": {
+   "family": "ibmplexmono",
+   "status": "ok",
+   "name": "IBM Plex Mono",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "MONOSPACE",
+   "designer": "Mike Abbink, Bold Monday",
+   "script": "latin",
+   "files": [
+    "IBMPlexMono-Regular.ttf"
+   ],
+   "size": 135580,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:35:59"
+  },
+  "anonymouspro": {
+   "family": "anonymouspro",
+   "status": "ok",
+   "name": "Anonymous Pro",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "MONOSPACE",
+   "designer": "Mark Simonson",
+   "script": "latin",
+   "files": [
+    "AnonymousPro-Regular.ttf"
+   ],
+   "size": 158100,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:04"
+  },
+  "cousine": {
+   "family": "cousine",
+   "status": "ok",
+   "name": "Cousine",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "MONOSPACE",
+   "designer": "Steve Matteson",
+   "script": "latin",
+   "files": [
+    "Cousine-Regular.ttf"
+   ],
+   "size": 296856,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:05"
+  },
+  "dmmono": {
+   "family": "dmmono",
+   "status": "ok",
+   "name": "DM Mono",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "MONOSPACE",
+   "designer": "Colophon Foundry",
+   "script": "latin",
+   "files": [
+    "DMMono-Regular.ttf"
+   ],
+   "size": 49744,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:03"
+  },
+  "fragmentmono": {
+   "family": "fragmentmono",
+   "status": "ok",
+   "name": "Fragment Mono",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Wei Huang, URW Design Studio",
+   "script": "latin",
+   "files": [
+    "FragmentMono-Regular.ttf"
+   ],
+   "size": 125368,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:06"
+  },
+  "geistmono": {
+   "family": "geistmono",
+   "status": "ok",
+   "name": "Geist Mono",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "MONOSPACE",
+   "designer": "Andrés Briganti, Mateo Zaragoza, Guillermo Rauch, Evil Rabbit, José Rago, Facundo Santana",
+   "script": "latin",
+   "files": [
+    "GeistMono[wght].ttf"
+   ],
+   "size": 171948,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:07"
+  },
+  "martianmono": {
+   "family": "martianmono",
+   "status": "ok",
+   "name": "Martian Mono",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Roman Shamin, Evil Martians",
+   "script": "latin",
+   "files": [
+    "MartianMono[wdth,wght].ttf"
+   ],
+   "size": 148460,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:06"
+  },
+  "spacemono": {
+   "family": "spacemono",
+   "status": "ok",
+   "name": "Space Mono",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "MONOSPACE",
+   "designer": "Colophon Foundry",
+   "script": "latin",
+   "files": [
+    "SpaceMono-Regular.ttf"
+   ],
+   "size": 99356,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:06"
+  },
+  "spacegrotesk": {
+   "family": "spacegrotesk",
+   "status": "ok",
+   "name": "Space Grotesk",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Florian Karsten",
+   "script": "latin",
+   "files": [
+    "SpaceGrotesk[wght].ttf"
+   ],
+   "size": 136676,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:06"
+  },
+  "caveat": {
+   "family": "caveat",
+   "status": "ok",
+   "name": "Caveat",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Impallari Type",
+   "script": "latin",
+   "files": [
+    "Caveat[wght].ttf"
+   ],
+   "size": 403648,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:10"
+  },
+  "indieflower": {
+   "family": "indieflower",
+   "status": "ok",
+   "name": "Indie Flower",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Kimberly Geswein",
+   "script": "latin",
+   "files": [
+    "IndieFlower-Regular.ttf"
+   ],
+   "size": 108196,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:08"
+  },
+  "patrickhand": {
+   "family": "patrickhand",
+   "status": "ok",
+   "name": "Patrick Hand",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Patrick Wagesreiter",
+   "script": "latin",
+   "files": [
+    "PatrickHand-Regular.ttf"
+   ],
+   "size": 214772,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:11"
+  },
+  "shadowsintolight": {
+   "family": "shadowsintolight",
+   "status": "ok",
+   "name": "Shadows Into Light",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Kimberly Geswein",
+   "script": "latin",
+   "files": [
+    "ShadowsIntoLight.ttf"
+   ],
+   "size": 54304,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:10"
+  },
+  "reeniebeanie": {
+   "family": "reeniebeanie",
+   "status": "ok",
+   "name": "Reenie Beanie",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "James Grieshaber",
+   "script": "latin",
+   "files": [
+    "ReenieBeanie.ttf"
+   ],
+   "size": 147036,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:12"
+  },
+  "kalam": {
+   "family": "kalam",
+   "status": "ok",
+   "name": "Kalam",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Indian Type Foundry",
+   "script": "latin",
+   "files": [
+    "Kalam-Regular.ttf"
+   ],
+   "size": 427360,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:14"
+  },
+  "justmeagaindownhere": {
+   "family": "justmeagaindownhere",
+   "status": "ok",
+   "name": "Just Me Again Down Here",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Kimberly Geswein",
+   "script": "latin",
+   "files": [
+    "JustMeAgainDownHere.ttf"
+   ],
+   "size": 72060,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:12"
+  },
+  "nanumpenscript": {
+   "family": "nanumpenscript",
+   "status": "ok",
+   "name": "Nanum Pen Script",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Sandoll Communication",
+   "script": "latin",
+   "files": [
+    "NanumPenScript-Regular.ttf"
+   ],
+   "size": 3201664,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:31"
+  },
+  "homemadeapple": {
+   "family": "homemadeapple",
+   "status": "ok",
+   "name": "Homemade Apple",
+   "license": "APACHE2",
+   "license_file": "LICENSE.txt",
+   "category": "HANDWRITING",
+   "designer": "Font Diner",
+   "script": "latin",
+   "files": [
+    "HomemadeApple-Regular.ttf"
+   ],
+   "size": 110004,
+   "license_dir": "apache",
+   "fetched_at": "2026-11-30T21:36:29"
+  },
+  "gochihand": {
+   "family": "gochihand",
+   "status": "ok",
+   "name": "Gochi Hand",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "HT Fonts",
+   "script": "latin",
+   "files": [
+    "GochiHand-Regular.ttf"
+   ],
+   "size": 37352,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:12"
+  },
+  "gaegu": {
+   "family": "gaegu",
+   "status": "ok",
+   "name": "Gaegu",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "JIKJI SOFT",
+   "script": "latin",
+   "files": [
+    "Gaegu-Regular.ttf"
+   ],
+   "size": 3165816,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:22"
+  },
+  "oswald": {
+   "family": "oswald",
+   "status": "ok",
+   "name": "Oswald",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Vernon Adams, Kalapi Gajjar, Cyreal",
+   "script": "latin",
+   "files": [
+    "Oswald[wght].ttf"
+   ],
+   "size": 172088,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:18"
+  },
+  "barlowcondensed": {
+   "family": "barlowcondensed",
+   "status": "ok",
+   "name": "Barlow Condensed",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Jeremy Tribby",
+   "script": "latin",
+   "files": [
+    "BarlowCondensed-Regular.ttf"
+   ],
+   "size": 102480,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:17"
+  },
+  "archivonarrow": {
+   "family": "archivonarrow",
+   "status": "ok",
+   "name": "Archivo Narrow",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Omnibus-Type",
+   "script": "latin",
+   "files": [
+    "ArchivoNarrow[wght].ttf"
+   ],
+   "size": 93304,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:17"
+  },
+  "antonio": {
+   "family": "antonio",
+   "status": "ok",
+   "name": "Antonio",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Vernon Adams",
+   "script": "latin",
+   "files": [
+    "Antonio[wght].ttf"
+   ],
+   "size": 74104,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:15"
+  },
+  "librebarcode39": {
+   "family": "librebarcode39",
+   "status": "ok",
+   "name": "Libre Barcode 39",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Lasse Fister",
+   "script": "latin",
+   "files": [
+    "LibreBarcode39-Regular.ttf"
+   ],
+   "size": 14800,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:17"
+  },
+  "monofett": {
+   "family": "monofett",
+   "status": "ok",
+   "name": "Monofett",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "MONOSPACE",
+   "designer": "Vernon Adams",
+   "script": "latin",
+   "files": [
+    "Monofett-Regular.ttf"
+   ],
+   "size": 72328,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:24"
+  },
+  "rubikmonoone": {
+   "family": "rubikmonoone",
+   "status": "ok",
+   "name": "Rubik Mono One",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Hubert and Fischer",
+   "script": "latin",
+   "files": [
+    "RubikMonoOne-Regular.ttf"
+   ],
+   "size": 141088,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:21"
+  },
+  "nabla": {
+   "family": "nabla",
+   "status": "ok",
+   "name": "Nabla",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Arthur Reinders Folmer, Just van Rossum",
+   "script": "latin",
+   "files": [
+    "Nabla[EDPT,EHLT].ttf"
+   ],
+   "size": 1643616,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:35"
+  },
+  "honk": {
+   "family": "honk",
+   "status": "ok",
+   "name": "Honk",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Ek Type",
+   "script": "latin",
+   "files": [
+    "Honk[MORF,SHLN].ttf"
+   ],
+   "size": 3820116,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:29"
+  },
+  "jacquard24": {
+   "family": "jacquard24",
+   "status": "ok",
+   "name": "Jacquard 24",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Sarah Cadigan-Fried",
+   "script": "latin",
+   "files": [
+    "Jacquard24-Regular.ttf"
+   ],
+   "size": 313588,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:24"
+  },
+  "gluten": {
+   "family": "gluten",
+   "status": "ok",
+   "name": "Gluten",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "DISPLAY",
+   "designer": "Tyler Finck, ETC",
+   "script": "latin",
+   "files": [
+    "Gluten[slnt,wght].ttf"
+   ],
+   "size": 349672,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:27"
+  },
+  "anybody": {
+   "family": "anybody",
+   "status": "ok",
+   "name": "Anybody",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Tyler Finck",
+   "script": "latin",
+   "files": [
+    "Anybody[wdth,wght].ttf"
+   ],
+   "size": 201352,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:24"
+  },
+  "bricolagegrotesque": {
+   "family": "bricolagegrotesque",
+   "status": "ok",
+   "name": "Bricolage Grotesque",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Mathieu Triay",
+   "script": "latin",
+   "files": [
+    "BricolageGrotesque[opsz,wdth,wght].ttf"
+   ],
+   "size": 408496,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:31"
+  },
+  "notosanssc": {
+   "family": "notosanssc",
+   "status": "ok",
+   "name": "Noto Sans SC",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Google",
+   "script": "cjk",
+   "files": [
+    "NotoSansSC[wght].ttf"
+   ],
+   "size": 17772300,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:37:11"
+  },
+  "notoserifsc": {
+   "family": "notoserifsc",
+   "status": "ok",
+   "name": "Noto Serif SC",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SERIF",
+   "designer": "Google",
+   "script": "cjk",
+   "files": [
+    "NotoSerifSC[wght].ttf"
+   ],
+   "size": 25125512,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:38:09"
+  },
+  "mashanzheng": {
+   "family": "mashanzheng",
+   "status": "ok",
+   "name": "Ma Shan Zheng",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Ma ShanZheng",
+   "script": "cjk",
+   "files": [
+    "MaShanZheng-Regular.ttf"
+   ],
+   "size": 5857936,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:59"
+  },
+  "longcang": {
+   "family": "longcang",
+   "status": "ok",
+   "name": "Long Cang",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Chen Xiaomin",
+   "script": "cjk",
+   "files": [
+    "LongCang-Regular.ttf"
+   ],
+   "size": 5162508,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:40"
+  },
+  "zhimangxing": {
+   "family": "zhimangxing",
+   "status": "ok",
+   "name": "Zhi Mang Xing",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Wei Zhimang",
+   "script": "cjk",
+   "files": [
+    "ZhiMangXing-Regular.ttf"
+   ],
+   "size": 4063532,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:50"
+  },
+  "zcoolkuaile": {
+   "family": "zcoolkuaile",
+   "status": "ok",
+   "name": "ZCOOL KuaiLe",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Liu Bingke, Yang Kang, Wu Shaojie",
+   "script": "cjk",
+   "files": [
+    "ZCOOLKuaiLe-Regular.ttf"
+   ],
+   "size": 1514968,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:36:45"
+  },
+  "zcoolxiaowei": {
+   "family": "zcoolxiaowei",
+   "status": "ok",
+   "name": "ZCOOL XiaoWei",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Li Dawei",
+   "script": "cjk",
+   "files": [
+    "ZCOOLXiaoWei-Regular.ttf"
+   ],
+   "size": 6313808,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:37:09"
+  },
+  "zcoolqingkehuangyou": {
+   "family": "zcoolqingkehuangyou",
+   "status": "ok",
+   "name": "ZCOOL QingKe HuangYou",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Zheng Qingke",
+   "script": "cjk",
+   "files": [
+    "ZCOOLQingKeHuangYou-Regular.ttf"
+   ],
+   "size": 8328684,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:37:15"
+  },
+  "lxgwwenkaitc": {
+   "family": "lxgwwenkaitc",
+   "status": "ok",
+   "name": "LXGW WenKai TC",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "LXGW",
+   "script": "cjk",
+   "files": [
+    "LXGWWenKaiTC-Regular.ttf"
+   ],
+   "size": 13110528,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:37:46"
+  },
+  "liujianmaocao": {
+   "family": "liujianmaocao",
+   "status": "ok",
+   "name": "Liu Jian Mao Cao",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "HANDWRITING",
+   "designer": "Liu Zhengjiang, Kimberly Geswein, ZhongQi",
+   "script": "cjk",
+   "files": [
+    "LiuJianMaoCao-Regular.ttf"
+   ],
+   "size": 4951804,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:37:10"
+  },
+  "huninn": {
+   "family": "huninn",
+   "status": "ok",
+   "name": "Huninn",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "justfont",
+   "script": "cjk",
+   "files": [
+    "Huninn-Regular.ttf"
+   ],
+   "size": 4683972,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:37:16"
+  },
+  "chironheihk": {
+   "family": "chironheihk",
+   "status": "ok",
+   "name": "Chiron Hei HK",
+   "license": "OFL",
+   "license_file": "OFL.txt",
+   "category": "SANS_SERIF",
+   "designer": "Tamcy",
+   "script": "cjk",
+   "files": [
+    "ChironHeiHK[wght].ttf"
+   ],
+   "size": 31144580,
+   "license_dir": "ofl",
+   "fetched_at": "2026-11-30T21:38:12"
   }
  },
- "updated_at": "2026-11-30T21:18:45"
+ "updated_at": "2026-11-30T21:38:12"
 }

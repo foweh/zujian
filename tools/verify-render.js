@@ -116,6 +116,18 @@ async function fingerprint(page) {
       await p2.close();
     }
 
+    // 字体类：@font-face 路径写错时页面会用系统字体照样渲染，肉眼看不出问题，
+    // 但投出来的"这个字体不好看"其实是"字体根本没加载"。所以直接问浏览器它认不认这个字体族。
+    if (it.preview === 'font') {
+      const loaded = await page.evaluate(async () => {
+        try {
+          await document.fonts.ready;
+          return document.fonts.check('40px zjfont');
+        } catch (e) { return false; }
+      });
+      if (!loaded) problems.push({ id: it.id, kind: '字体没加载', detail: '@font-face 没生效，页面在用系统字体' });
+    }
+
     if (errs.length) problems.push({ id: it.id, kind: '控制台报错', detail: errs.slice(0, 2).join(' / ') });
     if (fp.height < 120) problems.push({ id: it.id, kind: '页面几乎空白', detail: 'scrollHeight=' + fp.height });
     if (fp.brokenImgs > 0) problems.push({ id: it.id, kind: '图片裂了', detail: fp.brokenImgs + ' 张' });

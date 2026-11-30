@@ -1,0 +1,956 @@
+{
+ "round": "u1",
+ "generated_at": "2026-11-30T21:45:42",
+ "total": 108,
+ "voted": 108,
+ "like": [
+  "uv-buttons-00",
+  "uv-buttons-01",
+  "uv-buttons-02",
+  "uv-buttons-03",
+  "uv-buttons-04",
+  "uv-buttons-05",
+  "uv-buttons-06",
+  "uv-buttons-07",
+  "uv-buttons-08",
+  "uv-buttons-09",
+  "uv-cards-01",
+  "uv-cards-03",
+  "uv-cards-05",
+  "uv-cards-06",
+  "uv-cards-09",
+  "uv-checkboxes-00",
+  "uv-checkboxes-01",
+  "uv-checkboxes-02",
+  "uv-checkboxes-03",
+  "uv-checkboxes-04",
+  "uv-checkboxes-05",
+  "uv-checkboxes-06",
+  "uv-checkboxes-07",
+  "uv-checkboxes-09",
+  "uv-forms-00",
+  "uv-forms-02",
+  "uv-forms-03",
+  "uv-forms-04",
+  "uv-forms-06",
+  "uv-forms-07",
+  "uv-inputs-00",
+  "uv-inputs-01",
+  "uv-inputs-02",
+  "uv-inputs-03",
+  "uv-inputs-05",
+  "uv-inputs-06",
+  "uv-inputs-07",
+  "uv-inputs-08",
+  "uv-inputs-09",
+  "uv-loaders-01",
+  "uv-loaders-03",
+  "uv-loaders-04",
+  "uv-loaders-05",
+  "uv-loaders-06",
+  "uv-loaders-07",
+  "uv-loaders-09",
+  "uv-notifications-01",
+  "uv-notifications-04",
+  "uv-notifications-05",
+  "uv-notifications-06",
+  "uv-notifications-07",
+  "uv-notifications-08",
+  "uv-notifications-09",
+  "uv-patterns-01",
+  "uv-patterns-03",
+  "uv-patterns-04",
+  "uv-patterns-09",
+  "uv-radiobuttons-00",
+  "uv-radiobuttons-01",
+  "uv-radiobuttons-02",
+  "uv-radiobuttons-03",
+  "uv-radiobuttons-04",
+  "uv-radiobuttons-05",
+  "uv-radiobuttons-06",
+  "uv-radiobuttons-07",
+  "uv-radiobuttons-08",
+  "uv-radiobuttons-09",
+  "uv-toggleswitches-00",
+  "uv-toggleswitches-01",
+  "uv-toggleswitches-02",
+  "uv-toggleswitches-03",
+  "uv-toggleswitches-04",
+  "uv-toggleswitches-05",
+  "uv-toggleswitches-06",
+  "uv-toggleswitches-07",
+  "uv-tooltips-00",
+  "uv-tooltips-01",
+  "uv-tooltips-02",
+  "uv-tooltips-03",
+  "uv-tooltips-04",
+  "uv-tooltips-05",
+  "uv-tooltips-06",
+  "uv-tooltips-07",
+  "uv-tooltips-08",
+  "uv-tooltips-09"
+ ],
+ "dislike": [
+  "uv-cards-00",
+  "uv-cards-02",
+  "uv-cards-04",
+  "uv-checkboxes-08",
+  "uv-forms-01",
+  "uv-forms-05",
+  "uv-forms-08",
+  "uv-forms-09",
+  "uv-inputs-04",
+  "uv-loaders-00",
+  "uv-loaders-02",
+  "uv-loaders-08",
+  "uv-notifications-00",
+  "uv-notifications-02",
+  "uv-notifications-03",
+  "uv-patterns-00",
+  "uv-patterns-02",
+  "uv-patterns-05",
+  "uv-patterns-06",
+  "uv-patterns-07",
+  "uv-patterns-08",
+  "uv-toggleswitches-08",
+  "uv-toggleswitches-09"
+ ],
+ "skip": [],
+ "unvoted": [],
+ "net": 57.407407407407405,
+ "fast_votes": [],
+ "by_category": {
+  "Buttons": {
+   "like": 10,
+   "dislike": 0,
+   "skip": 0,
+   "total": 10
+  },
+  "Cards": {
+   "like": 5,
+   "dislike": 3,
+   "skip": 0,
+   "total": 8
+  },
+  "Checkboxes": {
+   "like": 9,
+   "dislike": 1,
+   "skip": 0,
+   "total": 10
+  },
+  "Forms": {
+   "like": 6,
+   "dislike": 4,
+   "skip": 0,
+   "total": 10
+  },
+  "Inputs": {
+   "like": 9,
+   "dislike": 1,
+   "skip": 0,
+   "total": 10
+  },
+  "Notifications": {
+   "like": 7,
+   "dislike": 3,
+   "skip": 0,
+   "total": 10
+  },
+  "Patterns": {
+   "like": 4,
+   "dislike": 6,
+   "skip": 0,
+   "total": 10
+  },
+  "Radio-buttons": {
+   "like": 10,
+   "dislike": 0,
+   "skip": 0,
+   "total": 10
+  },
+  "Toggle-switches": {
+   "like": 8,
+   "dislike": 2,
+   "skip": 0,
+   "total": 10
+  },
+  "Tooltips": {
+   "like": 10,
+   "dislike": 0,
+   "skip": 0,
+   "total": 10
+  },
+  "loaders": {
+   "like": 7,
+   "dislike": 3,
+   "skip": 0,
+   "total": 10
+  }
+ },
+ "by_license": {
+  "MIT": {
+   "like": 85,
+   "dislike": 23,
+   "skip": 0,
+   "total": 108
+  }
+ },
+ "items": {
+  "uv-buttons-00": {
+   "vote": "like",
+   "ms": 16271,
+   "category": "Buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-buttons-01": {
+   "vote": "like",
+   "ms": 3408,
+   "category": "Buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-buttons-02": {
+   "vote": "like",
+   "ms": 2647,
+   "category": "Buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-buttons-03": {
+   "vote": "like",
+   "ms": 5823,
+   "category": "Buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-buttons-04": {
+   "vote": "like",
+   "ms": 5893,
+   "category": "Buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-buttons-05": {
+   "vote": "like",
+   "ms": 1363,
+   "category": "Buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-buttons-06": {
+   "vote": "like",
+   "ms": 1282,
+   "category": "Buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-buttons-07": {
+   "vote": "like",
+   "ms": 1171,
+   "category": "Buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-buttons-08": {
+   "vote": "like",
+   "ms": 1322,
+   "category": "Buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-buttons-09": {
+   "vote": "like",
+   "ms": 4200,
+   "category": "Buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-cards-00": {
+   "vote": "dislike",
+   "ms": 9017,
+   "category": "Cards",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-cards-01": {
+   "vote": "like",
+   "ms": 3415,
+   "category": "Cards",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-cards-02": {
+   "vote": "dislike",
+   "ms": 8322,
+   "category": "Cards",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-cards-03": {
+   "vote": "like",
+   "ms": 1863,
+   "category": "Cards",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-cards-04": {
+   "vote": "dislike",
+   "ms": 7452,
+   "category": "Cards",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-cards-05": {
+   "vote": "like",
+   "ms": 1964,
+   "category": "Cards",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-cards-06": {
+   "vote": "like",
+   "ms": 2313,
+   "category": "Cards",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-cards-09": {
+   "vote": "like",
+   "ms": 15986,
+   "category": "Cards",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-checkboxes-00": {
+   "vote": "like",
+   "ms": 6545,
+   "category": "Checkboxes",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-checkboxes-01": {
+   "vote": "like",
+   "ms": 5521,
+   "category": "Checkboxes",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-checkboxes-02": {
+   "vote": "like",
+   "ms": 8649,
+   "category": "Checkboxes",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-checkboxes-03": {
+   "vote": "like",
+   "ms": 8048,
+   "category": "Checkboxes",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-checkboxes-04": {
+   "vote": "like",
+   "ms": 4042,
+   "category": "Checkboxes",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-checkboxes-05": {
+   "vote": "like",
+   "ms": 4852,
+   "category": "Checkboxes",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-checkboxes-06": {
+   "vote": "like",
+   "ms": 4574,
+   "category": "Checkboxes",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-checkboxes-07": {
+   "vote": "like",
+   "ms": 4092,
+   "category": "Checkboxes",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-checkboxes-08": {
+   "vote": "dislike",
+   "ms": 9525,
+   "category": "Checkboxes",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-checkboxes-09": {
+   "vote": "like",
+   "ms": 7142,
+   "category": "Checkboxes",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-forms-00": {
+   "vote": "like",
+   "ms": 11664,
+   "category": "Forms",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-forms-01": {
+   "vote": "dislike",
+   "ms": 11709,
+   "category": "Forms",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-forms-02": {
+   "vote": "like",
+   "ms": 9855,
+   "category": "Forms",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-forms-03": {
+   "vote": "like",
+   "ms": 12278,
+   "category": "Forms",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-forms-04": {
+   "vote": "like",
+   "ms": 2344,
+   "category": "Forms",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-forms-05": {
+   "vote": "dislike",
+   "ms": 7521,
+   "category": "Forms",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-forms-06": {
+   "vote": "like",
+   "ms": 2284,
+   "category": "Forms",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-forms-07": {
+   "vote": "like",
+   "ms": 7298,
+   "category": "Forms",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-forms-08": {
+   "vote": "dislike",
+   "ms": 3055,
+   "category": "Forms",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-forms-09": {
+   "vote": "dislike",
+   "ms": 1285,
+   "category": "Forms",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-inputs-00": {
+   "vote": "like",
+   "ms": 5608,
+   "category": "Inputs",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-inputs-01": {
+   "vote": "like",
+   "ms": 5514,
+   "category": "Inputs",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-inputs-02": {
+   "vote": "like",
+   "ms": 5535,
+   "category": "Inputs",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-inputs-03": {
+   "vote": "like",
+   "ms": 8136,
+   "category": "Inputs",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-inputs-04": {
+   "vote": "dislike",
+   "ms": 11334,
+   "category": "Inputs",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-inputs-05": {
+   "vote": "like",
+   "ms": 6433,
+   "category": "Inputs",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-inputs-06": {
+   "vote": "like",
+   "ms": 6832,
+   "category": "Inputs",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-inputs-07": {
+   "vote": "like",
+   "ms": 6427,
+   "category": "Inputs",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-inputs-08": {
+   "vote": "like",
+   "ms": 3911,
+   "category": "Inputs",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-inputs-09": {
+   "vote": "like",
+   "ms": 5139,
+   "category": "Inputs",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-notifications-00": {
+   "vote": "dislike",
+   "ms": 6219,
+   "category": "Notifications",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-notifications-01": {
+   "vote": "like",
+   "ms": 8119,
+   "category": "Notifications",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-notifications-02": {
+   "vote": "dislike",
+   "ms": 3580,
+   "category": "Notifications",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-notifications-03": {
+   "vote": "dislike",
+   "ms": 6561,
+   "category": "Notifications",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-notifications-04": {
+   "vote": "like",
+   "ms": 5431,
+   "category": "Notifications",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-notifications-05": {
+   "vote": "like",
+   "ms": 7978,
+   "category": "Notifications",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-notifications-06": {
+   "vote": "like",
+   "ms": 11694,
+   "category": "Notifications",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-notifications-07": {
+   "vote": "like",
+   "ms": 3611,
+   "category": "Notifications",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-notifications-08": {
+   "vote": "like",
+   "ms": 6898,
+   "category": "Notifications",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-notifications-09": {
+   "vote": "like",
+   "ms": 3637,
+   "category": "Notifications",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-patterns-00": {
+   "vote": "dislike",
+   "ms": 6505,
+   "category": "Patterns",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-patterns-01": {
+   "vote": "like",
+   "ms": 3223,
+   "category": "Patterns",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-patterns-02": {
+   "vote": "dislike",
+   "ms": 1969,
+   "category": "Patterns",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-patterns-03": {
+   "vote": "like",
+   "ms": 1290,
+   "category": "Patterns",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-patterns-04": {
+   "vote": "like",
+   "ms": 1373,
+   "category": "Patterns",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-patterns-05": {
+   "vote": "dislike",
+   "ms": 3931,
+   "category": "Patterns",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-patterns-06": {
+   "vote": "dislike",
+   "ms": 2173,
+   "category": "Patterns",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-patterns-07": {
+   "vote": "dislike",
+   "ms": 1526,
+   "category": "Patterns",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-patterns-08": {
+   "vote": "dislike",
+   "ms": 1226,
+   "category": "Patterns",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-patterns-09": {
+   "vote": "like",
+   "ms": 1776,
+   "category": "Patterns",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-radiobuttons-00": {
+   "vote": "like",
+   "ms": 7045,
+   "category": "Radio-buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-radiobuttons-01": {
+   "vote": "like",
+   "ms": 8507,
+   "category": "Radio-buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-radiobuttons-02": {
+   "vote": "like",
+   "ms": 8720,
+   "category": "Radio-buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-radiobuttons-03": {
+   "vote": "like",
+   "ms": 4601,
+   "category": "Radio-buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-radiobuttons-04": {
+   "vote": "like",
+   "ms": 4049,
+   "category": "Radio-buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-radiobuttons-05": {
+   "vote": "like",
+   "ms": 6412,
+   "category": "Radio-buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-radiobuttons-06": {
+   "vote": "like",
+   "ms": 5496,
+   "category": "Radio-buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-radiobuttons-07": {
+   "vote": "like",
+   "ms": 6109,
+   "category": "Radio-buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-radiobuttons-08": {
+   "vote": "like",
+   "ms": 6030,
+   "category": "Radio-buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-radiobuttons-09": {
+   "vote": "like",
+   "ms": 4995,
+   "category": "Radio-buttons",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-toggleswitches-00": {
+   "vote": "like",
+   "ms": 3747,
+   "category": "Toggle-switches",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-toggleswitches-01": {
+   "vote": "like",
+   "ms": 4109,
+   "category": "Toggle-switches",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-toggleswitches-02": {
+   "vote": "like",
+   "ms": 3107,
+   "category": "Toggle-switches",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-toggleswitches-03": {
+   "vote": "like",
+   "ms": 4626,
+   "category": "Toggle-switches",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-toggleswitches-04": {
+   "vote": "like",
+   "ms": 3907,
+   "category": "Toggle-switches",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-toggleswitches-05": {
+   "vote": "like",
+   "ms": 3533,
+   "category": "Toggle-switches",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-toggleswitches-06": {
+   "vote": "like",
+   "ms": 6727,
+   "category": "Toggle-switches",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-toggleswitches-07": {
+   "vote": "like",
+   "ms": 3669,
+   "category": "Toggle-switches",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-toggleswitches-08": {
+   "vote": "dislike",
+   "ms": 5249,
+   "category": "Toggle-switches",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-toggleswitches-09": {
+   "vote": "dislike",
+   "ms": 6655,
+   "category": "Toggle-switches",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-tooltips-00": {
+   "vote": "like",
+   "ms": 5771,
+   "category": "Tooltips",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-tooltips-01": {
+   "vote": "like",
+   "ms": 4003,
+   "category": "Tooltips",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-tooltips-02": {
+   "vote": "like",
+   "ms": 5687,
+   "category": "Tooltips",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-tooltips-03": {
+   "vote": "like",
+   "ms": 3402,
+   "category": "Tooltips",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-tooltips-04": {
+   "vote": "like",
+   "ms": 2890,
+   "category": "Tooltips",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-tooltips-05": {
+   "vote": "like",
+   "ms": 2742,
+   "category": "Tooltips",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-tooltips-06": {
+   "vote": "like",
+   "ms": 5418,
+   "category": "Tooltips",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-tooltips-07": {
+   "vote": "like",
+   "ms": 3110,
+   "category": "Tooltips",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-tooltips-08": {
+   "vote": "like",
+   "ms": 2998,
+   "category": "Tooltips",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-tooltips-09": {
+   "vote": "like",
+   "ms": 3788,
+   "category": "Tooltips",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-loaders-00": {
+   "vote": "dislike",
+   "ms": 2589,
+   "category": "loaders",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-loaders-01": {
+   "vote": "like",
+   "ms": 3708,
+   "category": "loaders",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-loaders-02": {
+   "vote": "dislike",
+   "ms": 7663,
+   "category": "loaders",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-loaders-03": {
+   "vote": "like",
+   "ms": 8079,
+   "category": "loaders",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-loaders-04": {
+   "vote": "like",
+   "ms": 4782,
+   "category": "loaders",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-loaders-05": {
+   "vote": "like",
+   "ms": 5067,
+   "category": "loaders",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-loaders-06": {
+   "vote": "like",
+   "ms": 5125,
+   "category": "loaders",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-loaders-07": {
+   "vote": "like",
+   "ms": 2343,
+   "category": "loaders",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-loaders-08": {
+   "vote": "dislike",
+   "ms": 4240,
+   "category": "loaders",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  },
+  "uv-loaders-09": {
+   "vote": "like",
+   "ms": 4122,
+   "category": "loaders",
+   "license": "MIT",
+   "repo": "uiverse-io/galaxy"
+  }
+ }
+}

@@ -6,6 +6,18 @@
     "source": "LICENSE.txt",
     "note": "2026 年的新版改成了 GPL-3.0（老版本是 MIT），仓库里另有 LIMITED/UNLIMITED_COMMERCIAL_LICENSE.md 可买。拿来用之前看清楚版本。"
   },
+  "undraw-svg": {
+    "spdx": "custom",
+    "class": "unknown",
+    "source": "人工核对",
+    "note": "unDraw 插画的社区镜像，仓库自称 MIT，但 unDraw 原站是自定义免费许可（免费用、不强制署名，但不许把插画本身打包转卖）。镜像的 MIT 不一定覆盖原作，商用前自己确认。"
+  },
+  "humaaans": {
+    "spdx": "CC-BY-4.0",
+    "class": "unknown",
+    "source": "人工核对",
+    "note": "Humaaans 原作是 CC BY 4.0：可以用，但必须署名原作者。镜像仓库写 MIT，以原作为准。"
+  },
   "hover-css": {
     "spdx": "custom-noncommercial",
     "class": "unknown",

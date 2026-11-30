@@ -33,6 +33,13 @@ MANIFEST = os.path.join(OUT, 'manifest.json')
 CANDIDATES = os.path.join(ROOT, 'tools', 'font-candidates.json')
 
 CDN = 'https://cdn.jsdelivr.net/gh/google/fonts@main/'
+# 实测这台机器 jsDelivr 几乎 0 速（被掐），ghfast 走 raw.githubusercontent 有 100KB/s+。
+# 排优先级、逐个试，一个源死了不至于整批失败（EXP-0009 的做法）。
+CDN_BASES = [
+    'https://ghfast.top/https://raw.githubusercontent.com/google/fonts/main/',
+    'https://cdn.jsdelivr.net/gh/google/fonts@main/',
+    'https://gh-proxy.com/https://raw.githubusercontent.com/google/fonts/main/',
+]
 LICENSE_DIRS = ('ofl', 'apache', 'ufl')
 OK_LICENSES = {'OFL', 'APACHE2', 'UFL'}
 # 中文族优先要的权重/文件：只留一个，否则一个族就 10MB+
@@ -90,6 +97,16 @@ def get(url, tries=3):
     return None
 
 
+def get_any(path, min_size=1, tries=2):
+    """按 CDN_BASES 的优先级逐个试，拿到够大的内容就返回 (bytes, 用了哪个源)。"""
+    enc = urllib.request.quote(path)
+    for base in CDN_BASES:
+        raw = get(base + enc, tries=tries)
+        if raw and len(raw) >= min_size:
+            return raw, base
+    return None, None
+
+
 def parse_metadata(text):
     name = re.search(r'^name:\s*"([^"]+)"', text, re.M)
     lic = re.search(r'^license:\s*"([^"]+)"', text, re.M)
@@ -136,8 +153,8 @@ def fetch_one(family, force=False):
         if cur and cur.get('status') == 'ok':
             return cur
 
-    base = '%s%s/%s/' % (CDN, lic_dir, family)
-    meta_raw = get(base + 'METADATA.pb')
+    prefix = '%s/%s/' % (lic_dir, family)
+    meta_raw, src = get_any(prefix + 'METADATA.pb', min_size=200)
     if not meta_raw:
         return {'family': family, 'status': 'error', 'error': 'METADATA.pb 取不到'}
     meta = parse_metadata(meta_raw.decode('utf-8', 'replace'))
@@ -149,7 +166,7 @@ def fetch_one(family, force=False):
     lic_text = None
     lic_name = None
     for lf in lic_files:
-        raw = get(base + lf)
+        raw, _ = get_any(prefix + lf, min_size=50)
         if raw:
             lic_text, lic_name = raw, lf
             break
@@ -163,8 +180,8 @@ def fetch_one(family, force=False):
     got = []
     total = 0
     for fn in files:
-        raw = get(base + urllib.request.quote(fn))
-        if not raw or len(raw) < 5000:
+        raw, _ = get_any(prefix + fn, min_size=5000)
+        if not raw:
             continue
         path = os.path.join(target, fn.replace('/', '_'))
         open(path, 'wb').write(raw)

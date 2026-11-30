@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>ewert</title>
+<style>
+  :root { --bg: #ffffff; --fg: #111111; --ac: #8a8a8a; }
+  @font-face {
+    font-family: "zjfont";
+    src: url("../../vendor-fonts/ewert/Ewert-Regular.ttf") format("truetype");
+    font-weight: 100 900;
+    font-display: block;
+  }
+  html, body { margin: 0; background: var(--bg); color: var(--fg); }
+  .card { font-family: "zjfont", system-ui, sans-serif;
+           padding: 26px 30px; max-width: 820px; margin: 0 auto; }
+  .tag { font: 11px/1 ui-monospace, monospace; color: var(--ac); letter-spacing: .04em; }
+  .display { font-size: 46px; line-height: 1.15; margin: 10px 0 4px; font-weight: 400; }
+  .hv2 { font-size: 22px; line-height: 1.4; margin: 6px 0 14px; }
+  .body { font-size: 16px; line-height: 1.75; margin: 0 0 10px; }
+  .small { font-size: 13px; line-height: 1.6; color: var(--ac); }
+  .num { font-size: 19px; margin-top: 12px; letter-spacing: .02em; }
+  .rule { height: 1px; background: var(--ac); opacity: .25; margin: 14px 0; }
+</style></head>
+<body>
+<div class="card">
+  <div class="tag">ewert · Ewert</div>
+  <div class="display">山月记 Nightfall</div>
+  <div class="hv2">把复杂的事情说清楚，是设计的本分。</div>
+  <div class="rule"></div>
+  <p class="body">同一段文字、同一字号、同一留白，只有字体不同。请看字形、字距、重心，
+  以及整段读下来的速度感。这一段故意写长一点，好让你判断连续阅读累不累。</p>
+  <p class="body">The quick brown fox jumps over the lazy dog. 0123456789 ABC abc
+  — ￥ $ % &amp; ？！“引号”《书名》。</p>
+  <div class="num">0123456789 · 一 二 三 四 五 · 0.618</div>
+  <div class="small">OFL · Johan Kallas, Mihkel Virkus</div>
+</div>
+<script>
+  // 配色只从查询参数来；不带参数就是中性白底黑字（第 1 轮的样子）
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var map = { bg: '--bg', fg: '--fg', ac: '--ac' };
+    Object.keys(map).forEach(function (k) {
+      var v = q.get(k);
+      if (v) document.documentElement.style.setProperty(map[k], v.charAt(0) === '#' ? v : '#' + v);
+    });
+  })();
+</script>
+</body></html>
