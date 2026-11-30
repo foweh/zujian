@@ -1,0 +1,2526 @@
+{
+ "water-css": {
+  "desc": "极简半/暗双主题CSS库",
+  "tags": [
+   "CSS库",
+   "极简风格",
+   "主题切换"
+  ],
+  "kind": "component"
+ },
+ "pico": {
+  "desc": "语义化CSS库，20+主题色",
+  "tags": [
+   "CSS库",
+   "语义化",
+   "主题色"
+  ],
+  "kind": "component"
+ },
+ "sakura": {
+  "desc": "纸感樱花主题css库",
+  "tags": [
+   "樱花主题",
+   "CSS库"
+  ],
+  "kind": "component"
+ },
+ "chota": {
+  "desc": "微型CSS基础框架",
+  "tags": [
+   "CSS框架",
+   "基础样式",
+   "轻量级"
+  ],
+  "kind": "component"
+ },
+ "new-css": {
+  "desc": "纯CSS，无类名风格",
+  "tags": [
+   "CSS基础",
+   "简洁风格"
+  ],
+  "kind": "component"
+ },
+ "simple-css": {
+  "desc": "暗色主题CSS库，支持主题切换",
+  "tags": [
+   "CSS库",
+   "暗色主题",
+   "主题切换"
+  ],
+  "kind": "component"
+ },
+ "marx": {
+  "desc": "简洁classless CSS库",
+  "tags": [
+   "CSS库",
+   "简洁风格",
+   "无类名"
+  ],
+  "kind": "component"
+ },
+ "latex-css": {
+  "desc": "LaTeX论文CSS样式库",
+  "tags": [
+   "LaTeX",
+   "CSS",
+   "论文样式"
+  ],
+  "kind": "component"
+ },
+ "holiday-css": {
+  "desc": "双主题无类CSS基础库",
+  "tags": [
+   "CSS基础库",
+   "双主题",
+   "无类"
+  ],
+  "kind": "component"
+ },
+ "concrete-css": {
+  "desc": "水泥灰粗野主义css库",
+  "tags": [
+   "css库",
+   "粗野主义",
+   "水泥灰"
+  ],
+  "kind": "component"
+ },
+ "tacit": {
+  "desc": "零class CSS框架",
+  "tags": [
+   "CSS框架",
+   "零class"
+  ],
+  "kind": "component"
+ },
+ "bamboo": {
+  "desc": "Bamboo轻量CSS库",
+  "tags": [
+   "CSS库",
+   "轻量级",
+   "实用类"
+  ],
+  "kind": "component"
+ },
+ "milligram": {
+  "desc": "极简2KB CSS库",
+  "tags": [
+   "CSS",
+   "基础库",
+   "极简风格"
+  ],
+  "kind": "component"
+ },
+ "skeleton": {
+  "desc": "老牌栅格基础样式",
+  "tags": [
+   "栅格系统",
+   "CSS基础"
+  ],
+  "kind": "component"
+ },
+ "spectre": {
+  "desc": "轻量CSS框架，多组件风格",
+  "tags": [
+   "CSS框架",
+   "组件库",
+   "轻量级"
+  ],
+  "kind": "component"
+ },
+ "bulma": {
+  "desc": "纯CSS组件库，全功能",
+  "tags": [
+   "CSS库",
+   "Bulma",
+   "无依赖"
+  ],
+  "kind": "component"
+ },
+ "uikit": {
+  "desc": "UI组件+动效库",
+  "tags": [
+   "UI组件",
+   "动效库",
+   "CSS基础"
+  ],
+  "kind": "component"
+ },
+ "tachyons": {
+  "desc": "CSS原子类库，简洁风格",
+  "tags": [
+   "CSS框架",
+   "简洁设计",
+   "响应式"
+  ],
+  "kind": "component"
+ },
+ "open-props": {
+  "desc": "纯CSS变量样式库",
+  "tags": [
+   "CSS变量",
+   "样式库"
+  ],
+  "kind": "component"
+ },
+ "mvp-css": {
+  "desc": "5KB单文件无类CSS框架",
+  "tags": [
+   "CSS框架",
+   "轻量级",
+   "单文件"
+  ],
+  "kind": "component"
+ },
+ "98-css": {
+  "desc": "Windows 98拟物风格皮肤",
+  "tags": [
+   "retro-skin",
+   "Windows 98",
+   "拟物"
+  ],
+  "kind": "component"
+ },
+ "xp-css": {
+  "desc": "Windows XP拟物风格皮肤",
+  "tags": [
+   "retro-skin",
+   "Windows XP",
+   "拟物"
+  ],
+  "kind": "component"
+ },
+ "7css": {
+  "desc": "Windows 7拟物皮肤",
+  "tags": [
+   "retro-skin",
+   "Windows 7",
+   "拟物"
+  ],
+  "kind": "component"
+ },
+ "terminal-css": {
+  "desc": "终端风格复古皮肤",
+  "tags": [
+   "复古皮肤",
+   "终端风格",
+   "皮肤"
+  ],
+  "kind": "component"
+ },
+ "css-buttons": {
+  "desc": "纯CSS按钮样式库",
+  "tags": [
+   "CSS按钮",
+   "样式库",
+   "纯CSS"
+  ],
+  "kind": "component"
+ },
+ "hover-css": {
+  "desc": "经典按钮hover效果集",
+  "tags": [
+   "按钮效果",
+   "hover动画",
+   "CSS效果"
+  ],
+  "kind": "component"
+ },
+ "magic-css": {
+  "desc": "魔法风格按钮动效",
+  "tags": [
+   "魔法按钮",
+   "动效",
+   "CSS3"
+  ],
+  "kind": "component"
+ },
+ "uiverse-galaxy": {
+  "desc": "Uiverse社区按钮组件库",
+  "tags": [
+   "Uiverse组件",
+   "按钮库",
+   "社区资源"
+  ],
+  "kind": "component"
+ },
+ "hamburgers": {
+  "desc": "汉堡菜单动画，简洁风格",
+  "tags": [
+   "动画按钮",
+   "汉堡图标",
+   "响应式设计"
+  ],
+  "kind": "component"
+ },
+ "loaders-css": {
+  "desc": "纯CSS载入动画样式库",
+  "tags": [
+   "CSS动画",
+   "加载动画",
+   "样式库"
+  ],
+  "kind": "component"
+ },
+ "spinkit": {
+  "desc": "12种风格loading动画",
+  "tags": [
+   "动画",
+   "加载中",
+   "风格"
+  ],
+  "kind": "component"
+ },
+ "three-dots": {
+  "desc": "三点加载动画，简洁风格",
+  "tags": [
+   "动画",
+   "加载",
+   "简洁"
+  ],
+  "kind": "component"
+ },
+ "css-loaders": {
+  "desc": "8种纯CSS加载动画",
+  "tags": [
+   "CSS动画",
+   "加载效果",
+   "纯CSS"
+  ],
+  "kind": "component"
+ },
+ "nprogress": {
+  "desc": "顶部细进度条，路由切换用",
+  "tags": [
+   "loading",
+   "进度条",
+   "路由"
+  ],
+  "kind": "component"
+ },
+ "loadingio": {
+  "desc": "loading.io CSS spinner，开源加载动画样式",
+  "tags": [
+   "加载动画",
+   "CSS样式",
+   "开源"
+  ],
+  "kind": "component"
+ },
+ "typed-js": {
+  "desc": "打字机效果文字动画",
+  "tags": [
+   "JavaScript库",
+   "动画效果"
+  ],
+  "kind": "component"
+ },
+ "typewriterjs": {
+  "desc": "打字机循环文字效果",
+  "tags": [
+   "动画效果",
+   "打字机",
+   "循环"
+  ],
+  "kind": "component"
+ },
+ "splitting": {
+  "desc": "拆字动画素材，逐字展示",
+  "tags": [
+   "拆字动画",
+   "逐字展示",
+   "文字动画"
+  ],
+  "kind": "component"
+ },
+ "fitty": {
+  "desc": "文字自适应撑满容器，简洁实用",
+  "tags": [
+   "自适应",
+   "容器填充",
+   "文字排版"
+  ],
+  "kind": "component"
+ },
+ "text-spinners": {
+  "desc": "文字字符旋转动画",
+  "tags": [
+   "动画",
+   "字符",
+   "加载中"
+  ],
+  "kind": "component"
+ },
+ "aos": {
+  "desc": "滚动入场动画库，声明式使用",
+  "tags": [
+   "动画库",
+   "滚动动画",
+   "声明式"
+  ],
+  "kind": "component"
+ },
+ "scrollreveal": {
+  "desc": "滚动揭示特效，简洁风格",
+  "tags": [
+   "滚动特效",
+   "动画效果",
+   "简洁设计"
+  ],
+  "kind": "component"
+ },
+ "sal": {
+  "desc": "8KB轻量滚动动画",
+  "tags": [
+   "滚动动画",
+   "轻量设计"
+  ],
+  "kind": "component"
+ },
+ "rellax": {
+  "desc": "视差滚动效果库",
+  "tags": [
+   "scroll",
+   "视差滚动"
+  ],
+  "kind": "component"
+ },
+ "laxjs": {
+  "desc": "轻量视差滚动动画库",
+  "tags": [
+   "滚动动画",
+   "视差效果",
+   "轻量级"
+  ],
+  "kind": "component"
+ },
+ "locomotive": {
+  "desc": "平滑视差滚动库",
+  "tags": [
+   "滚动",
+   "视差",
+   "库"
+  ],
+  "kind": "component"
+ },
+ "rough-notation": {
+  "desc": "手绘风格SVG动画标注",
+  "tags": [
+   "手绘标注",
+   "SVG动画",
+   "风格设计"
+  ],
+  "kind": "component"
+ },
+ "roughjs": {
+  "desc": "手绘风格动画图形",
+  "tags": [
+   "手绘风格",
+   "动画图形",
+   "SVG动画"
+  ],
+  "kind": "component"
+ },
+ "zdog": {
+  "desc": "伪3D扁平插画动画库",
+  "tags": [
+   "SVG动画",
+   "3D效果",
+   "扁平设计"
+  ],
+  "kind": "component"
+ },
+ "twojs": {
+  "desc": "2D矢量动画素材",
+  "tags": [
+   "动画",
+   "矢量",
+   "SVG"
+  ],
+  "kind": "component"
+ },
+ "vivus": {
+  "desc": "SVG描边生长动画素材",
+  "tags": [
+   "动画",
+   "SVG",
+   "描边"
+  ],
+  "kind": "component"
+ },
+ "animejs": {
+  "desc": "动画引擎时间轴风格",
+  "tags": [
+   "juliangarnie",
+   "anime",
+   "svg-anim"
+  ],
+  "kind": "component"
+ },
+ "particles-js": {
+  "desc": "粒子连线背景经典",
+  "tags": [
+   "背景",
+   "特效",
+   "粒子"
+  ],
+  "kind": "component"
+ },
+ "vanta": {
+  "desc": "WebGL 3D炫酷背景",
+  "tags": [
+   "WebGL背景",
+   "3D效果",
+   "炫酷风格"
+  ],
+  "kind": "component"
+ },
+ "granim": {
+  "desc": "渐变流动背景素材",
+  "tags": [
+   "背景效果",
+   "渐变动画"
+  ],
+  "kind": "component"
+ },
+ "trianglify": {
+  "desc": "三角剖分背景，几何风格",
+  "tags": [
+   "背景",
+   "几何",
+   "风格"
+  ],
+  "kind": "component"
+ },
+ "bubbly-bg": {
+  "desc": "气泡上升背景，轻量风格",
+  "tags": [
+   "背景",
+   "特效",
+   "轻量"
+  ],
+  "kind": "component"
+ },
+ "waves": {
+  "desc": "SVG波浪背景风格",
+  "tags": [
+   "背景",
+   "特效",
+   "SVG"
+  ],
+  "kind": "component"
+ },
+ "siriwave": {
+  "desc": "Siri声波背景效果",
+  "tags": [
+   "Siri声波",
+   "背景效果",
+   "动画"
+  ],
+  "kind": "component"
+ },
+ "css-doodle": {
+  "desc": "CSS生成艺术背景",
+  "tags": [
+   "CSS艺术",
+   "背景效果"
+  ],
+  "kind": "component"
+ },
+ "canvas-confetti": {
+  "desc": "Canvas撒花特效，简洁风格",
+  "tags": [
+   "Canvas特效",
+   "动画背景",
+   "节日装饰"
+  ],
+  "kind": "component"
+ },
+ "sweetalert2": {
+  "desc": "Sweetalert2 微型弹窗替代方案",
+  "tags": [
+   "弹窗组件",
+   "替代alert",
+   "Sweetalert2"
+  ],
+  "kind": "component"
+ },
+ "toastify-js": {
+  "desc": "轻量角标式toast，2KB",
+  "tags": [
+   "轻量",
+   "角标",
+   "toast"
+  ],
+  "kind": "component"
+ },
+ "tippyjs": {
+  "desc": "轻量级tooltip库，标杆级功能",
+  "tags": [
+   "tooltip",
+   "轻量级",
+   "功能丰富"
+  ],
+  "kind": "component"
+ },
+ "micromodal": {
+  "desc": "2KB无障碍模态框，轻量级",
+  "tags": [
+   "轻量模态框",
+   "无障碍设计"
+  ],
+  "kind": "component"
+ },
+ "driver-js": {
+  "desc": "新手引导高亮插件",
+  "tags": [
+   "JavaScript",
+   "插件",
+   "UI"
+  ],
+  "kind": "component"
+ },
+ "introjs": {
+  "desc": "微交互引导教程，AGPL风格",
+  "tags": [
+   "微交互",
+   "引导教程",
+   "AGPL"
+  ],
+  "kind": "component"
+ },
+ "countup": {
+  "desc": "数字滚动特效库，简洁风格",
+  "tags": [
+   "特效库",
+   "数字滚动",
+   "简洁"
+  ],
+  "kind": "component"
+ },
+ "swiper": {
+  "desc": "轮播事实标准组件",
+  "tags": [
+   "轮播组件",
+   "Swiper库",
+   "事实标准"
+  ],
+  "kind": "component"
+ },
+ "embla-carousel": {
+  "desc": "轻量无依赖轮播组件",
+  "tags": [
+   "轮播组件",
+   "轻量级",
+   "无依赖"
+  ],
+  "kind": "component"
+ },
+ "photoswipe": {
+  "desc": "图片灯箱滑动展示",
+  "tags": [
+   "图片展示",
+   "滑动效果",
+   "灯箱设计"
+  ],
+  "kind": "component"
+ },
+ "choices-js": {
+  "desc": "美化下拉多选，form类素材",
+  "tags": [
+   "下拉多选",
+   "美化",
+   "表单"
+  ],
+  "kind": "component"
+ },
+ "tom-select": {
+  "desc": "select增强组件，selectize后继",
+  "tags": [
+   "表单组件",
+   "选择框增强",
+   "selectize后继"
+  ],
+  "kind": "component"
+ },
+ "flatpickr": {
+  "desc": "日期选择器，扁平风格",
+  "tags": [
+   "日期选择",
+   "扁平设计",
+   "表单元素"
+  ],
+  "kind": "component"
+ },
+ "cleave-js": {
+  "desc": "输入格式化组件，简洁风格",
+  "tags": [
+   "表单输入",
+   "格式化",
+   "JavaScript"
+  ],
+  "kind": "component"
+ },
+ "sb-agency": {
+  "desc": "单页落地模板，Bootstrap风格",
+  "tags": [
+   "Bootstrap",
+   "单页",
+   "模板"
+  ],
+  "kind": "component"
+ },
+ "tailwind-landing": {
+  "desc": "Tailwind 落地页模板（许可需核）",
+  "tags": [
+   "Tailwind CSS",
+   "模板",
+   "落地页"
+  ],
+  "kind": "component"
+ },
+ "hyperui": {
+  "desc": "免费Tailwind组件模板集",
+  "tags": [
+   "Tailwind CSS",
+   "模板",
+   "免费"
+  ],
+  "kind": "component"
+ },
+ "daisyui": {
+  "desc": "Tailwind组件库主题丰富模板",
+  "tags": [
+   "DaisyUI",
+   "Tailwind CSS",
+   "模板"
+  ],
+  "kind": "component"
+ },
+ "flowbite": {
+  "desc": "Tailwind组件模板",
+  "tags": [
+   "TailwindCSS",
+   "模板",
+   "交互"
+  ],
+  "kind": "component"
+ },
+ "anton": {
+  "desc": "Anton字体，现代设计风格",
+  "tags": [
+   "Anton字体",
+   "现代设计",
+   "Vernon Adams"
+  ],
+  "kind": "font"
+ },
+ "archivoblack": {
+  "desc": "无衬线字体设计，现代风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "无衬线"
+  ],
+  "kind": "font"
+ },
+ "archivo": {
+  "desc": "无衬线字体设计风格",
+  "tags": [
+   "字体设计",
+   "无衬线字体",
+   "设计风格"
+  ],
+  "kind": "font"
+ },
+ "abrilfatface": {
+  "desc": "Abril Fatface 字体，粗体设计风格",
+  "tags": [
+   "字体设计",
+   "粗体风格",
+   "Abril Fatfac"
+  ],
+  "kind": "font"
+ },
+ "alfaslabone": {
+  "desc": "Alfa Slab One字体，现代简约风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "简约设计"
+  ],
+  "kind": "font"
+ },
+ "audiowide": {
+  "desc": "Audiowide字体，现代艺术风格",
+  "tags": [
+   "字体设计",
+   "现代艺术",
+   "Audiowide"
+  ],
+  "kind": "font"
+ },
+ "bangers": {
+  "desc": "Bangers字体，Vernon Adams设计，现代感显示字体",
+  "tags": [
+   "Bangers字体",
+   "Vernon Adams",
+   "现代感显示字体"
+  ],
+  "kind": "font"
+ },
+ "bebasneue": {
+  "desc": "Bebas Neue字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Bebas Neue"
+  ],
+  "kind": "font"
+ },
+ "bevan": {
+  "desc": "Bevan serif字体设计",
+  "tags": [
+   "Bevan字体",
+   "SERIF风格",
+   "Vernon Adams"
+  ],
+  "kind": "font"
+ },
+ "bigshotone": {
+  "desc": "Bigshot One字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Gesine Todt"
+  ],
+  "kind": "font"
+ },
+ "bowlbyone": {
+  "desc": "Bowlby One字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Vernon Adams"
+  ],
+  "kind": "font"
+ },
+ "bungee": {
+  "desc": "Bungee字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "David Jonath"
+  ],
+  "kind": "font"
+ },
+ "bungeeinline": {
+  "desc": "Bungee Inline字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "David Jonath"
+  ],
+  "kind": "font"
+ },
+ "bungeeshade": {
+  "desc": "Bungee Shade字体，现代艺术风格",
+  "tags": [
+   "字体设计",
+   "现代艺术",
+   "Bungee Shade"
+  ],
+  "kind": "font"
+ },
+ "bungeeoutline": {
+  "desc": "Bungee Outline字体，现代艺术风格",
+  "tags": [
+   "字体设计",
+   "现代艺术",
+   "Bungee Outli"
+  ],
+  "kind": "font"
+ },
+ "cabinsketch": {
+  "desc": "Cabin Sketch字体，Impallari设计DISPLAY类",
+  "tags": [
+   "字体设计",
+   "Cabin Sketch",
+   "Impallari"
+  ],
+  "kind": "font"
+ },
+ "caveatbrush": {
+  "desc": "手写风格字体Caveat Brush",
+  "tags": [
+   "手写字体",
+   "Caveat Brush",
+   "Impallari Ty"
+  ],
+  "kind": "font"
+ },
+ "chicle": {
+  "desc": "Chicle字体，Sudtipos设计，现代感显示字体",
+  "tags": [
+   "Chicle字体",
+   "Sudtipos设计",
+   "现代感"
+  ],
+  "kind": "font"
+ },
+ "cinzel": {
+  "desc": "Cinzel serif字体设计",
+  "tags": [
+   "Cinzel字体",
+   "SERIF风格",
+   "Natanael Gam"
+  ],
+  "kind": "font"
+ },
+ "cinzeldecorative": {
+  "desc": "Cinzel Decorative字体，装饰风格设计",
+  "tags": [
+   "Cinzel Decor",
+   "装饰风格",
+   "设计师Natanael "
+  ],
+  "kind": "font"
+ },
+ "climatecrisis": {
+  "desc": "字体设计，气候危机主题，现代风格",
+  "tags": [
+   "字体设计",
+   "气候危机",
+   "现代风格"
+  ],
+  "kind": "font"
+ },
+ "concertone": {
+  "desc": "Concert One字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Concert One"
+  ],
+  "kind": "font"
+ },
+ "creepster": {
+  "desc": "Creepster字体，哥特风格DISPLAY设计",
+  "tags": [
+   "哥特字体",
+   "DISPLAY设计",
+   "Sideshow设计"
+  ],
+  "kind": "font"
+ },
+ "dmserifdisplay": {
+  "desc": "DM Serif Display，经典衬线风格字体",
+  "tags": [
+   "衬线字体",
+   "经典设计",
+   "Colophon Fou"
+  ],
+  "kind": "font"
+ },
+ "ewert": {
+  "desc": "Ewert字体，现代简约设计",
+  "tags": [
+   "Ewert字体",
+   "现代设计",
+   "简约风格"
+  ],
+  "kind": "font"
+ },
+ "fascinate": {
+  "desc": "Fascinate字体，艺术感显示风格",
+  "tags": [
+   "Fascinate字体",
+   "艺术感",
+   "显示风格"
+  ],
+  "kind": "font"
+ },
+ "fjallaone": {
+  "desc": "Fjalla One sans-serif字体",
+  "tags": [
+   "Fjalla One",
+   "SANS_SERIF",
+   "Sorkin Type"
+  ],
+  "kind": "font"
+ },
+ "frederickathegreat": {
+  "desc": "Fredericka the Great字体，Tart Workshop设计，艺",
+  "tags": [
+   "字体设计",
+   "艺术字体",
+   "Tart Worksho"
+  ],
+  "kind": "font"
+ },
+ "freckleface": {
+  "desc": "Freckle Face字体，复古艺术风格",
+  "tags": [
+   "复古字体",
+   "艺术字体",
+   "Freckle Face"
+  ],
+  "kind": "font"
+ },
+ "fugazone": {
+  "desc": "Fugaz One字体，现代简约风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "简约设计"
+  ],
+  "kind": "font"
+ },
+ "graduate": {
+  "desc": "Graduate字体，优雅衬线风格",
+  "tags": [
+   "衬线字体",
+   "Graduate字体",
+   "Eduardo Tunn"
+  ],
+  "kind": "font"
+ },
+ "greatvibes": {
+  "desc": "手写风格字体Great Vibes",
+  "tags": [
+   "字体设计",
+   "手写风格",
+   "Great Vibes"
+  ],
+  "kind": "font"
+ },
+ "hennypenny": {
+  "desc": "HennyPenny字体，Brownfox设计，现代感Display字体",
+  "tags": [
+   "HennyPenny字体",
+   "Brownfox设计",
+   "现代Display字体"
+  ],
+  "kind": "font"
+ },
+ "jockeyone": {
+  "desc": "Jockey One sans-serif字体",
+  "tags": [
+   "字体设计",
+   "无衬线字体",
+   "TypeTogether"
+  ],
+  "kind": "font"
+ },
+ "kaushanscript": {
+  "desc": "手写风格字体 Kaushan Script",
+  "tags": [
+   "手写字体",
+   "字体设计",
+   "Impallari Ty"
+  ],
+  "kind": "font"
+ },
+ "kellyslab": {
+  "desc": "Kelly Slab字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Kelly Slab"
+  ],
+  "kind": "font"
+ },
+ "kronaone": {
+  "desc": "Krona One sans-serif字体",
+  "tags": [
+   "Krona One",
+   "SANS_SERIF",
+   "Yvonne Schüt"
+  ],
+  "kind": "font"
+ },
+ "lacquer": {
+  "desc": "Lacquer字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Lacquer"
+  ],
+  "kind": "font"
+ },
+ "limelight": {
+  "desc": "Limelight字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Limelight"
+  ],
+  "kind": "font"
+ },
+ "lobster": {
+  "desc": "Lobster字体，Impallari设计DISPLAY风格",
+  "tags": [
+   "字体设计",
+   "Lobster字体",
+   "Impallari"
+  ],
+  "kind": "font"
+ },
+ "lobstertwo": {
+  "desc": "Lobster Two字体，艺术感展示类设计",
+  "tags": [
+   "字体设计",
+   "艺术感",
+   "展示字体"
+  ],
+  "kind": "font"
+ },
+ "metalmania": {
+  "desc": "Metal Mania字体，工业风格设计",
+  "tags": [
+   "字体设计",
+   "工业风格",
+   "Metal Mania"
+  ],
+  "kind": "font"
+ },
+ "monoton": {
+  "desc": "Monoton字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Vernon Adams"
+  ],
+  "kind": "font"
+ },
+ "nosifer": {
+  "desc": "Nosifer字体，现代设计风格",
+  "tags": [
+   "Nosifer字体",
+   "现代设计",
+   "Typomondo设计"
+  ],
+  "kind": "font"
+ },
+ "orbitron": {
+  "desc": "Orbitron sans-serif字体",
+  "tags": [
+   "Orbitron字体",
+   "SANS_SERIF",
+   "Matt McInern"
+  ],
+  "kind": "font"
+ },
+ "pacifico": {
+  "desc": "手写体字体Pacifico",
+  "tags": [
+   "手写体字体",
+   "Pacifico",
+   "字体设计"
+  ],
+  "kind": "font"
+ },
+ "paytoneone": {
+  "desc": "Paytone One sans-serif字体",
+  "tags": [
+   "字体设计",
+   "无衬线字体",
+   "Vernon Adams"
+  ],
+  "kind": "font"
+ },
+ "pirataone": {
+  "desc": "Pirata One字体，粗犷设计风格",
+  "tags": [
+   "字体设计",
+   "粗犷风格",
+   "Pirata One"
+  ],
+  "kind": "font"
+ },
+ "plaster": {
+  "desc": "字体设计，现代风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "字体"
+  ],
+  "kind": "font"
+ },
+ "russoone": {
+  "desc": "Russo One sans-serif字体设计",
+  "tags": [
+   "字体设计",
+   "Russo One",
+   "SANS_SERIF"
+  ],
+  "kind": "font"
+ },
+ "sacramento": {
+  "desc": "Sacramento手写体风格字体",
+  "tags": [
+   "手写体字体",
+   "Sacramento字体",
+   "Astigmatic设计"
+  ],
+  "kind": "font"
+ },
+ "shrikhand": {
+  "desc": "Shrikhand字体，现代艺术风格",
+  "tags": [
+   "字体设计",
+   "现代艺术",
+   "字体风格"
+  ],
+  "kind": "font"
+ },
+ "silkscreen": {
+  "desc": "Silkscreen字体设计，现代感强",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Silkscreen字体"
+  ],
+  "kind": "font"
+ },
+ "sixcaps": {
+  "desc": "六角无衬线字体，现代风格",
+  "tags": [
+   "六角字体",
+   "现代设计",
+   "Vernon Adams"
+  ],
+  "kind": "font"
+ },
+ "specialelite": {
+  "desc": "Special Elite字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "字体应用"
+  ],
+  "kind": "font"
+ },
+ "staatliches": {
+  "desc": "Staatliches字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Staatliches"
+  ],
+  "kind": "font"
+ },
+ "teko": {
+  "desc": "Teko sans-serif字体设计",
+  "tags": [
+   "字体设计",
+   "SANS_SERIF",
+   "印度设计"
+  ],
+  "kind": "font"
+ },
+ "ultra": {
+  "desc": "Ultra serif字体设计",
+  "tags": [
+   "Ultra字体",
+   "SERIF风格",
+   "Astigmatic设计"
+  ],
+  "kind": "font"
+ },
+ "unicaone": {
+  "desc": "Unica One字体，现代简约风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "简约设计"
+  ],
+  "kind": "font"
+ },
+ "vampiroone": {
+  "desc": "Vampiro One字体，哥特风格显示字体",
+  "tags": [
+   "字体设计",
+   "哥特风格",
+   "Riccardo De "
+  ],
+  "kind": "font"
+ },
+ "vidaloka": {
+  "desc": "Vidaloka字体，优雅衬线风格",
+  "tags": [
+   "衬线字体",
+   "Cyreal设计",
+   "Vidaloka"
+  ],
+  "kind": "font"
+ },
+ "yesevaone": {
+  "desc": "Yeseva One字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Yeseva One"
+  ],
+  "kind": "font"
+ },
+ "yatraone": {
+  "desc": "Yatra One字体，现代简约风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Catherine Le"
+  ],
+  "kind": "font"
+ },
+ "aladin": {
+  "desc": "Aladin字体，Sudtipos设计，现代感Display字体",
+  "tags": [
+   "Aladin字体",
+   "Sudtipos设计",
+   "现代Display字体"
+  ],
+  "kind": "font"
+ },
+ "allura": {
+  "desc": "手写风格字体Allura",
+  "tags": [
+   "手写字体",
+   "字体设计",
+   "Allura"
+  ],
+  "kind": "font"
+ },
+ "amaticsc": {
+  "desc": "手写风格字体 Amatic SC",
+  "tags": [
+   "手写字体",
+   "Amatic SC",
+   "字体设计"
+  ],
+  "kind": "font"
+ },
+ "amethysta": {
+  "desc": "Amethysta serif字体",
+  "tags": [
+   "字体设计",
+   "SERIF风格",
+   "Cyreal设计"
+  ],
+  "kind": "font"
+ },
+ "architectsdaughter": {
+  "desc": "手写风格字体，设计师Kimberly Geswein设计",
+  "tags": [
+   "字体设计",
+   "手写风格",
+   "Kimberly Ges"
+  ],
+  "kind": "font"
+ },
+ "arizonia": {
+  "desc": "手写风格字体Arizonia",
+  "tags": [
+   "手写字体",
+   "Arizonia",
+   "Robert Leusc"
+  ],
+  "kind": "font"
+ },
+ "badscript": {
+  "desc": "Bad Script手写字体",
+  "tags": [
+   "手写字体",
+   "Bad Script",
+   "Gaslight"
+  ],
+  "kind": "font"
+ },
+ "baloo2": {
+  "desc": "Baloo 2字体，Ek Type设计，现代感强显示字体",
+  "tags": [
+   "Baloo 2字体",
+   "Ek Type设计",
+   "现代显示字体"
+  ],
+  "kind": "font"
+ },
+ "berkshireswash": {
+  "desc": "手写风格字体 Berkshire Swash",
+  "tags": [
+   "手写字体",
+   "Berkshire Sw",
+   "Astigmatic"
+  ],
+  "kind": "font"
+ },
+ "boogaloo": {
+  "desc": "Boogaloo字体设计，现代感强",
+  "tags": [
+   "Boogaloo字体",
+   "现代设计",
+   "John Vargas "
+  ],
+  "kind": "font"
+ },
+ "bubblegumsans": {
+  "desc": "Bubblegum Sans字体，Sudtipos设计，可爱风格",
+  "tags": [
+   "字体设计",
+   "可爱风格",
+   "Sudtipos"
+  ],
+  "kind": "font"
+ },
+ "caesardressing": {
+  "desc": "Caesar字体设计风格",
+  "tags": [
+   "字体设计",
+   "古典风格",
+   "Display字体"
+  ],
+  "kind": "font"
+ },
+ "carterone": {
+  "desc": "Carter One字体，Vernon Adams设计，现代感显示字体",
+  "tags": [
+   "Carter One字体",
+   "Vernon Adams",
+   "现代感显示字体"
+  ],
+  "kind": "font"
+ },
+ "chango": {
+  "desc": "Chango字体，现代设计风格",
+  "tags": [
+   "Chango字体",
+   "现代设计",
+   "字体设计"
+  ],
+  "kind": "font"
+ },
+ "chelaone": {
+  "desc": "Chela One字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Chela One"
+  ],
+  "kind": "font"
+ },
+ "cherrybombone": {
+  "desc": "Cherry Bomb One字体，现代感显示字体",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Cherry Bomb "
+  ],
+  "kind": "font"
+ },
+ "comicneue": {
+  "desc": "手写体字体风格",
+  "tags": [
+   "手写体字体",
+   "设计风格"
+  ],
+  "kind": "font"
+ },
+ "cookie": {
+  "desc": "手写风格字体素材",
+  "tags": [
+   "手写字体",
+   "设计素材",
+   "字体下载"
+  ],
+  "kind": "font"
+ },
+ "courgette": {
+  "desc": "手写风格字体 Courgette",
+  "tags": [
+   "字体设计",
+   "手写风格",
+   "Courgette"
+  ],
+  "kind": "font"
+ },
+ "cutefont": {
+  "desc": "可爱字体，卡通风格",
+  "tags": [
+   "字体设计",
+   "卡通风格",
+   "TypoDesign L"
+  ],
+  "kind": "font"
+ },
+ "damion": {
+  "desc": "Damion手写体风格字体",
+  "tags": [
+   "Damion字体",
+   "手写体",
+   "Vernon Adams"
+  ],
+  "kind": "font"
+ },
+ "dancingscript": {
+  "desc": "手写风格艺术字体",
+  "tags": [
+   "艺术字体",
+   "手写风格",
+   "Dancing Scri"
+  ],
+  "kind": "font"
+ },
+ "devonshire": {
+  "desc": "Devonshire手写体风格",
+  "tags": [
+   "手写体",
+   "字体设计",
+   "Devonshire"
+  ],
+  "kind": "font"
+ },
+ "dynalight": {
+  "desc": "字体设计，现代感强",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "字体应用"
+  ],
+  "kind": "font"
+ },
+ "eaglelake": {
+  "desc": "手写风格字体 Eagle Lake",
+  "tags": [
+   "手写字体",
+   "Eagle Lake",
+   "Astigmatic"
+  ],
+  "kind": "font"
+ },
+ "eater": {
+  "desc": "Eater字体设计风格",
+  "tags": [
+   "字体设计",
+   "Eater字体",
+   "Typomondo设计"
+  ],
+  "kind": "font"
+ },
+ "ephesis": {
+  "desc": "Ephesis手写字体，现代设计风格",
+  "tags": [
+   "Ephesis",
+   "手写字体",
+   "现代风格"
+  ],
+  "kind": "font"
+ },
+ "euphoriascript": {
+  "desc": "手写风格字体 Euphoria Script",
+  "tags": [
+   "字体设计",
+   "手写风格",
+   "Euphoria Scr"
+  ],
+  "kind": "font"
+ },
+ "explora": {
+  "desc": "手写风格字体 Explora",
+  "tags": [
+   "手写字体",
+   "Explora",
+   "Robert Leusc"
+  ],
+  "kind": "font"
+ },
+ "felipa": {
+  "desc": "Felipa手写体字体",
+  "tags": [
+   "手写体字体",
+   "Felipa字体",
+   "Fontstage设计"
+  ],
+  "kind": "font"
+ },
+ "fingerpaint": {
+  "desc": "Finger Paint字体，手绘风格DISPLAY类别",
+  "tags": [
+   "Finger Paint",
+   "手绘风格",
+   "DISPLAY类别"
+  ],
+  "kind": "font"
+ },
+ "flamenco": {
+  "desc": "Flamenco字体，拉丁风格DISPLAY设计",
+  "tags": [
+   "Flamenco字体",
+   "拉丁风格",
+   "DISPLAY设计"
+  ],
+  "kind": "font"
+ },
+ "frijole": {
+  "desc": "Frijole字体，Sideshow设计，现代感Display字体",
+  "tags": [
+   "Frijole字体",
+   "Sideshow设计",
+   "现代Display字体"
+  ],
+  "kind": "font"
+ },
+ "gabriela": {
+  "desc": "Gabriela serif字体设计",
+  "tags": [
+   "字体设计",
+   "SERIF风格",
+   "Eduardo Tunn"
+  ],
+  "kind": "font"
+ },
+ "galada": {
+  "desc": "Galada字体，黑体设计风格",
+  "tags": [
+   "字体设计",
+   "黑体风格",
+   "Galada字体"
+  ],
+  "kind": "font"
+ },
+ "galindo": {
+  "desc": "Galindo字体，艺术感展示风格",
+  "tags": [
+   "Galindo字体",
+   "艺术感",
+   "展示风格"
+  ],
+  "kind": "font"
+ },
+ "geostar": {
+  "desc": "Geostar字体，现代设计风格",
+  "tags": [
+   "Geostar字体",
+   "现代设计",
+   "Joe Prince"
+  ],
+  "kind": "font"
+ },
+ "geostarfill": {
+  "desc": "Geostar Fill字体设计，现代感强",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Joe Prince"
+  ],
+  "kind": "font"
+ },
+ "germaniaone": {
+  "desc": "德国风格粗体字",
+  "tags": [
+   "字体设计",
+   "粗体字",
+   "德国风格"
+  ],
+  "kind": "font"
+ },
+ "girassol": {
+  "desc": "Girassol字体，Liam Spradlin设计，现代感显示字体",
+  "tags": [
+   "Girassol字体",
+   "现代感设计",
+   "Liam Spradli"
+  ],
+  "kind": "font"
+ },
+ "gloriahallelujah": {
+  "desc": "Gloria Hallelujah手写字体",
+  "tags": [
+   "手写字体",
+   "Gloria Halle",
+   "Kimberly Ges"
+  ],
+  "kind": "font"
+ },
+ "goblinone": {
+  "desc": "Goblin One字体，现代简约风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Goblin One"
+  ],
+  "kind": "font"
+ },
+ "gorditas": {
+  "desc": "Gorditas字体，Gustavo Dipre设计，展示类字体",
+  "tags": [
+   "Gorditas字体",
+   "Gustavo Dipr",
+   "展示字体"
+  ],
+  "kind": "font"
+ },
+ "grandstander": {
+  "desc": "Grandstander字体，粗犷设计风格",
+  "tags": [
+   "Grandstander",
+   "粗犷风格",
+   "字体设计"
+  ],
+  "kind": "font"
+ },
+ "grapenuts": {
+  "desc": "Grape Nuts手写体风格字体",
+  "tags": [
+   "手写体",
+   "字体设计",
+   "Grape Nuts"
+  ],
+  "kind": "font"
+ },
+ "gravitasone": {
+  "desc": "Gravitas One字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Gravitas One"
+  ],
+  "kind": "font"
+ },
+ "inter": {
+  "desc": "Inter sans-serif字体设计",
+  "tags": [
+   "字体设计",
+   "SANS_SERIF",
+   "Rasmus Ander"
+  ],
+  "kind": "font"
+ },
+ "lato": {
+  "desc": "Lato sans-serif字体设计",
+  "tags": [
+   "字体设计",
+   "Lato",
+   "SANS_SERIF"
+  ],
+  "kind": "font"
+ },
+ "karla": {
+  "desc": "Karla无衬线字体设计",
+  "tags": [
+   "Karla字体",
+   "无衬线字体",
+   "Jonny Pinhor"
+  ],
+  "kind": "font"
+ },
+ "dmsans": {
+  "desc": "DM Sans 无衬线字体设计",
+  "tags": [
+   "DM Sans",
+   "无衬线",
+   "Colophon Fou"
+  ],
+  "kind": "font"
+ },
+ "manrope": {
+  "desc": "Manrope Sans Serif 字体",
+  "tags": [
+   "字体设计",
+   "无衬线字体",
+   "Mikhail Shar"
+  ],
+  "kind": "font"
+ },
+ "figtree": {
+  "desc": "Figtree sans-serif 字体",
+  "tags": [
+   "Figtree字体",
+   "SANS_SERIF",
+   "ErikKennedy"
+  ],
+  "kind": "font"
+ },
+ "opensans": {
+  "desc": "Open Sans 无衬线字体设计",
+  "tags": [
+   "Open Sans",
+   "无衬线",
+   "Steve Mattes"
+  ],
+  "kind": "font"
+ },
+ "notosans": {
+  "desc": "Noto Sans 无衬线字体设计",
+  "tags": [
+   "Google字体",
+   "无衬线字体",
+   "Noto Sans"
+  ],
+  "kind": "font"
+ },
+ "ibmplexsans": {
+  "desc": "IBM Plex Sans Sans Serif 字体",
+  "tags": [
+   "IBM Plex San",
+   "Sans Serif",
+   "Mike Abbink"
+  ],
+  "kind": "font"
+ },
+ "worksans": {
+  "desc": "Work Sans 无衬线字体设计",
+  "tags": [
+   "字体设计",
+   "无衬线字体",
+   "Wei Huang"
+  ],
+  "kind": "font"
+ },
+ "publicsans": {
+  "desc": "Public Sans sans-serif 字体",
+  "tags": [
+   "Public Sans",
+   "SANS_SERIF",
+   "USWDS"
+  ],
+  "kind": "font"
+ },
+ "sourcesans3": {
+  "desc": "简洁现代无衬线字体",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "无衬线"
+  ],
+  "kind": "font"
+ },
+ "plusjakartasans": {
+  "desc": "Plus Jakarta Sans Sans Serif 字体",
+  "tags": [
+   "字体设计",
+   "Tokotype",
+   "SANS_SERIF"
+  ],
+  "kind": "font"
+ },
+ "outfit": {
+  "desc": "Outfit Sans Serif 字体",
+  "tags": [
+   "Outfit字体",
+   "无衬线",
+   "Smartsheet设计"
+  ],
+  "kind": "font"
+ },
+ "rubik": {
+  "desc": "Rubik sans-serif字体，现代简约风格",
+  "tags": [
+   "Rubik字体",
+   "SANS_SERIF",
+   "现代简约"
+  ],
+  "kind": "font"
+ },
+ "nunito": {
+  "desc": "Nunito sans-serif字体",
+  "tags": [
+   "Nunito",
+   "SANS_SERIF",
+   "Vernon Adams"
+  ],
+  "kind": "font"
+ },
+ "nunitosans": {
+  "desc": "Nunito Sans Sans Serif 字体",
+  "tags": [
+   "Nunito Sans",
+   "Sans Serif",
+   "Vernon Adams"
+  ],
+  "kind": "font"
+ },
+ "mulish": {
+  "desc": "Mulish Sans Serif 字体设计",
+  "tags": [
+   "字体设计",
+   "Mulish",
+   "SANS_SERIF"
+  ],
+  "kind": "font"
+ },
+ "jost": {
+  "desc": "Jost sans-serif字体设计",
+  "tags": [
+   "字体设计",
+   "无衬线字体",
+   "Owen Earl"
+  ],
+  "kind": "font"
+ },
+ "josefinsans": {
+  "desc": "Josefin Sans Sans Serif 字体",
+  "tags": [
+   "字体设计",
+   "SANS_SERIF",
+   "Santiago Oro"
+  ],
+  "kind": "font"
+ },
+ "lexend": {
+  "desc": "Lexend sans-serif字体设计",
+  "tags": [
+   "字体设计",
+   "SANS_SERIF",
+   "Lexend"
+  ],
+  "kind": "font"
+ },
+ "lora": {
+  "desc": "Lora字体，Cyreal设计，经典衬线风格",
+  "tags": [
+   "Lora字体",
+   "Cyreal设计",
+   "衬线风格"
+  ],
+  "kind": "font"
+ },
+ "merriweather": {
+  "desc": "Merriweather serif字体",
+  "tags": [
+   "字体设计",
+   "衬线体",
+   "Sorkin设计"
+  ],
+  "kind": "font"
+ },
+ "playfairdisplay": {
+  "desc": "Playfair Display serif字体",
+  "tags": [
+   "Playfair Dis",
+   "SERIF",
+   "Claus Eggers"
+  ],
+  "kind": "font"
+ },
+ "cormorantgaramond": {
+  "desc": "Cormorant Garamond serif字体",
+  "tags": [
+   "字体设计",
+   "Cormorant Ga",
+   "基督教恩曼"
+  ],
+  "kind": "font"
+ },
+ "ebgaramond": {
+  "desc": "EB Garamond serif字体设计",
+  "tags": [
+   "EB Garamond",
+   "SERIF",
+   "Georg Duffne"
+  ],
+  "kind": "font"
+ },
+ "crimsonpro": {
+  "desc": "Crimson Pro serif 字体",
+  "tags": [
+   "Crimson Pro",
+   "SERIF",
+   "Jacques Le B"
+  ],
+  "kind": "font"
+ },
+ "crimsontext": {
+  "desc": "Crimson Text serif字体",
+  "tags": [
+   "Crimson Text",
+   "SERIF",
+   "Sebastian Ko"
+  ],
+  "kind": "font"
+ },
+ "newsreader": {
+  "desc": "新闻阅读字体，经典衬线风格",
+  "tags": [
+   "衬线字体",
+   "新闻字体",
+   "经典设计"
+  ],
+  "kind": "font"
+ },
+ "literata": {
+  "desc": "Literata serif字体",
+  "tags": [
+   "SERIF字体",
+   "TypeTogether"
+  ],
+  "kind": "font"
+ },
+ "bitter": {
+  "desc": "Bitter衬线字体设计",
+  "tags": [
+   "Bitter字体",
+   "衬线字体",
+   "SolMatas设计"
+  ],
+  "kind": "font"
+ },
+ "domine": {
+  "desc": "Domine serif字体设计",
+  "tags": [
+   "字体设计",
+   "SERIF风格",
+   "Impallari Ty"
+  ],
+  "kind": "font"
+ },
+ "ibmplexserif": {
+  "desc": "IBM Plex Serif 正楷字体",
+  "tags": [
+   "IBM Plex Ser",
+   "正楷",
+   "Mike Abbink"
+  ],
+  "kind": "font"
+ },
+ "notoserif": {
+  "desc": "Noto Serif字体，Google设计，经典衬线风格",
+  "tags": [
+   "Noto Serif字体",
+   "Google设计",
+   "衬线风格"
+  ],
+  "kind": "font"
+ },
+ "cardo": {
+  "desc": "Cardo字体，经典衬线风格",
+  "tags": [
+   "Cardo字体",
+   "衬线字体",
+   "David Perry设"
+  ],
+  "kind": "font"
+ },
+ "librebaskerville": {
+  "desc": "Libre Baskerville serif字体",
+  "tags": [
+   "字体",
+   "SERIF",
+   "Impallari Ty"
+  ],
+  "kind": "font"
+ },
+ "petrona": {
+  "desc": "Petrona serif字体设计",
+  "tags": [
+   "字体设计",
+   "SERIF风格",
+   "Ringo R. See"
+  ],
+  "kind": "font"
+ },
+ "gelasio": {
+  "desc": "Gelasio serif字体设计",
+  "tags": [
+   "字体设计",
+   "SERIF风格",
+   "Eben Sorkin设"
+  ],
+  "kind": "font"
+ },
+ "sourceserif4": {
+  "desc": "源衬字体，经典衬线风格",
+  "tags": [
+   "衬线字体",
+   "经典设计",
+   "Frank Grießh"
+  ],
+  "kind": "font"
+ },
+ "spectral": {
+  "desc": "Spectral serif字体设计",
+  "tags": [
+   "Spectral字体",
+   "SERIF风格",
+   "Production T"
+  ],
+  "kind": "font"
+ },
+ "fraunces": {
+  "desc": "Fraunces serif字体",
+  "tags": [
+   "Fraunces字体",
+   "SERIF",
+   "Undercase Ty"
+  ],
+  "kind": "font"
+ },
+ "jetbrainsmono": {
+  "desc": "JetBrains Mono 字体，MONOSPACE 类别，JetBrains",
+  "tags": [
+   "字体设计",
+   "JetBrains",
+   "MONOSPACE"
+  ],
+  "kind": "font"
+ },
+ "firacode": {
+  "desc": "Fira Code 字体，等宽风格设计",
+  "tags": [
+   "Fira Code",
+   "等宽字体",
+   "Mozilla设计"
+  ],
+  "kind": "font"
+ },
+ "ibmplexmono": {
+  "desc": "IBM Plex Mono 字体，简洁现代风格",
+  "tags": [
+   "IBM Plex",
+   "字体设计",
+   "现代字体"
+  ],
+  "kind": "font"
+ },
+ "anonymouspro": {
+  "desc": "匿名字体，等宽设计风格",
+  "tags": [
+   "等宽字体",
+   "匿名字体",
+   "Mark Simonso"
+  ],
+  "kind": "font"
+ },
+ "cousine": {
+  "desc": "Cousine等宽字体风格",
+  "tags": [
+   "Cousine字体",
+   "等宽字体",
+   "Steve Mattes"
+  ],
+  "kind": "font"
+ },
+ "dmmono": {
+  "desc": "DM Mono 简约等宽字体",
+  "tags": [
+   "DM Mono",
+   "等宽字体",
+   "Colophon Fou"
+  ],
+  "kind": "font"
+ },
+ "fragmentmono": {
+  "desc": "Fragment Mono 无衬线字体设计",
+  "tags": [
+   "字体设计",
+   "无衬线字体",
+   "Fragment Mon"
+  ],
+  "kind": "font"
+ },
+ "geistmono": {
+  "desc": "Geist Mono 简约等宽字体",
+  "tags": [
+   "等宽字体",
+   "设计感强",
+   "现代风格"
+  ],
+  "kind": "font"
+ },
+ "martianmono": {
+  "desc": "Martian Mono 无衬线字体设计",
+  "tags": [
+   "字体设计",
+   "SANS_SERIF",
+   "Martian Mono"
+  ],
+  "kind": "font"
+ },
+ "spacemono": {
+  "desc": "Space Mono 简约等宽字体",
+  "tags": [
+   "等宽字体",
+   "设计感强",
+   "Colophon Fou"
+  ],
+  "kind": "font"
+ },
+ "spacegrotesk": {
+  "desc": "Space Grotesk Sans Serif 字体",
+  "tags": [
+   "字体设计",
+   "无衬线字体",
+   "Florian Kars"
+  ],
+  "kind": "font"
+ },
+ "caveat": {
+  "desc": "手写风格字体Caveat",
+  "tags": [
+   "手写字体",
+   "Caveat",
+   "Impallari Ty"
+  ],
+  "kind": "font"
+ },
+ "indieflower": {
+  "desc": "Indie Flower手写风格字体",
+  "tags": [
+   "Indie Flower",
+   "手写字体",
+   "Kimberly Ges"
+  ],
+  "kind": "font"
+ },
+ "patrickhand": {
+  "desc": "手写风格字体 Patrick Hand",
+  "tags": [
+   "手写字体",
+   "设计感强",
+   "Patrick Wage"
+  ],
+  "kind": "font"
+ },
+ "shadowsintolight": {
+  "desc": "手写艺术字体 Shadows Into Light",
+  "tags": [
+   "手写字体",
+   "艺术字体",
+   "设计感"
+  ],
+  "kind": "font"
+ },
+ "reeniebeanie": {
+  "desc": "手写风格字体 Reenie Beanie",
+  "tags": [
+   "字体设计",
+   "手写风格",
+   "Reenie Beani"
+  ],
+  "kind": "font"
+ },
+ "kalam": {
+  "desc": "手写体字体 Kalam ｜印度设计风格",
+  "tags": [
+   "手写体字体",
+   "印度设计",
+   "字体设计"
+  ],
+  "kind": "font"
+ },
+ "justmeagaindownhere": {
+  "desc": "手写风格字体设计",
+  "tags": [
+   "手写字体",
+   "字体设计",
+   "Kimberly Ges"
+  ],
+  "kind": "font"
+ },
+ "nanumpenscript": {
+  "desc": "手写字体风格，韩文书写",
+  "tags": [
+   "字体设计",
+   "韩文手写",
+   "Nanum Pen Sc"
+  ],
+  "kind": "font"
+ },
+ "homemadeapple": {
+  "desc": "手写苹果字体风格",
+  "tags": [
+   "手写字体",
+   "苹果风格",
+   "Font Diner设计"
+  ],
+  "kind": "font"
+ },
+ "gochihand": {
+  "desc": "手写风格字体 Gochi Hand",
+  "tags": [
+   "手写字体",
+   "设计感强",
+   "HT Fonts设计"
+  ],
+  "kind": "font"
+ },
+ "gaegu": {
+  "desc": "Gaegu手写字体，清新韩风",
+  "tags": [
+   "字体设计",
+   "韩文手写",
+   "Gaegu字体"
+  ],
+  "kind": "font"
+ },
+ "oswald": {
+  "desc": "Oswald sans-serif字体设计",
+  "tags": [
+   "Oswald字体",
+   "无衬线字体",
+   "设计师Vernon Ad"
+  ],
+  "kind": "font"
+ },
+ "barlowcondensed": {
+  "desc": "简洁无衬线字体，设计师Jeremy Tribby设计",
+  "tags": [
+   "Barlow Conde",
+   "SANS_SERIF",
+   "Jeremy Tribb"
+  ],
+  "kind": "font"
+ },
+ "archivonarrow": {
+  "desc": "无衬线字体设计风格",
+  "tags": [
+   "字体设计",
+   "无衬线字体",
+   "字体风格"
+  ],
+  "kind": "font"
+ },
+ "antonio": {
+  "desc": "Antonio字体DISPLAY风格",
+  "tags": [
+   "字体设计",
+   "显示字体",
+   "Vernon Adams"
+  ],
+  "kind": "font"
+ },
+ "librebarcode39": {
+  "desc": "Libre Barcode 39字体，现代简约风格",
+  "tags": [
+   "字体设计",
+   "条形码字体",
+   "简约风格"
+  ],
+  "kind": "font"
+ },
+ "monofett": {
+  "desc": "Monofett字体，Vernon Adams设计，等宽风格",
+  "tags": [
+   "Monofett字体",
+   "Vernon Adams",
+   "等宽字体"
+  ],
+  "kind": "font"
+ },
+ "rubikmonoone": {
+  "desc": "Rubik Mono One sans-serif font",
+  "tags": [
+   "Rubik Mono O",
+   "sans-serif",
+   "Hubert and F"
+  ],
+  "kind": "font"
+ },
+ "nabla": {
+  "desc": "Nabla字体，现代设计风格",
+  "tags": [
+   "Nabla字体",
+   "现代设计",
+   "字体设计"
+  ],
+  "kind": "font"
+ },
+ "honk": {
+  "desc": "Honk字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Ek Type"
+  ],
+  "kind": "font"
+ },
+ "jacquard24": {
+  "desc": "Jacquard字体设计，现代风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "字体艺术"
+  ],
+  "kind": "font"
+ },
+ "gluten": {
+  "desc": "Gluten字体，现代设计风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "Gluten"
+  ],
+  "kind": "font"
+ },
+ "anybody": {
+  "desc": "Anybody字体，现代SANS风格",
+  "tags": [
+   "字体设计",
+   "现代风格",
+   "SANS_SERIF"
+  ],
+  "kind": "font"
+ },
+ "bricolagegrotesque": {
+  "desc": "Bricolage Grotesque 无衬线字体设计",
+  "tags": [
+   "字体设计",
+   "无衬线字体",
+   "Mathieu Tria"
+  ],
+  "kind": "font"
+ },
+ "notosanssc": {
+  "desc": "Noto Sans SC 无衬线字体",
+  "tags": [
+   "Google字体",
+   "中文无衬线"
+  ],
+  "kind": "font"
+ },
+ "notoserifsc": {
+  "desc": "Noto Serif SC 中文衬线字体",
+  "tags": [
+   "衬线字体",
+   "Google设计",
+   "中文本"
+  ],
+  "kind": "font"
+ },
+ "mashanzheng": {
+  "desc": "手写体书法风格字体",
+  "tags": [
+   "书法字体",
+   "手写体",
+   "字体设计"
+  ],
+  "kind": "font"
+ },
+ "longcang": {
+  "desc": "书法风格手写字体",
+  "tags": [
+   "书法字体",
+   "手写字体",
+   "陈晓敏设计"
+  ],
+  "kind": "font"
+ },
+ "zhimangxing": {
+  "desc": "汉字手写风格字体",
+  "tags": [
+   "手写字体",
+   "汉字字体",
+   "设计风格"
+  ],
+  "kind": "font"
+ },
+ "zcoolkuaile": {
+  "desc": "ZCOOL KuaiLe sans-serif字体",
+  "tags": [
+   "ZCOOL KuaiLe",
+   "SANS_SERIF",
+   "刘冰, 杨康, 吴少杰"
+  ],
+  "kind": "font"
+ },
+ "zcoolxiaowei": {
+  "desc": "ZCOOL XiaoWei 无衬线字体",
+  "tags": [
+   "字体设计",
+   "无衬线字体",
+   "ZCOOL XiaoWe"
+  ],
+  "kind": "font"
+ },
+ "zcoolqingkehuangyou": {
+  "desc": "ZCOOL QingKe HuangYou 无衬线字体",
+  "tags": [
+   "字体设计",
+   "无衬线字体",
+   "ZCOOL"
+  ],
+  "kind": "font"
+ },
+ "lxgwwenkaitc": {
+  "desc": "手写风格字体设计",
+  "tags": [
+   "字体设计",
+   "手写风格",
+   "LXGW WenKai "
+  ],
+  "kind": "font"
+ },
+ "liujianmaocao": {
+  "desc": "手写体书法风格字体",
+  "tags": [
+   "书法字体",
+   "手写体",
+   "Liu Jian Mao"
+  ],
+  "kind": "font"
+ },
+ "huninn": {
+  "desc": "Huninn sans-serif字体",
+  "tags": [
+   "Huninn字体",
+   "SANS_SERIF",
+   "设计师justfont"
+  ],
+  "kind": "font"
+ },
+ "chironheihk": {
+  "desc": "Chiron Hei HK 无衬线字体",
+  "tags": [
+   "字体设计",
+   "无衬线字体",
+   "Chiron Hei H"
+  ],
+  "kind": "font"
+ },
+ "feather": {
+  "desc": "极简线条图标库，24px网格",
+  "tags": [
+   "图标库",
+   "极简风格",
+   "线条图标"
+  ],
+  "kind": "svg"
+ },
+ "lucide": {
+  "desc": "图标库 lucide 1500+图标",
+  "tags": [
+   "图标库",
+   "Lucide",
+   "Feather"
+  ],
+  "kind": "svg"
+ },
+ "tabler-icons": {
+  "desc": "SVG图标资源，风格现代，6000个图标",
+  "tags": [
+   "图标库",
+   "SVG资源",
+   "现代风格"
+  ],
+  "kind": "svg"
+ },
+ "heroicons": {
+  "desc": "Tailwind 官方图标库，solid/outline 双套",
+  "tags": [
+   "图标库",
+   "Tailwind",
+   "Heroicons"
+  ],
+  "kind": "svg"
+ },
+ "bootstrap-icons": {
+  "desc": "Bootstrap官方图标集 SVG",
+  "tags": [
+   "Bootstrap图标",
+   "SVG图标",
+   "图标库"
+  ],
+  "kind": "svg"
+ }
+}

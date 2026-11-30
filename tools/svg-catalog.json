@@ -1,33 +1,143 @@
 {
-  "_note": "免费 SVG 图源。kind: icons=图标集 / illustration=插画 / pattern=纹理背景 / spinner=加载动画 / logo=品牌标志。许可由 fetch-svg.py 读仓库 LICENSE 后判定，不在白名单的直接标出来。",
-  "items": [
-    { "id": "feather",       "repo": "feathericons/feather",              "kind": "icons",        "note": "极简线条，24px 网格，最常用" },
-    { "id": "lucide",        "repo": "lucide-icons/lucide",               "kind": "icons",        "note": "Feather 的活跃后继，1500+" },
-    { "id": "tabler-icons",  "repo": "tabler/tabler-icons",               "kind": "icons",        "note": "5000+ 描边图标，尺寸齐全" },
-    { "id": "heroicons",     "repo": "tailwindlabs/heroicons",            "kind": "icons",        "note": "Tailwind 官方，solid/outline 双套" },
-    { "id": "bootstrap-icons","repo": "twbs/icons",                       "kind": "icons",        "note": "Bootstrap 官方图标" },
-    { "id": "material-icons","repo": "google/material-design-icons",       "kind": "icons",        "note": "Material 官方（Apache-2.0）" },
-    { "id": "phosphor",      "repo": "phosphor-icons/core",               "kind": "icons",        "note": "6 种字重 × 9000 个，风格统一" },
-    { "id": "iconoir",       "repo": "iconoir-icons/iconoir",             "kind": "icons",        "note": "1600+ 描边，圆润" },
-    { "id": "ionicons",      "repo": "ionic-team/ionicons",               "kind": "icons",        "note": "Ionic 官方，outline/filled/sharp" },
-    { "id": "octicons",      "repo": "primer/octicons",                   "kind": "icons",        "note": "GitHub 自家图标" },
-    { "id": "fluent-icons",  "repo": "microsoft/fluentui-system-icons",   "kind": "icons",        "note": "微软 Fluent，多尺寸多字重" },
-    { "id": "iconpark",      "repo": "bytedance/iconpark",                "kind": "icons",        "note": "字节 IconPark，2600+ 多主题" },
-    { "id": "css-gg",        "repo": "astrit/css.gg",                     "kind": "icons",        "note": "纯 CSS/SVG 双形态，700+" },
-    { "id": "akar-icons",    "repo": "artcoholic/akar-icons",             "kind": "icons",        "note": "800+ 极简描边" },
-    { "id": "pixelarticons", "repo": "halfmage/pixelarticons",            "kind": "icons",        "note": "像素风图标，2000+" },
-    { "id": "simple-icons",  "repo": "simple-icons/simple-icons",         "kind": "logo",         "note": "品牌 logo 单色 SVG，3200+（CC0）" },
-    { "id": "devicon",       "repo": "devicons/devicon",                  "kind": "logo",         "note": "技术栈 logo，彩色" },
-    { "id": "svg-logos",     "repo": "gilbarbara/logos",                  "kind": "logo",         "note": "品牌标识合集（CC0）" },
-    { "id": "font-awesome",  "repo": "FortAwesome/Font-Awesome",          "kind": "icons",        "note": "Free 版图标（图标本身 CC BY 4.0）" },
-    { "id": "weather-icons", "repo": "erikflowers/weather-icons",         "kind": "icons",        "note": "天气图标（OFL）" },
-    { "id": "codicons",      "repo": "microsoft/vscode-codicons",         "kind": "icons",        "note": "VS Code 图标（CC BY 4.0）" },
-    { "id": "svg-spinners",  "repo": "n3r4zzurr0/svg-spinners",           "kind": "spinner",      "note": "纯 SVG 加载动画，可着色" },
-    { "id": "pattern-css",   "repo": "bansal/pattern.css",                "kind": "pattern",      "note": "纯 CSS 纹理背景，代码即图案" },
-    { "id": "heropatterns",  "repo": "lowmess/hero-patterns",            "kind": "pattern",      "note": "Hero Patterns 的 SVG 集合" },
-    { "id": "illlustrations","repo": "realvjy/illlustrations",            "kind": "illustration", "note": "100+ 扁平插画（开源版）" },
-    { "id": "humaaans",      "repo": "jktzes/humaaans",                   "kind": "illustration", "note": "拼装式人物插画" },
-    { "id": "undraw-svg",    "repo": "westdabestdb/undraw",                "kind": "illustration", "note": "unDraw 风格插画的社区镜像（许可需核）" },
-    { "id": "blobmaker",     "repo": "endritngjelina/SVG-Blob-Maker",      "kind": "pattern",      "note": "不规则 blob 形状生成" }
-  ]
+ "_note": "免费 SVG 图源。kind: icons=图标集 / illustration=插画 / pattern=纹理背景 / spinner=加载动画 / logo=品牌标志。许可由 fetch-svg.py 读仓库 LICENSE 后判定，不在白名单的直接标出来。",
+ "items": [
+  {
+   "id": "feather",
+   "repo": "feathericons/feather",
+   "kind": "icons",
+   "note": "极简线条，24px 网格，最常用"
+  },
+  {
+   "id": "lucide",
+   "repo": "lucide-icons/lucide",
+   "kind": "icons",
+   "note": "Feather 的活跃后继，1500+"
+  },
+  {
+   "id": "tabler-icons",
+   "repo": "tabler/tabler-icons",
+   "kind": "icons",
+   "note": "5000+ 描边图标，尺寸齐全"
+  },
+  {
+   "id": "heroicons",
+   "repo": "tailwindlabs/heroicons",
+   "kind": "icons",
+   "note": "Tailwind 官方，solid/outline 双套"
+  },
+  {
+   "id": "bootstrap-icons",
+   "repo": "twbs/icons",
+   "kind": "icons",
+   "note": "Bootstrap 官方图标"
+  },
+  {
+   "id": "material-icons",
+   "repo": "google/material-design-icons",
+   "kind": "icons",
+   "note": "Material 官方（Apache-2.0）"
+  },
+  {
+   "id": "phosphor",
+   "repo": "phosphor-icons/core",
+   "kind": "icons",
+   "note": "6 种字重 × 9000 个，风格统一"
+  },
+  {
+   "id": "iconoir",
+   "repo": "iconoir-icons/iconoir",
+   "kind": "icons",
+   "note": "1600+ 描边，圆润"
+  },
+  {
+   "id": "ionicons",
+   "repo": "ionic-team/ionicons",
+   "kind": "icons",
+   "note": "Ionic 官方，outline/filled/sharp"
+  },
+  {
+   "id": "octicons",
+   "repo": "primer/octicons",
+   "kind": "icons",
+   "note": "GitHub 自家图标"
+  },
+  {
+   "id": "fluent-icons",
+   "repo": "microsoft/fluentui-system-icons",
+   "kind": "icons",
+   "note": "微软 Fluent，多尺寸多字重"
+  },
+  {
+   "id": "iconpark",
+   "repo": "bytedance/iconpark",
+   "kind": "icons",
+   "note": "字节 IconPark，2600+ 多主题"
+  },
+  {
+   "id": "css-gg",
+   "repo": "astrit/css.gg",
+   "kind": "icons",
+   "note": "纯 CSS/SVG 双形态，700+"
+  },
+  {
+   "id": "akar-icons",
+   "repo": "artcoholic/akar-icons",
+   "kind": "icons",
+   "note": "800+ 极简描边"
+  },
+  {
+   "id": "pixelarticons",
+   "repo": "halfmage/pixelarticons",
+   "kind": "icons",
+   "note": "像素风图标，2000+"
+  },
+  {
+   "id": "simple-icons",
+   "repo": "simple-icons/simple-icons",
+   "kind": "logo",
+   "note": "品牌 logo 单色 SVG，3200+（CC0）"
+  },
+  {
+   "id": "devicon",
+   "repo": "devicons/devicon",
+   "kind": "logo",
+   "note": "技术栈 logo，彩色"
+  },
+  {
+   "id": "svg-logos",
+   "repo": "gilbarbara/logos",
+   "kind": "logo",
+   "note": "品牌标识合集（CC0）"
+  },
+  {
+   "id": "font-awesome",
+   "repo": "FortAwesome/Font-Awesome",
+   "kind": "icons",
+   "note": "Free 版图标（图标本身 CC BY 4.0）"
+  },
+  {
+   "id": "weather-icons",
+   "repo": "erikflowers/weather-icons",
+   "kind": "icons",
+   "note": "天气图标（OFL）"
+  },
+  {
+   "id": "codicons",
+   "repo": "microsoft/vscode-codicons",
+   "kind": "icons",
+   "note": "VS Code 图标（CC BY 4.0）"
+  },
+  {
+   "id": "svg-spinners",
+   "repo": "n3r4zzurr0/svg-spinners",
+   "kind": "spinner",
+   "note": "纯 SVG 加载动画，可着色"
+  },
+  {
+   "id": "illlustrations",
+   "repo": "realvjy/illlustrations",
+   "kind": "illustration",
+   "note": "100+ 扁平插画（开源版）"
+  }
+ ]
 }
