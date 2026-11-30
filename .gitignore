@@ -30,3 +30,8 @@ vendor/**/docs/
 # 投票日志要进仓库（这是真凭据），只忽略临时文件
 out/*.tmp
 out/.chrome-profile/
+
+# 从网站爬下来的组件：**不进 git**
+# 网页代码默认"保留所有权利"，没有 LICENSE 就没有再分发权。
+# 本地参考、自己项目里改写可以，公开发布不行 —— 能公开的走 vendor/（开源仓库那条线）。
+vendor-scraped/

@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* HyperUI 的示例里用到的两三条自定义工具类，官方 component.css 里也是这么定义的 */
+@layer utilities {
+  .group-data-\[sidebar\=open\]\:block { }
+}

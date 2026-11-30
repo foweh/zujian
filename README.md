@@ -18,12 +18,33 @@
 | 2 | 文字特效 / 滚动入场 / SVG 手绘（17 个 JS 库） | 源码已抓，demo 待写 |
 | 3 | 背景粒子 / WebGL / 弹窗提示 / 轮播 / 表单增强（22 个） | 源码已抓，demo 待写 |
 | 4 | 整页模板与 Tailwind 组件集（5 个） | 源码已抓，demo 待写 |
+| k1 | **从 HyperUI 抽出的 412 个组件片段**（MIT，4 族 × 30 类） | **可以投了**，GLM 已编目 |
 | f1 | **字体 197 族**（185 拉丁 + 12 中文，全 OFL/Apache） | **可以投了**，中性白底黑字 |
 | f2 | 喜欢的字体 × 5 套配色/底色 | 等 f1 投完再生成（`--palettes 5`） |
-| s1 | SVG：29 个免费图源（图标/插画/纹理/加载/logo） | 抓取中 |
+| s1 | SVG：29 个免费图源（图标/插画/纹理/加载/logo） | **可以投了** |
+| c1 / c2 | 中文字体 30 族 / 6 族 × 5 套配色 | 已投完，见 `docs/字体终选清单.md` |
 
 第 2~4 轮都是要 JS 初始化的库，每个得单独写一小段初始化代码 —— 不能套统一样板，
 硬套出来的 demo 是假的（点了不动 / 报错），那种数据比不投还糟。
+
+## 组件片段：从开源仓库抽，不爬网站
+
+网上有种说法是"直接爬网站前端组件更省事"。**爬只省我的工，不省你的风险**：
+网页代码默认"保留所有权利"，没有 LICENSE 就没有再分发权，而爬下来的多半是
+哈希类名（`.root_a1b2c3`）+ Tailwind 原子类 + 一堆站点级依赖，抽出来既不能商用也难维护。
+
+所以这条路是：**从 MIT 仓库里把已经摆好的示例抽出来**——
+
+```bash
+python3 tools/extract-snippets.py            # HyperUI 的 660 个示例 → vendor/components/
+npm ... tailwindcss --minify -o vendor/components/tailwind.css   # 用真 Tailwind 生成 css（离线可用）
+python3 tools/glm-organize.py                # GLM 给每个片段编目：中文类别/名字/说明/标签
+python3 tools/gen-snippet-round.py --round k1 # 排成投票轮
+```
+
+- 代码**保持原样**：GLM 只做编目，不改类名 —— 改了长相就变了，而差评会记在设计头上
+- 每个片段都可追到 `markmead/hyperui` 的 commit + MIT 许可
+- `vendor-scraped/` 这种目录**不进 git**（`.gitignore` 里写着原因）
 
 ## 为什么是 iframe 而不是截图
 
@@ -44,6 +65,8 @@ python3 dev/vote_server.py                 # 默认 http://127.0.0.1:8789
 | uiverse 社区组件（108 个，11 类） | `http://127.0.0.1:8789/preview/vote.html?round=u1` |
 | 只投 uiverse 的按钮这一类（控制变量：一次只比同类） | `...?round=u1&cat=Buttons` |
 | 字体 197 族（185 拉丁 + 12 中文），中性配色 | `http://127.0.0.1:8789/preview/vote.html?round=f1` |
+| 组件片段 412 个（HyperUI 抽出，按族分组） | `http://127.0.0.1:8789/preview/vote.html?round=k1` |
+| 只看应用后台那族（控制变量：同族可比） | `...?round=k1&cat=application` |
 
 按键：`←` 不喜欢 · `→` 喜欢 · `Backspace` 撤销 · `空格` 跳过 · `p` 暂停。
 
